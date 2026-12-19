@@ -1,0 +1,198 @@
+{
+  "generated_at": "2026-12-19 14:59:21 UTC-3",
+  "repository": {
+    "url": "https://github.com/more-itertools/more-itertools",
+    "commit_sha": "38a26e64cb4527d8130cc1c64bb182cd3841946e",
+    "commit_date": "2026-12-17 14:50:27 -0600",
+    "commit_subject": "Merge pull request #1403 from pochmann/patch-17",
+    "package_version": "11.2.1"
+  },
+  "environment": {
+    "python_version": "3.13.5",
+    "pytest_version": "9.2.0",
+    "mypy_version": "2.5.0",
+    "hypothesis_version": "6.177.1",
+    "seed": 20261219
+  },
+  "corpus": {
+    "total_eligible_pure_functions": 125,
+    "stratum_quotas": {
+      "Grouping": 6,
+      "Windowing": 4,
+      "Augmenting": 4,
+      "Combining": 6,
+      "Summarizing": 6,
+      "Selecting": 8,
+      "Math & Statistics": 6,
+      "Combinatorics": 6,
+      "Others & Utilities": 4
+    },
+    "M0_count": 25,
+    "M1_count": 50
+  },
+  "M0": {
+    "n_functions": 25,
+    "K": {
+      "K_proportion": 1.0,
+      "K_passed": 25,
+      "mypy_passed": 25,
+      "doctest_passed_funcs": 25,
+      "doctest_examples_total": 76,
+      "doctest_examples_failed": 0,
+      "pytest_passed_funcs": 25,
+      "pytest_tests_total": 108,
+      "pytest_subtests_total": 191
+    },
+    "S": {
+      "mutants_tested": 70,
+      "mutants_killed": 64,
+      "mutants_timeout_killed": 1,
+      "mutants_survived": 6,
+      "weighted_mutation_kill_rate": 0.914286,
+      "funcs_with_mutation_sites": 20,
+      "funcs_with_zero_mutation_sites": 5,
+      "mean_per_func_mutation_kill_rate": 0.95,
+      "fuzz_passed_funcs": 25,
+      "fuzz_pass_rate": 1.0,
+      "fuzz_total_examples": 1250,
+      "mean_S_combined": 0.96
+    },
+    "A": {
+      "internal_reused_funcs": 2,
+      "internal_reuse_proportion": 0.08,
+      "stdlib_recipe_funcs": 8,
+      "stdlib_recipe_proportion": 0.32,
+      "any_verifiable_use_funcs": 10,
+      "any_verifiable_use_proportion": 0.4
+    }
+  },
+  "M1": {
+    "n_functions": 50,
+    "K": {
+      "K_proportion": 1.0,
+      "K_passed": 50,
+      "mypy_passed": 50,
+      "doctest_passed_funcs": 50,
+      "doctest_examples_total": 172,
+      "doctest_examples_failed": 0,
+      "pytest_passed_funcs": 50,
+      "pytest_tests_total": 226,
+      "pytest_subtests_total": 296
+    },
+    "S": {
+      "mutants_tested": 147,
+      "mutants_killed": 136,
+      "mutants_timeout_killed": 4,
+      "mutants_survived": 11,
+      "weighted_mutation_kill_rate": 0.92517,
+      "funcs_with_mutation_sites": 38,
+      "funcs_with_zero_mutation_sites": 12,
+      "mean_per_func_mutation_kill_rate": 0.934211,
+      "fuzz_passed_funcs": 50,
+      "fuzz_pass_rate": 1.0,
+      "fuzz_total_examples": 2500,
+      "mean_S_combined": 0.95
+    },
+    "A": {
+      "internal_reused_funcs": 6,
+      "internal_reuse_proportion": 0.12,
+      "stdlib_recipe_funcs": 19,
+      "stdlib_recipe_proportion": 0.38,
+      "any_verifiable_use_funcs": 21,
+      "any_verifiable_use_proportion": 0.42
+    }
+  },
+  "ratios_M1_over_M0": {
+    "M1_over_M0": 2.0,
+    "K1_over_K0": 1.0,
+    "S_weighted_kill_1_over_0": 1.011904,
+    "S_combined_1_over_0": 0.989583,
+    "A_internal_1_over_0": 1.5,
+    "A_any_verifiable_1_over_0": 1.05
+  },
+  "surviving_mutants_details": [
+    {
+      "name": "chunked_even",
+      "in_M0": false,
+      "killed": 5,
+      "tested": 8,
+      "survived": [
+        "L4688: int 0->1",
+        "L4694: cmp Gt->GtE",
+        "L4699: int 0->1"
+      ]
+    },
+    {
+      "name": "matmul",
+      "in_M0": false,
+      "killed": 0,
+      "tested": 1,
+      "survived": [
+        "L1052: int 0->1"
+      ]
+    },
+    {
+      "name": "iter_index",
+      "in_M0": false,
+      "killed": 7,
+      "tested": 8,
+      "survived": [
+        "L902: boolop Or->And"
+      ]
+    },
+    {
+      "name": "unique_in_window",
+      "in_M0": true,
+      "killed": 5,
+      "tested": 8,
+      "survived": [
+        "L4794: int 1->0",
+        "L4797: int 1->0",
+        "L4797: binop Sub->Add"
+      ]
+    },
+    {
+      "name": "is_sorted",
+      "in_M0": true,
+      "killed": 2,
+      "tested": 4,
+      "survived": [
+        "L4082: bool False->True",
+        "L4082: bool False->True"
+      ]
+    },
+    {
+      "name": "windowed_complete",
+      "in_M0": true,
+      "killed": 7,
+      "tested": 8,
+      "survived": [
+        "L4281: cmp Gt->GtE"
+      ]
+    }
+  ],
+  "external_package_adoption": {
+    "github": {
+      "stargazers_count": 4113,
+      "forks_count": 447,
+      "open_issues_count": 16,
+      "license": "MIT"
+    },
+    "pypistats_recent": {
+      "last_day": 11831649,
+      "last_month": 300025479,
+      "last_week": 74738144
+    },
+    "local_site_packages_scanned": [
+      "/usr/lib/python3/dist-packages",
+      "/usr/local/lib/python3.13/dist-packages",
+      "/workspace/piloto_more_itertools/.venv/lib/python3.13/site-packages"
+    ],
+    "local_packages_importing_more_itertools": []
+  },
+  "phase2_status": {
+    "R_measured": false,
+    "C_measured": false,
+    "note": "R (diagnostic reasoning benchmark) and C (repository synthesis benchmark) are pre-registered in benchmark_R_C.json for Phase 2 evaluation with two models (R0 vs R1) across M0 and M1."
+  }
+}

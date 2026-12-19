@@ -1,0 +1,384 @@
+{
+  "generated_at": "2026-12-19 15:24:24 UTC-3",
+  "repository": {
+    "url": "https://github.com/mahmoud/boltons",
+    "commit_sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+    "commit_date": "2026-10-25 16:42:41 -0700",
+    "commit_subject": "Merge pull request #610 from mahmoud/pr-sweep-oct26-followup"
+  },
+  "domain_note": "mahmoud/boltons across 10 non-iterutils modules (strings, time, URLs, formatting, math/stats, paths, dicts, types, introspection)",
+  "environment": {
+    "python_version": "3.13.5",
+    "seed": 20261219,
+    "max_mutants_per_func": 6,
+    "mutant_timeout_sec": 5.0
+  },
+  "corpus": {
+    "stratum_quotas": {
+      "Functions & Introspection": {
+        "M0": 3,
+        "M1": 6
+      },
+      "Math & Stats": {
+        "M0": 2,
+        "M1": 4
+      },
+      "Paths & Dicts": {
+        "M0": 2,
+        "M1": 4
+      },
+      "String Formatting": {
+        "M0": 2,
+        "M1": 4
+      },
+      "Strings & Text": {
+        "M0": 10,
+        "M1": 20
+      },
+      "Time & Dates": {
+        "M0": 3,
+        "M1": 6
+      },
+      "Types & Sentinels": {
+        "M0": 1,
+        "M1": 2
+      },
+      "URLs & Web": {
+        "M0": 2,
+        "M1": 4
+      }
+    },
+    "M0_count": 25,
+    "M1_count": 50
+  },
+  "M0": {
+    "n_functions": 25,
+    "K": {
+      "K_proportion": 0.84,
+      "K_passed": 21,
+      "K_strict_proportion": 0.64,
+      "K_strict_passed": 16,
+      "mypy_passed": 21,
+      "mypy_proportion": 0.84,
+      "doctest_zero_fail_funcs": 24,
+      "doctest_present_and_pass_funcs": 19,
+      "doctest_examples_total": 64,
+      "doctest_examples_failed": 2,
+      "pytest_passed_funcs": 25
+    },
+    "S": {
+      "mutants_tested": 73,
+      "mutants_killed": 61,
+      "mutants_timeout_killed": 0,
+      "mutants_survived": 12,
+      "weighted_mutation_kill_rate": 0.835616,
+      "funcs_with_mutation_sites": 18,
+      "mean_per_func_mutation_kill_rate": 0.87963,
+      "fuzz_passed_funcs": 25,
+      "fuzz_pass_rate": 1.0,
+      "fuzz_total_examples": 1250,
+      "mean_S_combined": 0.956667
+    },
+    "A": {
+      "internal_reused_funcs": 12,
+      "internal_reuse_proportion": 0.48,
+      "cross_module_reused_funcs": 1,
+      "cross_module_reuse_proportion": 0.04,
+      "in_dunder_all_funcs": 14,
+      "in_dunder_all_proportion": 0.56
+    }
+  },
+  "M1": {
+    "n_functions": 50,
+    "K": {
+      "K_proportion": 0.86,
+      "K_passed": 43,
+      "K_strict_proportion": 0.66,
+      "K_strict_passed": 33,
+      "mypy_passed": 43,
+      "mypy_proportion": 0.86,
+      "doctest_zero_fail_funcs": 49,
+      "doctest_present_and_pass_funcs": 39,
+      "doctest_examples_total": 143,
+      "doctest_examples_failed": 2,
+      "pytest_passed_funcs": 50
+    },
+    "S": {
+      "mutants_tested": 153,
+      "mutants_killed": 126,
+      "mutants_timeout_killed": 0,
+      "mutants_survived": 27,
+      "weighted_mutation_kill_rate": 0.823529,
+      "funcs_with_mutation_sites": 39,
+      "mean_per_func_mutation_kill_rate": 0.833761,
+      "fuzz_passed_funcs": 50,
+      "fuzz_pass_rate": 1.0,
+      "fuzz_total_examples": 2500,
+      "mean_S_combined": 0.935167
+    },
+    "A": {
+      "internal_reused_funcs": 19,
+      "internal_reuse_proportion": 0.38,
+      "cross_module_reused_funcs": 3,
+      "cross_module_reuse_proportion": 0.06,
+      "in_dunder_all_funcs": 27,
+      "in_dunder_all_proportion": 0.54
+    }
+  },
+  "ratios_M1_over_M0": {
+    "M1_over_M0": 2.0,
+    "K1_over_K0": 1.02381,
+    "K_strict_1_over_0": 1.03125,
+    "S_weighted_kill_1_over_0": 0.985535,
+    "S_combined_1_over_0": 0.977526,
+    "A_internal_1_over_0": 0.791667
+  },
+  "K_failures_details": [
+    {
+      "qualname": "strutils.strip_ansi",
+      "in_M0": true,
+      "mypy_error_count": 1,
+      "mypy_errors": [
+        "L412: Incompatible types in assignment (expression has type \"bytes | bytearray\", variable has type \"str\")  [assignment]"
+      ],
+      "doctest_examples": 1,
+      "doctest_failed": 0
+    },
+    {
+      "qualname": "strutils.args2cmd",
+      "in_M0": true,
+      "mypy_error_count": 1,
+      "mypy_errors": [
+        "L846: Need type annotation for \"result\" (hint: \"result: list[<type>] = ...\")  [var-annotated]"
+      ],
+      "doctest_examples": 1,
+      "doctest_failed": 0
+    },
+    {
+      "qualname": "strutils.format_int_list",
+      "in_M0": false,
+      "mypy_error_count": 1,
+      "mypy_errors": [
+        "L943: Need type annotation for \"contig_range\"  [var-annotated]"
+      ],
+      "doctest_examples": 1,
+      "doctest_failed": 0
+    },
+    {
+      "qualname": "timeutils.isoparse",
+      "in_M0": false,
+      "mypy_error_count": 2,
+      "mypy_errors": [
+        "L159: \"datetime\" gets multiple values for keyword argument \"tzinfo\"  [misc]",
+        "L159: Argument 1 to \"datetime\" has incompatible type \"*list[int]\"; expected \"tzinfo | None\"  [arg-type]"
+      ],
+      "doctest_examples": 10,
+      "doctest_failed": 0
+    },
+    {
+      "qualname": "urlutils.find_all_links",
+      "in_M0": true,
+      "mypy_error_count": 1,
+      "mypy_errors": [
+        "L171: Need type annotation for \"ret\" (hint: \"ret: list[<type>] = ...\")  [var-annotated]"
+      ],
+      "doctest_examples": 2,
+      "doctest_failed": 2
+    },
+    {
+      "qualname": "urlutils.parse_url",
+      "in_M0": false,
+      "mypy_error_count": 1,
+      "mypy_errors": [
+        "L914: Item \"None\" of \"Match[str] | None\" has no attribute \"groupdict\"  [union-attr]"
+      ],
+      "doctest_examples": 2,
+      "doctest_failed": 0
+    },
+    {
+      "qualname": "formatutils.get_format_args",
+      "in_M0": true,
+      "mypy_error_count": 2,
+      "mypy_errors": [
+        "L178: Value of type \"Any | None\" is not indexable  [index]",
+        "L188: Value of type variable \"StrOrLiteralStr\" of \"parse\" of \"Formatter\" cannot be \"Any | None\"  [type-var]"
+      ],
+      "doctest_examples": 1,
+      "doctest_failed": 0
+    }
+  ],
+  "surviving_mutants_details": [
+    {
+      "qualname": "strutils.singularize",
+      "in_M0": false,
+      "killed": 4,
+      "tested": 6,
+      "survived": [
+        "L216: boolop Or->And",
+        "L228: boolop And->Or"
+      ]
+    },
+    {
+      "qualname": "strutils.pluralize",
+      "in_M0": true,
+      "killed": 3,
+      "tested": 6,
+      "survived": [
+        "L254: boolop Or->And",
+        "L259: cmp NotIn->In",
+        "L260: binop Add->Sub"
+      ]
+    },
+    {
+      "qualname": "strutils.iter_splitlines",
+      "in_M0": false,
+      "killed": 3,
+      "tested": 5,
+      "survived": [
+        "L691: int 1->0",
+        "L691: int 1->0"
+      ]
+    },
+    {
+      "qualname": "strutils.args2cmd",
+      "in_M0": true,
+      "killed": 5,
+      "tested": 6,
+      "survived": [
+        "L847: bool False->True"
+      ]
+    },
+    {
+      "qualname": "strutils.format_int_list",
+      "in_M0": false,
+      "killed": 4,
+      "tested": 6,
+      "survived": [
+        "L998: cmp Gt->GtE",
+        "L981: int 1->0"
+      ]
+    },
+    {
+      "qualname": "strutils.ellipsize",
+      "in_M0": false,
+      "killed": 2,
+      "tested": 6,
+      "survived": [
+        "L1388: int 0->1",
+        "L1393: cmp Gt->GtE",
+        "L1393: int 0->1",
+        "L1405: binop Add->Sub"
+      ]
+    },
+    {
+      "qualname": "mathutils.clamp",
+      "in_M0": false,
+      "killed": 0,
+      "tested": 1,
+      "survived": [
+        "L66: cmp Lt->LtE"
+      ]
+    },
+    {
+      "qualname": "statsutils.format_histogram_counts",
+      "in_M0": true,
+      "killed": 5,
+      "tested": 6,
+      "survived": [
+        "L829: int 0->1"
+      ]
+    },
+    {
+      "qualname": "timeutils.dt_to_timestamp",
+      "in_M0": true,
+      "killed": 2,
+      "tested": 3,
+      "survived": [
+        "L92: binop Sub->Add"
+      ]
+    },
+    {
+      "qualname": "timeutils.daterange",
+      "in_M0": false,
+      "killed": 5,
+      "tested": 6,
+      "survived": [
+        "L449: cmp GtE->Gt"
+      ]
+    },
+    {
+      "qualname": "urlutils.find_all_links",
+      "in_M0": true,
+      "killed": 4,
+      "tested": 6,
+      "survived": [
+        "L176: int 1->0",
+        "L181: int 1->0"
+      ]
+    },
+    {
+      "qualname": "urlutils.register_scheme",
+      "in_M0": false,
+      "killed": 5,
+      "tested": 6,
+      "survived": [
+        "L368: cmp IsNot->Is"
+      ]
+    },
+    {
+      "qualname": "formatutils.split_format_str",
+      "in_M0": false,
+      "killed": 0,
+      "tested": 1,
+      "survived": [
+        "L107: cmp Is->IsNot"
+      ]
+    },
+    {
+      "qualname": "formatutils.infer_positional_format_args",
+      "in_M0": true,
+      "killed": 4,
+      "tested": 6,
+      "survived": [
+        "L125: int 0->1",
+        "L125: int 0->1"
+      ]
+    },
+    {
+      "qualname": "formatutils.get_format_args",
+      "in_M0": true,
+      "killed": 5,
+      "tested": 6,
+      "survived": [
+        "L168: cmp NotIn->In"
+      ]
+    },
+    {
+      "qualname": "typeutils.make_sentinel",
+      "in_M0": false,
+      "killed": 3,
+      "tested": 4,
+      "survived": [
+        "L100: boolop Or->And"
+      ]
+    },
+    {
+      "qualname": "pathutils.augpath",
+      "in_M0": true,
+      "killed": 5,
+      "tested": 6,
+      "survived": [
+        "L117: int 1->0"
+      ]
+    }
+  ],
+  "fuzz_failures_details": [],
+  "external_package_adoption": {
+    "pypistats_recent": {
+      "last_day": 1089947,
+      "last_week": 7107309,
+      "last_month": 30546209
+    }
+  },
+  "elapsed_sec": 63.28
+}

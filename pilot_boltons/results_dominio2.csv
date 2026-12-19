@@ -1,0 +1,51 @@
+qualname,module,name,stratum,in_M0,loc,test_refs,mypy_passed,mypy_error_count,doctest_examples,doctest_failed,doctest_zero_fail,pytest_passed,K_passed,K_strict_passed,mutants_tested,mutants_killed,mutants_survived,mutation_kill_rate,fuzz_passed,S_combined,internal_reused,internal_caller_count,in_dunder_all
+strutils.slugify,strutils,slugify,Strings & Text,False,24,1,True,0,2,0,True,True,True,True,1,1,0,1.0,True,1.0,False,0,True
+strutils.split_punct_ws,strutils,split_punct_ws,Strings & Text,True,9,1,True,0,1,0,True,True,True,True,0,0,0,,True,1.0,True,1,True
+strutils.singularize,strutils,singularize,Strings & Text,False,39,2,True,0,4,0,True,True,True,True,6,4,2,0.666667,True,0.833333,False,0,True
+strutils.pluralize,strutils,pluralize,Strings & Text,True,24,2,True,0,3,0,True,True,True,True,6,3,3,0.5,True,0.75,True,1,True
+strutils.strip_ansi,strutils,strip_ansi,Strings & Text,True,36,2,False,1,1,0,True,True,False,False,2,2,0,1.0,True,1.0,False,0,True
+strutils.asciify,strutils,asciify,Strings & Text,True,26,1,True,0,1,0,True,True,True,True,0,0,0,,True,1.0,True,1,True
+strutils.bytes2human,strutils,bytes2human,Strings & Text,False,27,1,True,0,5,0,True,True,True,True,2,2,0,1.0,True,1.0,False,0,True
+strutils.html2text,strutils,html2text,Strings & Text,False,13,1,True,0,2,0,True,True,True,True,0,0,0,,True,1.0,False,0,True
+strutils.gunzip_bytes,strutils,gunzip_bytes,Strings & Text,True,13,2,True,0,2,0,True,True,True,True,0,0,0,,True,1.0,False,0,True
+strutils.gzip_bytes,strutils,gzip_bytes,Strings & Text,False,20,2,True,0,1,0,True,True,True,True,0,0,0,,True,1.0,False,0,True
+strutils.iter_splitlines,strutils,iter_splitlines,Strings & Text,False,30,2,True,0,3,0,True,True,True,True,5,3,2,0.6,True,0.8,True,1,True
+strutils.indent,strutils,indent,Strings & Text,False,14,2,True,0,0,0,True,True,True,False,1,1,0,1.0,True,1.0,True,4,True
+strutils.is_uuid,strutils,is_uuid,Strings & Text,False,22,1,True,0,3,0,True,True,True,True,5,5,0,1.0,True,1.0,False,0,True
+strutils.args2sh,strutils,args2sh,Strings & Text,True,32,1,True,0,1,0,True,True,True,True,3,3,0,1.0,True,1.0,True,1,True
+strutils.args2cmd,strutils,args2cmd,Strings & Text,True,77,1,False,1,1,0,True,True,False,False,6,5,1,0.833333,True,0.916667,True,1,True
+strutils.parse_int_list,strutils,parse_int_list,Strings & Text,True,35,1,True,0,1,0,True,True,True,True,3,3,0,1.0,True,1.0,True,2,True
+strutils.format_int_list,strutils,format_int_list,Strings & Text,False,88,1,False,1,1,0,True,True,False,False,6,4,2,0.666667,True,0.833333,True,2,True
+strutils.multi_replace,strutils,multi_replace,Strings & Text,True,15,2,True,0,0,0,True,True,True,False,0,0,0,,True,1.0,False,0,True
+strutils.human_readable_list,strutils,human_readable_list,Strings & Text,True,28,2,True,0,0,0,True,True,True,False,6,6,0,1.0,True,1.0,False,0,True
+strutils.ellipsize,strutils,ellipsize,Strings & Text,False,59,1,True,0,4,0,True,True,True,True,6,2,4,0.333333,True,0.666667,False,0,True
+mathutils.clamp,mathutils,clamp,Math & Stats,False,30,2,True,0,4,0,True,True,True,True,1,0,1,0.0,True,0.5,False,0,False
+mathutils.ceil,mathutils,ceil,Math & Stats,False,23,4,True,0,3,0,True,True,True,True,2,2,0,1.0,True,1.0,True,5,False
+mathutils.floor,mathutils,floor,Math & Stats,True,25,4,True,0,3,0,True,True,True,True,3,3,0,1.0,True,1.0,True,1,False
+statsutils.format_histogram_counts,statsutils,format_histogram_counts,Math & Stats,True,44,1,True,0,0,0,True,True,True,False,6,5,1,0.833333,True,0.916667,True,1,False
+timeutils.dt_to_timestamp,timeutils,dt_to_timestamp,Time & Dates,True,30,1,True,0,3,0,True,True,True,True,3,2,1,0.666667,True,0.833333,False,0,False
+timeutils.isoparse,timeutils,isoparse,Time & Dates,False,58,4,False,2,10,0,True,True,False,False,6,6,0,1.0,True,1.0,False,0,False
+timeutils.parse_timedelta,timeutils,parse_timedelta,Time & Dates,True,44,1,True,0,3,0,True,True,True,True,1,1,0,1.0,True,1.0,False,0,False
+timeutils.decimal_relative_time,timeutils,decimal_relative_time,Time & Dates,True,47,1,True,0,4,0,True,True,True,True,5,5,0,1.0,True,1.0,True,1,False
+timeutils.relative_time,timeutils,relative_time,Time & Dates,False,30,1,True,0,4,0,True,True,True,True,3,3,0,1.0,True,1.0,False,0,False
+timeutils.daterange,timeutils,daterange,Time & Dates,False,113,8,True,0,6,0,True,True,True,True,6,5,1,0.833333,True,0.916667,False,0,False
+urlutils.find_all_links,urlutils,find_all_links,URLs & Web,True,76,3,False,1,2,2,False,True,False,False,6,4,2,0.666667,True,0.833333,False,0,False
+urlutils.register_scheme,urlutils,register_scheme,URLs & Web,False,39,1,True,0,0,0,True,True,True,False,6,5,1,0.833333,True,0.916667,False,0,False
+urlutils.parse_url,urlutils,parse_url,URLs & Web,False,62,1,False,1,2,0,True,True,False,False,6,6,0,1.0,True,1.0,True,1,False
+urlutils.parse_qsl,urlutils,parse_qsl,URLs & Web,True,20,1,True,0,0,0,True,True,True,False,0,0,0,,True,1.0,True,1,False
+formatutils.split_format_str,formatutils,split_format_str,String Formatting,False,14,1,True,0,0,0,True,True,True,False,1,0,1,0.0,True,0.5,False,0,False
+formatutils.infer_positional_format_args,formatutils,infer_positional_format_args,String Formatting,True,23,2,True,0,0,0,True,True,True,False,6,4,2,0.666667,True,0.833333,True,1,True
+formatutils.get_format_args,formatutils,get_format_args,String Formatting,True,45,1,False,2,1,0,True,True,False,False,6,5,1,0.833333,True,0.916667,False,0,True
+formatutils.tokenize_format_str,formatutils,tokenize_format_str,String Formatting,False,18,1,True,0,0,0,True,True,True,False,1,1,0,1.0,True,1.0,False,0,True
+typeutils.make_sentinel,typeutils,make_sentinel,Types & Sentinels,False,64,1,True,0,3,0,True,True,True,True,4,3,1,0.75,True,0.875,False,0,False
+typeutils.get_all_subclasses,typeutils,get_all_subclasses,Types & Sentinels,True,35,1,True,0,6,0,True,True,True,True,1,1,0,1.0,True,1.0,False,0,False
+pathutils.augpath,pathutils,augpath,Paths & Dicts,True,79,2,True,0,14,0,True,True,True,True,6,5,1,0.833333,True,0.916667,False,0,True
+pathutils.shrinkuser,pathutils,shrinkuser,Paths & Dicts,False,29,2,True,0,6,0,True,True,True,True,2,2,0,1.0,True,1.0,False,0,True
+pathutils.expandpath,pathutils,expandpath,Paths & Dicts,True,19,1,True,0,4,0,True,True,True,True,0,0,0,,True,1.0,False,0,True
+funcutils.copy_function,funcutils,copy_function,Functions & Introspection,True,29,2,True,0,5,0,True,True,True,True,0,0,0,,True,1.0,False,0,False
+funcutils.format_invocation,funcutils,format_invocation,Functions & Introspection,True,29,1,True,0,3,0,True,True,True,True,2,2,0,1.0,True,1.0,True,1,False
+funcutils.wraps,funcutils,wraps,Functions & Introspection,False,35,17,True,0,6,0,True,True,True,True,0,0,0,,True,1.0,True,1,False
+funcutils.update_wrapper,funcutils,update_wrapper,Functions & Introspection,False,125,2,True,0,6,0,True,True,True,True,6,6,0,1.0,True,1.0,True,1,False
+funcutils.noop,funcutils,noop,Functions & Introspection,False,21,1,True,0,0,0,True,True,True,False,0,0,0,,True,1.0,False,0,False
+funcutils.once,funcutils,once,Functions & Introspection,True,40,3,True,0,5,0,True,True,True,True,2,2,0,1.0,True,1.0,False,0,False
+dictutils.subdict,dictutils,subdict,Paths & Dicts,False,30,2,True,0,4,0,True,True,True,True,4,4,0,1.0,True,1.0,False,0,True

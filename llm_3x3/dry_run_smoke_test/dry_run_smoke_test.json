@@ -1,0 +1,2646 @@
+{
+  "generated_at": "2026-12-19 15:23:39 UTC-3",
+  "dry_run": true,
+  "result_status": "DRY_RUN_SMOKE_TEST_NOT_LLM_RESULTS",
+  "provider": "dry-run",
+  "models": {
+    "R0": "gpt-4.1-nano",
+    "R1": "gpt-4.1-mini",
+    "R2": "gpt-4.1"
+  },
+  "max_tokens": 512,
+  "timeout": 30,
+  "preregister_commit_sha": "38a26e64cb4527d8130cc1c64bb182cd3841946e",
+  "diagnostic_R": {
+    "R0": {
+      "model": "gpt-4.1-nano",
+      "solved": 0,
+      "total": 20,
+      "pass_rate": 0.0,
+      "details": [
+        {
+          "task_id": "R01",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R02",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R03",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R04",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R05",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R06",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R07",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R08",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R09",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R10",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R11",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R12",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R13",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R14",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R15",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R16",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R17",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R18",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R19",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R20",
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    },
+    "R1": {
+      "model": "gpt-4.1-mini",
+      "solved": 0,
+      "total": 20,
+      "pass_rate": 0.0,
+      "details": [
+        {
+          "task_id": "R01",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R02",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R03",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R04",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R05",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R06",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R07",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R08",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R09",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R10",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R11",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R12",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R13",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R14",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R15",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R16",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R17",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R18",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R19",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R20",
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    },
+    "R2": {
+      "model": "gpt-4.1",
+      "solved": 0,
+      "total": 20,
+      "pass_rate": 0.0,
+      "details": [
+        {
+          "task_id": "R01",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R02",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R03",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R04",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R05",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R06",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R07",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R08",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R09",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R10",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R11",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R12",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R13",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R14",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R15",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R16",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R17",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R18",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R19",
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "R20",
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    }
+  },
+  "cells": {
+    "M0_R0": {
+      "M_level": "M0",
+      "R_level": "R0",
+      "model": "gpt-4.1-nano",
+      "C_solved": 0,
+      "C_total": 24,
+      "C_rate": 0.0,
+      "hidden_pass": 0,
+      "api_errors": 0,
+      "details": [
+        {
+          "task_id": "C01",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C02",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C03",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C04",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C05",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C06",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C07",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C08",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C09",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C10",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C11",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C12",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C13",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C14",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C15",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C16",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C17",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C18",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C19",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C20",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C21",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C22",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C23",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C24",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    },
+    "M0_R1": {
+      "M_level": "M0",
+      "R_level": "R1",
+      "model": "gpt-4.1-mini",
+      "C_solved": 0,
+      "C_total": 24,
+      "C_rate": 0.0,
+      "hidden_pass": 0,
+      "api_errors": 0,
+      "details": [
+        {
+          "task_id": "C01",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C02",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C03",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C04",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C05",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C06",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C07",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C08",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C09",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C10",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C11",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C12",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C13",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C14",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C15",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C16",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C17",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C18",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C19",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C20",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C21",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C22",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C23",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C24",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    },
+    "M0_R2": {
+      "M_level": "M0",
+      "R_level": "R2",
+      "model": "gpt-4.1",
+      "C_solved": 0,
+      "C_total": 24,
+      "C_rate": 0.0,
+      "hidden_pass": 0,
+      "api_errors": 0,
+      "details": [
+        {
+          "task_id": "C01",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C02",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C03",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C04",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C05",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C06",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C07",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C08",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C09",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C10",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C11",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C12",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C13",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C14",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C15",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C16",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C17",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C18",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C19",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C20",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C21",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C22",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C23",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C24",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    },
+    "M1_R0": {
+      "M_level": "M1",
+      "R_level": "R0",
+      "model": "gpt-4.1-nano",
+      "C_solved": 0,
+      "C_total": 24,
+      "C_rate": 0.0,
+      "hidden_pass": 0,
+      "api_errors": 0,
+      "details": [
+        {
+          "task_id": "C01",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C02",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C03",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C04",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C05",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C06",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C07",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C08",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C09",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C10",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C11",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C12",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C13",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C14",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C15",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C16",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C17",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C18",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C19",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C20",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C21",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C22",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C23",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C24",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    },
+    "M1_R1": {
+      "M_level": "M1",
+      "R_level": "R1",
+      "model": "gpt-4.1-mini",
+      "C_solved": 0,
+      "C_total": 24,
+      "C_rate": 0.0,
+      "hidden_pass": 0,
+      "api_errors": 0,
+      "details": [
+        {
+          "task_id": "C01",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C02",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C03",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C04",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C05",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C06",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C07",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C08",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C09",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C10",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C11",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C12",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C13",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C14",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C15",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C16",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C17",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C18",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C19",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C20",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C21",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C22",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C23",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C24",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    },
+    "M1_R2": {
+      "M_level": "M1",
+      "R_level": "R2",
+      "model": "gpt-4.1",
+      "C_solved": 0,
+      "C_total": 24,
+      "C_rate": 0.0,
+      "hidden_pass": 0,
+      "api_errors": 0,
+      "details": [
+        {
+          "task_id": "C01",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C02",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C03",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C04",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C05",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C06",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C07",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C08",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C09",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C10",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C11",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C12",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C13",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C14",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C15",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C16",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C17",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C18",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C19",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C20",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C21",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C22",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C23",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C24",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    },
+    "M2_R0": {
+      "M_level": "M2",
+      "R_level": "R0",
+      "model": "gpt-4.1-nano",
+      "C_solved": 0,
+      "C_total": 24,
+      "C_rate": 0.0,
+      "hidden_pass": 0,
+      "api_errors": 0,
+      "details": [
+        {
+          "task_id": "C01",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C02",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C03",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C04",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C05",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C06",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C07",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C08",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C09",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C10",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C11",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C12",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C13",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C14",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C15",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C16",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C17",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C18",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C19",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C20",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C21",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C22",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C23",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C24",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    },
+    "M2_R1": {
+      "M_level": "M2",
+      "R_level": "R1",
+      "model": "gpt-4.1-mini",
+      "C_solved": 0,
+      "C_total": 24,
+      "C_rate": 0.0,
+      "hidden_pass": 0,
+      "api_errors": 0,
+      "details": [
+        {
+          "task_id": "C01",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C02",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C03",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C04",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C05",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C06",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C07",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C08",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C09",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C10",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C11",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C12",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C13",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C14",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C15",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C16",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C17",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C18",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C19",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C20",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C21",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C22",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C23",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C24",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    },
+    "M2_R2": {
+      "M_level": "M2",
+      "R_level": "R2",
+      "model": "gpt-4.1",
+      "C_solved": 0,
+      "C_total": 24,
+      "C_rate": 0.0,
+      "hidden_pass": 0,
+      "api_errors": 0,
+      "details": [
+        {
+          "task_id": "C01",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C02",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C03",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C04",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C05",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C06",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C07",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C08",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C09",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C10",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C11",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C12",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C13",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C14",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C15",
+          "min_M_level": "M0",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C16",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C17",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C18",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C19",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C20",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C21",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C22",
+          "min_M_level": "M1",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C23",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        },
+        {
+          "task_id": "C24",
+          "min_M_level": "M2",
+          "hidden_pass": false,
+          "K_pass": false,
+          "S_pass": false,
+          "A_pass": false,
+          "pass": false,
+          "api_error": null
+        }
+      ]
+    }
+  },
+  "library_metrics_by_M_level": {
+    "M0": {
+      "n": 16,
+      "K": 1.0,
+      "S_mean_combined": 0.882812,
+      "S_weighted_mutation_kill_rate": 0.863636,
+      "A_any_verifiable_use": 0.375,
+      "M_rel": 1.0,
+      "K_rel": 1.0,
+      "S_rel": 1.0,
+      "A_rel": 1.0
+    },
+    "M1": {
+      "n": 33,
+      "K": 1.0,
+      "S_mean_combined": 0.92803,
+      "S_weighted_mutation_kill_rate": 0.885057,
+      "A_any_verifiable_use": 0.393939,
+      "M_rel": 2.0625,
+      "K_rel": 1.0,
+      "S_rel": 1.05122,
+      "A_rel": 1.050504
+    },
+    "M2": {
+      "n": 50,
+      "K": 1.0,
+      "S_mean_combined": 0.95,
+      "S_weighted_mutation_kill_rate": 0.92517,
+      "A_any_verifiable_use": 0.42,
+      "M_rel": 3.125,
+      "K_rel": 1.0,
+      "S_rel": 1.076107,
+      "A_rel": 1.12
+    }
+  },
+  "elapsed_sec": 56.49
+}

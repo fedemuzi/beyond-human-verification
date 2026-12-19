@@ -1,0 +1,5613 @@
+{
+  "created_at": "2026-12-19 15:20:05 UTC-3",
+  "seed": 20261219,
+  "repository": "https://github.com/more-itertools/more-itertools",
+  "commit_sha": "38a26e64cb4527d8130cc1c64bb182cd3841946e",
+  "more_itertools_version": "11.2.1",
+  "design": "{M0, M1, M2} x {R0, R1, R2} = 9 cells; R measured on independent pure-Python diagnostic bank; C on repository synthesis bank.",
+  "M_levels": {
+    "M0": {
+      "count": 16,
+      "functions": [
+        "all_unique",
+        "before_and_after",
+        "classify_unique",
+        "count_cycle",
+        "derangements",
+        "doublestarmap",
+        "ichunked",
+        "is_sorted",
+        "matmul",
+        "prepend",
+        "random_combination_with_replacement",
+        "split_when",
+        "totient",
+        "triplewise",
+        "unique_in_window",
+        "value_chain"
+      ]
+    },
+    "M1": {
+      "count": 33,
+      "functions": [
+        "all_unique",
+        "before_and_after",
+        "chunked_even",
+        "classify_unique",
+        "count_cycle",
+        "derangements",
+        "dotproduct",
+        "doublestarmap",
+        "filter_except",
+        "first_true",
+        "groupby_transform",
+        "ichunked",
+        "interleave_longest",
+        "is_sorted",
+        "iter_index",
+        "iterate",
+        "mark_ends",
+        "matmul",
+        "nth_combination",
+        "one",
+        "partial_product",
+        "polynomial_from_roots",
+        "powerset",
+        "prepend",
+        "random_combination_with_replacement",
+        "split_into",
+        "split_when",
+        "subslices",
+        "totient",
+        "triplewise",
+        "unique_in_window",
+        "unique_to_each",
+        "value_chain"
+      ]
+    },
+    "M2": {
+      "count": 50,
+      "functions": [
+        "all_unique",
+        "before_and_after",
+        "chunked_even",
+        "classify_unique",
+        "combination_index",
+        "combination_with_replacement_index",
+        "count_cycle",
+        "derangements",
+        "dotproduct",
+        "doublestarmap",
+        "duplicates_everseen",
+        "filter_except",
+        "first_true",
+        "groupby_transform",
+        "ichunked",
+        "ilen",
+        "interleave_longest",
+        "is_sorted",
+        "iter_index",
+        "iterate",
+        "map_reduce",
+        "mark_ends",
+        "matmul",
+        "nth_combination",
+        "one",
+        "partial_product",
+        "partition",
+        "polynomial_derivative",
+        "polynomial_from_roots",
+        "powerset",
+        "prepend",
+        "random_combination_with_replacement",
+        "repeat_each",
+        "repeatfunc",
+        "roundrobin",
+        "running_median",
+        "split_into",
+        "split_when",
+        "subslices",
+        "substrings_indexes",
+        "tail",
+        "takewhile_inclusive",
+        "totient",
+        "triplewise",
+        "unique_in_window",
+        "unique_to_each",
+        "unzip",
+        "value_chain",
+        "windowed_complete",
+        "zip_broadcast"
+      ]
+    }
+  },
+  "M_split_method": "Per stratum, functions sorted alphabetically then shuffled with random.Random(f'{SEED}:{stratum}'); nested prefixes assigned by largest-remainder quotas for 16 and 33.",
+  "M_stratum_allocation": {
+    "Augmenting": {
+      "total": 4,
+      "M0": 1,
+      "M1": 3,
+      "M2": 4
+    },
+    "Combinatorics": {
+      "total": 6,
+      "M0": 2,
+      "M1": 4,
+      "M2": 6
+    },
+    "Combining": {
+      "total": 6,
+      "M0": 2,
+      "M1": 4,
+      "M2": 6
+    },
+    "Grouping": {
+      "total": 6,
+      "M0": 2,
+      "M1": 4,
+      "M2": 6
+    },
+    "Math & Statistics": {
+      "total": 6,
+      "M0": 2,
+      "M1": 4,
+      "M2": 6
+    },
+    "Others & Utilities": {
+      "total": 4,
+      "M0": 1,
+      "M1": 3,
+      "M2": 4
+    },
+    "Selecting": {
+      "total": 8,
+      "M0": 3,
+      "M1": 5,
+      "M2": 8
+    },
+    "Summarizing": {
+      "total": 6,
+      "M0": 2,
+      "M1": 4,
+      "M2": 6
+    },
+    "Windowing": {
+      "total": 4,
+      "M0": 1,
+      "M1": 2,
+      "M2": 4
+    }
+  },
+  "library_metrics_by_M_level": {
+    "M0": {
+      "n": 16,
+      "K": 1.0,
+      "S_mean_combined": 0.882812,
+      "S_weighted_mutation_kill_rate": 0.863636,
+      "A_any_verifiable_use": 0.375,
+      "M_rel": 1.0,
+      "K_rel": 1.0,
+      "S_rel": 1.0,
+      "A_rel": 1.0
+    },
+    "M1": {
+      "n": 33,
+      "K": 1.0,
+      "S_mean_combined": 0.92803,
+      "S_weighted_mutation_kill_rate": 0.885057,
+      "A_any_verifiable_use": 0.393939,
+      "M_rel": 2.0625,
+      "K_rel": 1.0,
+      "S_rel": 1.05122,
+      "A_rel": 1.050504
+    },
+    "M2": {
+      "n": 50,
+      "K": 1.0,
+      "S_mean_combined": 0.95,
+      "S_weighted_mutation_kill_rate": 0.92517,
+      "A_any_verifiable_use": 0.42,
+      "M_rel": 3.125,
+      "K_rel": 1.0,
+      "S_rel": 1.076107,
+      "A_rel": 1.12
+    }
+  },
+  "functions": [
+    {
+      "name": "all_unique",
+      "stratum": "Summarizing",
+      "signature": "all_unique(iterable, key=None)",
+      "level_first_available": "M0",
+      "docstring_sha256": "6ae2d591c40bf5564735829e64e582547502654dad1f2aaaff8950e72d2c056b"
+    },
+    {
+      "name": "before_and_after",
+      "stratum": "Selecting",
+      "signature": "before_and_after(predicate, it)",
+      "level_first_available": "M0",
+      "docstring_sha256": "4e047f570d207d48d3f278c66c63e6651d255f00781ca8a2df0655fbfcc0cec7"
+    },
+    {
+      "name": "chunked_even",
+      "stratum": "Grouping",
+      "signature": "chunked_even(iterable, n)",
+      "level_first_available": "M1",
+      "docstring_sha256": "4c6b2eef8487926285762c540f76a8f004e5e51bea24a9f5ac15593454a09174"
+    },
+    {
+      "name": "classify_unique",
+      "stratum": "Selecting",
+      "signature": "classify_unique(iterable, key=None)",
+      "level_first_available": "M0",
+      "docstring_sha256": "3396489a6ca45b07a48354c0ef2f0f9806036e5b16ae158922e0b1d55b4857ec"
+    },
+    {
+      "name": "combination_index",
+      "stratum": "Combinatorics",
+      "signature": "combination_index(element, iterable)",
+      "level_first_available": "M2",
+      "docstring_sha256": "0dd0615ce8e1b1eaa3b4596f235f471a21b9855f088469073c6e95e6cc736ff0"
+    },
+    {
+      "name": "combination_with_replacement_index",
+      "stratum": "Combinatorics",
+      "signature": "combination_with_replacement_index(element, iterable)",
+      "level_first_available": "M2",
+      "docstring_sha256": "a4e4ea11cdc6f952208afa599c71d83917bca8bf648096f1950667057dd8f699"
+    },
+    {
+      "name": "count_cycle",
+      "stratum": "Augmenting",
+      "signature": "count_cycle(iterable, n=None)",
+      "level_first_available": "M0",
+      "docstring_sha256": "d8d88b6c4918460c8f96aaa25b130dd4d0455d3c4a94924747e0bb240bc76aa5"
+    },
+    {
+      "name": "derangements",
+      "stratum": "Combinatorics",
+      "signature": "derangements(iterable, r=None)",
+      "level_first_available": "M0",
+      "docstring_sha256": "3670b64e0476597b653c16bf7fd00bfc13f5409f0c145733164f652330cea805"
+    },
+    {
+      "name": "dotproduct",
+      "stratum": "Math & Statistics",
+      "signature": "dotproduct(vec1, vec2)",
+      "level_first_available": "M1",
+      "docstring_sha256": "fe78357a6acc36ca93751b4f367cacdf5f6ea48bbee9a030b9e8fde5b7e92222"
+    },
+    {
+      "name": "doublestarmap",
+      "stratum": "Others & Utilities",
+      "signature": "doublestarmap(func, iterable)",
+      "level_first_available": "M0",
+      "docstring_sha256": "acc8c2310f941b2b5a9ffe7d93ab18a5d44c67de06ed74d2879e4a874afa8b89"
+    },
+    {
+      "name": "duplicates_everseen",
+      "stratum": "Selecting",
+      "signature": "duplicates_everseen(iterable, key=None)",
+      "level_first_available": "M2",
+      "docstring_sha256": "c621bdbda7ed1e679a8287baf27247a368df7a1d53af78561387d317fc37bc64"
+    },
+    {
+      "name": "filter_except",
+      "stratum": "Selecting",
+      "signature": "filter_except(validator, iterable, *exceptions)",
+      "level_first_available": "M1",
+      "docstring_sha256": "ccdbd946d7cfb1eb05fa9ce0c4d8706b3a33dccf98cd661e9a5a2e1202e15559"
+    },
+    {
+      "name": "first_true",
+      "stratum": "Summarizing",
+      "signature": "first_true(iterable, default=None, pred=None)",
+      "level_first_available": "M1",
+      "docstring_sha256": "3908d565f874a61354517cec770f4446150cb8b4b74383602852a2d9a0404c5c"
+    },
+    {
+      "name": "groupby_transform",
+      "stratum": "Augmenting",
+      "signature": "groupby_transform(iterable, keyfunc=None, valuefunc=None, reducefunc=None)",
+      "level_first_available": "M1",
+      "docstring_sha256": "10be0c8885b7d585dad19472b187575e2f9166e97aa811c36f3efb854a940937"
+    },
+    {
+      "name": "ichunked",
+      "stratum": "Grouping",
+      "signature": "ichunked(iterable, n)",
+      "level_first_available": "M0",
+      "docstring_sha256": "8691a3d098aff93ca7664ffb125fc51c157925daa3ef1fe1df656d7db0a5ad8b"
+    },
+    {
+      "name": "ilen",
+      "stratum": "Summarizing",
+      "signature": "ilen(iterable)",
+      "level_first_available": "M2",
+      "docstring_sha256": "12bb984f04a40a58660604961cbd2d831569a815753021a09c66d83d98ea897f"
+    },
+    {
+      "name": "interleave_longest",
+      "stratum": "Combining",
+      "signature": "interleave_longest(*iterables)",
+      "level_first_available": "M1",
+      "docstring_sha256": "987928ffff5606487bf10f560b8752e7eb4418026dc196582a76414ea49a8fc0"
+    },
+    {
+      "name": "is_sorted",
+      "stratum": "Summarizing",
+      "signature": "is_sorted(iterable, key=None, reverse=False, strict=False)",
+      "level_first_available": "M0",
+      "docstring_sha256": "d2a78397104e84e46091e3fdce8ee11674755f8cf77a6a136303f5d41860bac1"
+    },
+    {
+      "name": "iter_index",
+      "stratum": "Others & Utilities",
+      "signature": "iter_index(iterable, value, start=0, stop=None)",
+      "level_first_available": "M1",
+      "docstring_sha256": "c4c1e90235fb8faadf80c8ff4fadf4412123dc4414b86b4ef9d0ab74454262ae"
+    },
+    {
+      "name": "iterate",
+      "stratum": "Others & Utilities",
+      "signature": "iterate(func, start)",
+      "level_first_available": "M1",
+      "docstring_sha256": "fb670eaa35f661a8eb4415905b60bf53b86f01f781d9d26d54c3e54ac0d13d58"
+    },
+    {
+      "name": "map_reduce",
+      "stratum": "Summarizing",
+      "signature": "map_reduce(iterable, keyfunc, valuefunc=None, reducefunc=None)",
+      "level_first_available": "M2",
+      "docstring_sha256": "30a1d7e2199b6e3057589e099df9c8939dc339394a43a5b32442deb9b900ced8"
+    },
+    {
+      "name": "mark_ends",
+      "stratum": "Augmenting",
+      "signature": "mark_ends(iterable)",
+      "level_first_available": "M1",
+      "docstring_sha256": "e57bf67aeae50977237bf27cf34d45cb464588c2d0964ca6ebfed70d3a4679f5"
+    },
+    {
+      "name": "matmul",
+      "stratum": "Math & Statistics",
+      "signature": "matmul(m1, m2)",
+      "level_first_available": "M0",
+      "docstring_sha256": "5135ba5dc084c5c24b1bd11b77f878baad1b4ddf8e9dbf18e7a6ab2c6cd0c8b1"
+    },
+    {
+      "name": "nth_combination",
+      "stratum": "Combinatorics",
+      "signature": "nth_combination(iterable, r, index)",
+      "level_first_available": "M1",
+      "docstring_sha256": "f435d3995f5e8d4771482b2dce91d4e2400df2faa407a174a48b83d173c7affe"
+    },
+    {
+      "name": "one",
+      "stratum": "Selecting",
+      "signature": "one(iterable, too_short=None, too_long=None)",
+      "level_first_available": "M1",
+      "docstring_sha256": "c9f86f3cd73b8bc9d48677bda7df54e3c901deebf235f899c118dd6890105c88"
+    },
+    {
+      "name": "partial_product",
+      "stratum": "Combining",
+      "signature": "partial_product(*iterables, repeat=1)",
+      "level_first_available": "M1",
+      "docstring_sha256": "64529b54fdd2a6076b4eb8f7fa396f88be760732e8805a7d6afcd0c9ace7356f"
+    },
+    {
+      "name": "partition",
+      "stratum": "Grouping",
+      "signature": "partition(pred, iterable)",
+      "level_first_available": "M2",
+      "docstring_sha256": "314d4d0ef5a5eccb9bfec4a455e8e07b658dae8fb4e9d800f690e04d1dc43a09"
+    },
+    {
+      "name": "polynomial_derivative",
+      "stratum": "Math & Statistics",
+      "signature": "polynomial_derivative(coefficients)",
+      "level_first_available": "M2",
+      "docstring_sha256": "6e599fc6e9453e2b525ac4bdb4a22b10a2ef97d835ff277d66562272f877e5f9"
+    },
+    {
+      "name": "polynomial_from_roots",
+      "stratum": "Math & Statistics",
+      "signature": "polynomial_from_roots(roots)",
+      "level_first_available": "M1",
+      "docstring_sha256": "0c7e1da7c435eeb46aa48f445d31c35b232d22fa917e963dca20c4efd620f7db"
+    },
+    {
+      "name": "powerset",
+      "stratum": "Combinatorics",
+      "signature": "powerset(iterable)",
+      "level_first_available": "M1",
+      "docstring_sha256": "ce38b881c8b6533b07cdcd0b28bc19b9ccc4bca07d00ef96c9a8a2570686e3ab"
+    },
+    {
+      "name": "prepend",
+      "stratum": "Combining",
+      "signature": "prepend(value, iterable)",
+      "level_first_available": "M0",
+      "docstring_sha256": "933d8cc7b67fbc2c6bb10cc5524b5d416912cf47db6d17f6c29fed104301b7ec"
+    },
+    {
+      "name": "random_combination_with_replacement",
+      "stratum": "Combinatorics",
+      "signature": "random_combination_with_replacement(iterable, r)",
+      "level_first_available": "M0",
+      "docstring_sha256": "77f6ad3b3e8ab664820c5271669ab108311d2da51b37f3f01c318c3f8485037e"
+    },
+    {
+      "name": "repeat_each",
+      "stratum": "Augmenting",
+      "signature": "repeat_each(iterable, n=2)",
+      "level_first_available": "M2",
+      "docstring_sha256": "402afcd1e9a0ec8915d6a72f073d2d03362008166f47d3dbe0022bf6bbe372a0"
+    },
+    {
+      "name": "repeatfunc",
+      "stratum": "Others & Utilities",
+      "signature": "repeatfunc(function, times=None, *args)",
+      "level_first_available": "M2",
+      "docstring_sha256": "eb0626be252d08c4a18b3cc8e2d7514eaf85475751219a95a23d09ee6c3f2f53"
+    },
+    {
+      "name": "roundrobin",
+      "stratum": "Combining",
+      "signature": "roundrobin(*iterables)",
+      "level_first_available": "M2",
+      "docstring_sha256": "e0023751da759d786d0ba2e1d5cfca66bc8d4a553e908cbb58a7929e239340fe"
+    },
+    {
+      "name": "running_median",
+      "stratum": "Math & Statistics",
+      "signature": "running_median(iterable, *, maxlen=None)",
+      "level_first_available": "M2",
+      "docstring_sha256": "750787ca61a85fc5f9a6375fde4674660a2a0003f6afc3019acb83b8dbf87704"
+    },
+    {
+      "name": "split_into",
+      "stratum": "Grouping",
+      "signature": "split_into(iterable, sizes)",
+      "level_first_available": "M1",
+      "docstring_sha256": "473c4f8a1f4dc819155d110b9a5fdc503e4208e6bdfe921445c93ff2d27d5e64"
+    },
+    {
+      "name": "split_when",
+      "stratum": "Grouping",
+      "signature": "split_when(iterable, pred, maxsplit=-1)",
+      "level_first_available": "M0",
+      "docstring_sha256": "cd963d585775e228e010dd3ae23c1adb8cd0a1b9c1acec979ee5123cb7536631"
+    },
+    {
+      "name": "subslices",
+      "stratum": "Windowing",
+      "signature": "subslices(iterable)",
+      "level_first_available": "M1",
+      "docstring_sha256": "c7cf15f275df260a40e96935ca80dadd9cd9080470b81c15c39ef01d0fc411d1"
+    },
+    {
+      "name": "substrings_indexes",
+      "stratum": "Windowing",
+      "signature": "substrings_indexes(seq, reverse=False)",
+      "level_first_available": "M2",
+      "docstring_sha256": "60505c5475dba9107da982729888be65c69124330ae4d0a89d69f8d554d1ec8f"
+    },
+    {
+      "name": "tail",
+      "stratum": "Selecting",
+      "signature": "tail(n, iterable)",
+      "level_first_available": "M2",
+      "docstring_sha256": "93bf1bad79706559af773449bf58130209cadabb3ffae35ba57696969378866e"
+    },
+    {
+      "name": "takewhile_inclusive",
+      "stratum": "Selecting",
+      "signature": "takewhile_inclusive(predicate, iterable)",
+      "level_first_available": "M2",
+      "docstring_sha256": "fe62109f59723e98a2d956b78466b8bc562eeac9a0f2a15c5bd81975f81423da"
+    },
+    {
+      "name": "totient",
+      "stratum": "Math & Statistics",
+      "signature": "totient(n)",
+      "level_first_available": "M0",
+      "docstring_sha256": "a9fb8fde916620c02dd98e28abc2ba34d648982e2069ac6a1378fceaec6ad07b"
+    },
+    {
+      "name": "triplewise",
+      "stratum": "Windowing",
+      "signature": "triplewise(iterable)",
+      "level_first_available": "M0",
+      "docstring_sha256": "ffdf7af4410adad554254c4dbeaa60e883b0cea6c40de058b1ab48c6937dbf6a"
+    },
+    {
+      "name": "unique_in_window",
+      "stratum": "Selecting",
+      "signature": "unique_in_window(iterable, n, key=None)",
+      "level_first_available": "M0",
+      "docstring_sha256": "e34f819560409b291d09bdd84b61cd422ea280df848724ff675cbe860368aca1"
+    },
+    {
+      "name": "unique_to_each",
+      "stratum": "Summarizing",
+      "signature": "unique_to_each(*iterables)",
+      "level_first_available": "M1",
+      "docstring_sha256": "6c24341b12100b37f73d99574ca0436382a79042617a0a0840b748cbd67ef04f"
+    },
+    {
+      "name": "unzip",
+      "stratum": "Grouping",
+      "signature": "unzip(iterable)",
+      "level_first_available": "M2",
+      "docstring_sha256": "19398827130ac1ccf5bcff9bf568f07d261cc597faf954d9e47cadde16fe826b"
+    },
+    {
+      "name": "value_chain",
+      "stratum": "Combining",
+      "signature": "value_chain(*args)",
+      "level_first_available": "M0",
+      "docstring_sha256": "96cd8ee7ef32c1e2eeb98a9474050960ebbfcd349e5ffdbf71b18cd7b0448d68"
+    },
+    {
+      "name": "windowed_complete",
+      "stratum": "Windowing",
+      "signature": "windowed_complete(iterable, n)",
+      "level_first_available": "M2",
+      "docstring_sha256": "337174dc9b118ce746be1e3eb335ce4a5fd98acb1be17d42fb1886a22aa9a0f5"
+    },
+    {
+      "name": "zip_broadcast",
+      "stratum": "Combining",
+      "signature": "zip_broadcast(*objects, scalar_types=(<class 'str'>, <class 'bytes'>), strict=False)",
+      "level_first_available": "M2",
+      "docstring_sha256": "d6c47ececbb602c1233e7c7da3c256c53ff83ac93822a4149b04c30527effc20"
+    }
+  ],
+  "R_diagnostic_bank": {
+    "count": 20,
+    "tasks": [
+      {
+        "id": "R01",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return a new list with the integers sorted in ascending order.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": [
+              -3,
+              -2,
+              1,
+              1,
+              4
+            ]
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": [
+              -5,
+              0,
+              2,
+              6
+            ]
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": [
+              -1,
+              0,
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": [
+              -2,
+              4,
+              4
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": [
+              7
+            ]
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": [
+              -4
+            ]
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": [
+              -10,
+              -6,
+              -1,
+              2,
+              3,
+              3,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R02",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return a new list with the elements in reverse order.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": [
+              -2,
+              1,
+              4,
+              1,
+              -3
+            ]
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": [
+              6,
+              -5,
+              0,
+              2
+            ]
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": [
+              0,
+              2,
+              3,
+              -1,
+              5
+            ]
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": [
+              -2,
+              4,
+              4
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": [
+              7
+            ]
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": [
+              -4
+            ]
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": [
+              -6,
+              2,
+              3,
+              -1,
+              8,
+              3,
+              -10
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R03",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return the list of cumulative prefix sums.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": [
+              -3,
+              -2,
+              2,
+              3,
+              1
+            ]
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": [
+              2,
+              2,
+              -3,
+              3
+            ]
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": [
+              5,
+              4,
+              7,
+              9,
+              9
+            ]
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": [
+              4,
+              8,
+              6
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": [
+              7
+            ]
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": [
+              -4
+            ]
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": [
+              -10,
+              -7,
+              1,
+              0,
+              3,
+              5,
+              -1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R04",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return the strictly positive integers, preserving order.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": [
+              1,
+              4,
+              1
+            ]
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": [
+              2,
+              6
+            ]
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": [
+              5,
+              3,
+              2
+            ]
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": [
+              4,
+              4
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": [
+              7
+            ]
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": [
+              3,
+              8,
+              3,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R05",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return the adjacent differences b - a for each consecutive pair (a, b).",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": [
+              4,
+              3,
+              -3,
+              -3
+            ]
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": [
+              -2,
+              -5,
+              11
+            ]
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": [
+              -6,
+              4,
+              -1,
+              -2
+            ]
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": [
+              0,
+              -6
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": [
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": [
+              13,
+              5,
+              -9,
+              4,
+              -1,
+              -8
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R06",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return the sum of its elements.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": 9
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": 6
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": 7
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": -4
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": -1
+          }
+        ]
+      },
+      {
+        "id": "R07",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return the number of elements.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": 4
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": 3
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": 7
+          }
+        ]
+      },
+      {
+        "id": "R08",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return the sorted list of its distinct elements (ascending).",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": [
+              -3,
+              -2,
+              1,
+              4
+            ]
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": [
+              -5,
+              0,
+              2,
+              6
+            ]
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": [
+              -1,
+              0,
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": [
+              -2,
+              4
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": [
+              7
+            ]
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": [
+              -4
+            ]
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": [
+              0
+            ]
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": [
+              -10,
+              -6,
+              -1,
+              2,
+              3,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R09",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the sum of the absolute values of its elements.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": 11
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": 13
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": 11
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": 10
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": 7
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": 4
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": 33
+          }
+        ]
+      },
+      {
+        "id": "R10",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the sum of the squares of its elements.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": 31
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": 65
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": 39
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": 36
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": 49
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": 16
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": 223
+          }
+        ]
+      },
+      {
+        "id": "R11",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return how many elements are even.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": 2
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": 2
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": 3
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": 4
+          }
+        ]
+      },
+      {
+        "id": "R12",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the sum of the strictly positive elements.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": 6
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": 8
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": 10
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": 8
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": 7
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": 16
+          }
+        ]
+      },
+      {
+        "id": "R13",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the number of distinct elements.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": 4
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": 4
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": 2
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": 6
+          }
+        ]
+      },
+      {
+        "id": "R14",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the maximum adjacent difference b - a (0 if fewer than 2 elements).",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": 4
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": 11
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": 4
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": 0
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": 13
+          }
+        ]
+      },
+      {
+        "id": "R15",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the squares of its elements sorted in ascending order.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": [
+              1,
+              1,
+              4,
+              9,
+              16
+            ]
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": [
+              0,
+              4,
+              25,
+              36
+            ]
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": [
+              0,
+              1,
+              4,
+              9,
+              25
+            ]
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": [
+              4,
+              16,
+              16
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": [
+              49
+            ]
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": [
+              16
+            ]
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": [
+              1,
+              4,
+              9,
+              9,
+              36,
+              64,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R16",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the even elements sorted in descending order.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": [
+              4,
+              -2
+            ]
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": [
+              6,
+              2,
+              0
+            ]
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": [
+              2,
+              0
+            ]
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": [
+              4,
+              4,
+              -2
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": [
+              -4
+            ]
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": [
+              8,
+              2,
+              -6,
+              -10
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R17",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the prefix sums of the reversed list.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": [
+              -2,
+              -1,
+              3,
+              4,
+              1
+            ]
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": [
+              6,
+              1,
+              1,
+              3
+            ]
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": [
+              0,
+              2,
+              5,
+              4,
+              9
+            ]
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": [
+              -2,
+              2,
+              6
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": [
+              7
+            ]
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": [
+              -4
+            ]
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": [
+              -6,
+              -4,
+              -1,
+              -2,
+              6,
+              9,
+              -1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "R18",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the sum of its three largest elements (all of them if fewer than three).",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": 6
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": 8
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": 10
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": 6
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": 7
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": -4
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": 14
+          }
+        ]
+      },
+      {
+        "id": "R19",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the sum of the distinct strictly positive elements.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": 8
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": 10
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": 4
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": 7
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": 13
+          }
+        ]
+      },
+      {
+        "id": "R20",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return how many odd elements remain after dropping the first element.",
+        "train_examples": [
+          {
+            "input": [
+              -3,
+              1,
+              4,
+              1,
+              -2
+            ],
+            "output": 2
+          },
+          {
+            "input": [
+              2,
+              0,
+              -5,
+              6
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              5,
+              -1,
+              3,
+              2,
+              0
+            ],
+            "output": 2
+          },
+          {
+            "input": [
+              4,
+              4,
+              -2
+            ],
+            "output": 0
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              7
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              -4
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              0,
+              0,
+              0
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              -10,
+              3,
+              8,
+              -1,
+              3,
+              2,
+              -6
+            ],
+            "output": 3
+          }
+        ]
+      }
+    ]
+  },
+  "C_synthesis_bank": {
+    "count": 24,
+    "tasks": [
+      {
+        "id": "C01",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return a list where each element is repeated twice consecutively.",
+        "canonical_primitives": [
+          "repeat_each"
+        ],
+        "canonical_primitive_levels": {
+          "repeat_each": "M2"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "repeat_each",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              1,
+              1,
+              3,
+              3,
+              2,
+              2,
+              2,
+              2,
+              6,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              -2,
+              -2,
+              0,
+              0,
+              4,
+              4,
+              4,
+              4,
+              1,
+              1
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              5,
+              5,
+              2,
+              2,
+              8,
+              8,
+              0,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": [
+              1,
+              1,
+              2,
+              2,
+              3,
+              3,
+              4,
+              4
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": [
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": [
+              5,
+              5
+            ]
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              -5,
+              -5,
+              0,
+              0,
+              2,
+              2,
+              7,
+              7,
+              2,
+              2,
+              0,
+              0,
+              9,
+              9,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C02",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return a list with 0 prepended at the start.",
+        "canonical_primitives": [
+          "prepend"
+        ],
+        "canonical_primitive_levels": {
+          "prepend": "M0"
+        },
+        "min_M_level": "M0",
+        "mutation_target": "prepend",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              0,
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              0,
+              -2,
+              0,
+              4,
+              4,
+              1
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              0,
+              5,
+              2,
+              8,
+              0,
+              3
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": [
+              0
+            ]
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": [
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": [
+              0,
+              5
+            ]
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": [
+              0,
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              0,
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C03",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return the list of overlapping consecutive triples (each as a list).",
+        "canonical_primitives": [
+          "triplewise"
+        ],
+        "canonical_primitive_levels": {
+          "triplewise": "M0"
+        },
+        "min_M_level": "M0",
+        "mutation_target": "triplewise",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              [
+                1,
+                3,
+                2
+              ],
+              [
+                3,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                6
+              ],
+              [
+                2,
+                6,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              [
+                -2,
+                0,
+                4
+              ],
+              [
+                0,
+                4,
+                4
+              ],
+              [
+                4,
+                4,
+                1
+              ]
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                2,
+                8,
+                0
+              ],
+              [
+                8,
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": [
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                2,
+                3,
+                4
+              ]
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": [
+              [
+                3,
+                3,
+                3
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              [
+                -5,
+                0,
+                2
+              ],
+              [
+                0,
+                2,
+                7
+              ],
+              [
+                2,
+                7,
+                2
+              ],
+              [
+                7,
+                2,
+                0
+              ],
+              [
+                2,
+                0,
+                9
+              ],
+              [
+                0,
+                9,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C04",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, split it into maximal non-decreasing consecutive runs and return the list of runs.",
+        "canonical_primitives": [
+          "split_when"
+        ],
+        "canonical_primitive_levels": {
+          "split_when": "M0"
+        },
+        "min_M_level": "M0",
+        "mutation_target": "split_when",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2,
+                6
+              ],
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              [
+                -2,
+                0,
+                4,
+                4
+              ],
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              [
+                5
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": [
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": [
+              [
+                5
+              ]
+            ]
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": [
+              [
+                3,
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              [
+                -5,
+                0,
+                2,
+                7
+              ],
+              [
+                2
+              ],
+              [
+                0,
+                9
+              ],
+              [
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C05",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, remove elements that repeat a value seen within the previous 3 emitted elements (sliding window of 3), preserving order.",
+        "canonical_primitives": [
+          "unique_in_window"
+        ],
+        "canonical_primitive_levels": {
+          "unique_in_window": "M0"
+        },
+        "min_M_level": "M0",
+        "mutation_target": "unique_in_window",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              1,
+              3,
+              2,
+              6,
+              0
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              -2,
+              0,
+              4,
+              1
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": [
+              0
+            ]
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": [
+              5
+            ]
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": [
+              3
+            ]
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              -5,
+              0,
+              2,
+              7,
+              0,
+              9,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C06",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return the elements that have already appeared earlier in the list, in order of appearance.",
+        "canonical_primitives": [
+          "duplicates_everseen"
+        ],
+        "canonical_primitive_levels": {
+          "duplicates_everseen": "M2"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "duplicates_everseen",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              2
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              4
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": []
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": [
+              3,
+              3,
+              3
+            ]
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C07",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return True if all elements are unique, else False.",
+        "canonical_primitives": [
+          "all_unique"
+        ],
+        "canonical_primitive_levels": {
+          "all_unique": "M0"
+        },
+        "min_M_level": "M0",
+        "mutation_target": "all_unique",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": false
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": false
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": true
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": true
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": true
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": true
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": true
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": false
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": false
+          }
+        ]
+      },
+      {
+        "id": "C08",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return its last 3 elements (or all elements if fewer than 3).",
+        "canonical_primitives": [
+          "tail"
+        ],
+        "canonical_primitive_levels": {
+          "tail": "M2"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "tail",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              2,
+              6,
+              0
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              4,
+              4,
+              1
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              8,
+              0,
+              3
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": [
+              0
+            ]
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": [
+              5
+            ]
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": [
+              3,
+              3,
+              3
+            ]
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              0,
+              9,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C09",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return the first strictly positive element, or -1 if there is none.",
+        "canonical_primitives": [
+          "first_true"
+        ],
+        "canonical_primitive_levels": {
+          "first_true": "M1"
+        },
+        "min_M_level": "M1",
+        "mutation_target": "first_true",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": 4
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": 1
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": -1
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": -1
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": 2
+          }
+        ]
+      },
+      {
+        "id": "C10",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return the prefix taken while elements are < 5, including the first element that is >= 5.",
+        "canonical_primitives": [
+          "takewhile_inclusive"
+        ],
+        "canonical_primitive_levels": {
+          "takewhile_inclusive": "M2"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "takewhile_inclusive",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              1,
+              3,
+              2,
+              2,
+              6
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              5
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": [
+              0
+            ]
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": [
+              5
+            ]
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": [
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              -5,
+              0,
+              2,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C11",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, split it into balanced consecutive chunks of maximum size 3 whose lengths differ by at most 1, and return the list of chunks.",
+        "canonical_primitives": [
+          "chunked_even"
+        ],
+        "canonical_primitive_levels": {
+          "chunked_even": "M1"
+        },
+        "min_M_level": "M1",
+        "mutation_target": "chunked_even",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              [
+                1,
+                3,
+                2
+              ],
+              [
+                2,
+                6,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              [
+                -2,
+                0,
+                4
+              ],
+              [
+                4,
+                1
+              ]
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": [
+              [
+                5
+              ]
+            ]
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": [
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              [
+                -5,
+                0,
+                2
+              ],
+              [
+                7,
+                2,
+                0
+              ],
+              [
+                9,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C12",
+        "expected_depth": 1,
+        "spec": "Given a list of integers, return the list of indices where the value 0 occurs.",
+        "canonical_primitives": [
+          "iter_index"
+        ],
+        "canonical_primitive_levels": {
+          "iter_index": "M1"
+        },
+        "min_M_level": "M1",
+        "mutation_target": "iter_index",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              5
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              1
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              3
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": []
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": [
+              0
+            ]
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              1,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C13",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the number of maximal non-decreasing consecutive runs.",
+        "canonical_primitives": [
+          "ilen",
+          "split_when"
+        ],
+        "canonical_primitive_levels": {
+          "ilen": "M2",
+          "split_when": "M0"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "split_when",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": 2
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": 1
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": 4
+          }
+        ]
+      },
+      {
+        "id": "C14",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return how many elements survive deduplication within a sliding window of 3.",
+        "canonical_primitives": [
+          "ilen",
+          "unique_in_window"
+        ],
+        "canonical_primitive_levels": {
+          "ilen": "M2",
+          "unique_in_window": "M0"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "unique_in_window",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": 4
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": 4
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": 7
+          }
+        ]
+      },
+      {
+        "id": "C15",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, deduplicate within a sliding window of 2 and return True if the surviving sequence is sorted ascending, else False.",
+        "canonical_primitives": [
+          "is_sorted",
+          "unique_in_window"
+        ],
+        "canonical_primitive_levels": {
+          "is_sorted": "M0",
+          "unique_in_window": "M0"
+        },
+        "min_M_level": "M0",
+        "mutation_target": "unique_in_window",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": false
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": false
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": false
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": true
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": true
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": true
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": true
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": true
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": false
+          }
+        ]
+      },
+      {
+        "id": "C16",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return how many elements had already appeared earlier in the list.",
+        "canonical_primitives": [
+          "ilen",
+          "duplicates_everseen"
+        ],
+        "canonical_primitive_levels": {
+          "ilen": "M2",
+          "duplicates_everseen": "M2"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "duplicates_everseen",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": 0
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": 0
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": 2
+          }
+        ]
+      },
+      {
+        "id": "C17",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, prepend 0 and then repeat each element of the result twice consecutively.",
+        "canonical_primitives": [
+          "repeat_each",
+          "prepend"
+        ],
+        "canonical_primitive_levels": {
+          "repeat_each": "M2",
+          "prepend": "M0"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "prepend",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              0,
+              0,
+              1,
+              1,
+              3,
+              3,
+              2,
+              2,
+              2,
+              2,
+              6,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              0,
+              0,
+              -2,
+              -2,
+              0,
+              0,
+              4,
+              4,
+              4,
+              4,
+              1,
+              1
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              0,
+              0,
+              5,
+              5,
+              2,
+              2,
+              8,
+              8,
+              0,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              3,
+              4,
+              4
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": [
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": [
+              0,
+              0,
+              5,
+              5
+            ]
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": [
+              0,
+              0,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              0,
+              0,
+              -5,
+              -5,
+              0,
+              0,
+              2,
+              2,
+              7,
+              7,
+              2,
+              2,
+              0,
+              0,
+              9,
+              9,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C18",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, take the overlapping consecutive triples and mark the ends, returning (is_first, is_last, triple) for each triple (as lists).",
+        "canonical_primitives": [
+          "mark_ends",
+          "triplewise"
+        ],
+        "canonical_primitive_levels": {
+          "mark_ends": "M1",
+          "triplewise": "M0"
+        },
+        "min_M_level": "M1",
+        "mutation_target": "triplewise",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              [
+                true,
+                false,
+                [
+                  1,
+                  3,
+                  2
+                ]
+              ],
+              [
+                false,
+                false,
+                [
+                  3,
+                  2,
+                  2
+                ]
+              ],
+              [
+                false,
+                false,
+                [
+                  2,
+                  2,
+                  6
+                ]
+              ],
+              [
+                false,
+                true,
+                [
+                  2,
+                  6,
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              [
+                true,
+                false,
+                [
+                  -2,
+                  0,
+                  4
+                ]
+              ],
+              [
+                false,
+                false,
+                [
+                  0,
+                  4,
+                  4
+                ]
+              ],
+              [
+                false,
+                true,
+                [
+                  4,
+                  4,
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              [
+                true,
+                false,
+                [
+                  5,
+                  2,
+                  8
+                ]
+              ],
+              [
+                false,
+                false,
+                [
+                  2,
+                  8,
+                  0
+                ]
+              ],
+              [
+                false,
+                true,
+                [
+                  8,
+                  0,
+                  3
+                ]
+              ]
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": [
+              [
+                true,
+                false,
+                [
+                  1,
+                  2,
+                  3
+                ]
+              ],
+              [
+                false,
+                true,
+                [
+                  2,
+                  3,
+                  4
+                ]
+              ]
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": [
+              [
+                true,
+                false,
+                [
+                  3,
+                  3,
+                  3
+                ]
+              ],
+              [
+                false,
+                true,
+                [
+                  3,
+                  3,
+                  3
+                ]
+              ]
+            ]
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              [
+                true,
+                false,
+                [
+                  -5,
+                  0,
+                  2
+                ]
+              ],
+              [
+                false,
+                false,
+                [
+                  0,
+                  2,
+                  7
+                ]
+              ],
+              [
+                false,
+                false,
+                [
+                  2,
+                  7,
+                  2
+                ]
+              ],
+              [
+                false,
+                false,
+                [
+                  7,
+                  2,
+                  0
+                ]
+              ],
+              [
+                false,
+                false,
+                [
+                  2,
+                  0,
+                  9
+                ]
+              ],
+              [
+                false,
+                true,
+                [
+                  0,
+                  9,
+                  1
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C19",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, split it into balanced chunks of maximum size 2 and return the number of chunks.",
+        "canonical_primitives": [
+          "ilen",
+          "chunked_even"
+        ],
+        "canonical_primitive_levels": {
+          "ilen": "M2",
+          "chunked_even": "M1"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "chunked_even",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": 2
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": 2
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": 4
+          }
+        ]
+      },
+      {
+        "id": "C20",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return True if its last 3 elements are all unique, else False.",
+        "canonical_primitives": [
+          "all_unique",
+          "tail"
+        ],
+        "canonical_primitive_levels": {
+          "all_unique": "M0",
+          "tail": "M2"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "tail",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": true
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": false
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": true
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": true
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": true
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": true
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": true
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": false
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": true
+          }
+        ]
+      },
+      {
+        "id": "C21",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return how many elements are in the prefix taken while elements are < 5, including the first element >= 5.",
+        "canonical_primitives": [
+          "ilen",
+          "takewhile_inclusive"
+        ],
+        "canonical_primitive_levels": {
+          "ilen": "M2",
+          "takewhile_inclusive": "M2"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "takewhile_inclusive",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": 4
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": 4
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": 4
+          }
+        ]
+      },
+      {
+        "id": "C22",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, deduplicate within a sliding window of 2, then return the first strictly positive surviving element, or -1 if none.",
+        "canonical_primitives": [
+          "first_true",
+          "unique_in_window"
+        ],
+        "canonical_primitive_levels": {
+          "first_true": "M1",
+          "unique_in_window": "M0"
+        },
+        "min_M_level": "M1",
+        "mutation_target": "unique_in_window",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": 4
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": 1
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": -1
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": -1
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": 5
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": 3
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": 2
+          }
+        ]
+      },
+      {
+        "id": "C23",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, keep the even elements (preserving order) and return the last 2 of them.",
+        "canonical_primitives": [
+          "tail",
+          "partition"
+        ],
+        "canonical_primitive_levels": {
+          "tail": "M2",
+          "partition": "M2"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "partition",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": [
+              6,
+              0
+            ]
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": [
+              4,
+              4
+            ]
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": [
+              8,
+              0
+            ]
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": [
+              2,
+              4
+            ]
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": []
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": [
+              0
+            ]
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": []
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C24",
+        "expected_depth": 2,
+        "spec": "Given a list of integers, return the number of contiguous non-empty subslices.",
+        "canonical_primitives": [
+          "ilen",
+          "subslices"
+        ],
+        "canonical_primitive_levels": {
+          "ilen": "M2",
+          "subslices": "M1"
+        },
+        "min_M_level": "M2",
+        "mutation_target": "subslices",
+        "train_examples": [
+          {
+            "input": [
+              1,
+              3,
+              2,
+              2,
+              6,
+              0
+            ],
+            "output": 21
+          },
+          {
+            "input": [
+              -2,
+              0,
+              4,
+              4,
+              1
+            ],
+            "output": 15
+          },
+          {
+            "input": [
+              5,
+              2,
+              8,
+              0,
+              3
+            ],
+            "output": 15
+          },
+          {
+            "input": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "output": 10
+          }
+        ],
+        "hidden_tests": [
+          {
+            "input": [],
+            "output": 0
+          },
+          {
+            "input": [
+              0
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              5
+            ],
+            "output": 1
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "output": 10
+          },
+          {
+            "input": [
+              -5,
+              0,
+              2,
+              7,
+              2,
+              0,
+              9,
+              1
+            ],
+            "output": 36
+          }
+        ]
+      }
+    ]
+  },
+  "grading_rules": {
+    "R_pass": "defines solve(xs); no third-party imports; passes all 5 hidden tests",
+    "C_pass": "hidden tests AND K (list vs one-shot generator equivalence; lazy outputs materialized) AND S (50 derandomized Hypothesis examples vs oracle + library-primitive mutation check) AND A (>=1 call to an allowed-M more_itertools function and no call to a more_itertools function outside the cell's M set)"
+  }
+}

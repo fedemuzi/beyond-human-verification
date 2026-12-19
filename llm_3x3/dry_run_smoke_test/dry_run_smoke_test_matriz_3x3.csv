@@ -1,0 +1,10 @@
+cell,M_level,R_level,model,C_solved,C_total,C_rate,hidden_pass,R_diagnostic_solved,R_diagnostic_total,R_diagnostic_rate,api_errors,dry_run
+M0_R0,M0,R0,gpt-4.1-nano,0,24,0.0,0,0,20,0.0,0,True
+M0_R1,M0,R1,gpt-4.1-mini,0,24,0.0,0,0,20,0.0,0,True
+M0_R2,M0,R2,gpt-4.1,0,24,0.0,0,0,20,0.0,0,True
+M1_R0,M1,R0,gpt-4.1-nano,0,24,0.0,0,0,20,0.0,0,True
+M1_R1,M1,R1,gpt-4.1-mini,0,24,0.0,0,0,20,0.0,0,True
+M1_R2,M1,R2,gpt-4.1,0,24,0.0,0,0,20,0.0,0,True
+M2_R0,M2,R0,gpt-4.1-nano,0,24,0.0,0,0,20,0.0,0,True
+M2_R1,M2,R1,gpt-4.1-mini,0,24,0.0,0,0,20,0.0,0,True
+M2_R2,M2,R2,gpt-4.1,0,24,0.0,0,0,20,0.0,0,True

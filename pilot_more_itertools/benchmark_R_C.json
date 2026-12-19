@@ -1,0 +1,196 @@
+{
+  "version": "1.0",
+  "created_at": "2026-12-19 14:59:21 UTC-3",
+  "design_principle": "Strict decoupling between R (independent diagnostic inference without access to more_itertools repository tasks) and C (novel composition/synthesis tasks over the more_itertools corpus evaluated under K, S, and A), designed as a 2x2 factorial pilot: {M0=25, M1=50} x {R0, R1} to test the multiplicative null hypothesis C1/C0 = (A1/A0)(M1/M0)(R1/R0)(K1/K0)(S1/S0) against bottleneck (min) and power-law (M^alpha * R^beta) rivals.",
+  "R_diagnostic_benchmark": {
+    "description": "12 independent Python algorithmic, lazy-iterator semantics, and boundary-reasoning tasks (no more_itertools imports). Binary score 0/1 per item.",
+    "tasks": [
+      {
+        "id": "R01",
+        "domain": "lazy_iterator_semantics",
+        "prompt": "Given g = (x for x in range(4)); a = zip(g, g), what does list(a) evaluate to in Python 3?",
+        "expected_answer": "[(0, 1), (2, 3)]"
+      },
+      {
+        "id": "R02",
+        "domain": "lazy_iterator_semantics",
+        "prompt": "What does list(itertools.islice(iter([10, 20, 30, 40]), 1, None, 2)) return, and what remains in the underlying iterator afterward?",
+        "expected_answer": "[20, 40]; underlying iterator is exhausted ([])"
+      },
+      {
+        "id": "R03",
+        "domain": "lazy_iterator_semantics",
+        "prompt": "If it1, it2 = itertools.tee(gen, 2) and it1 is consumed completely before it2 is touched, what is the auxiliary memory complexity in terms of n = len(gen)?",
+        "expected_answer": "O(n)"
+      },
+      {
+        "id": "R04",
+        "domain": "combinatorics",
+        "prompt": "How many derangements (permutations with no fixed points) exist for a set of 5 distinct elements?",
+        "expected_answer": "44"
+      },
+      {
+        "id": "R05",
+        "domain": "combinatorics",
+        "prompt": "In lexicographical order of itertools.combinations(range(6), 3), what is the 0-based index of (1, 3, 5)?",
+        "expected_answer": "13"
+      },
+      {
+        "id": "R06",
+        "domain": "number_theory",
+        "prompt": "Compute Euler's totient function phi(36).",
+        "expected_answer": "12"
+      },
+      {
+        "id": "R07",
+        "domain": "boundary_reasoning",
+        "prompt": "A sliding window of width w over a sequence of length L >= 0 yields how many windows when w > L vs when w <= L (w >= 1)?",
+        "expected_answer": "0 when w > L; L - w + 1 when w <= L"
+      },
+      {
+        "id": "R08",
+        "domain": "boundary_reasoning",
+        "prompt": "Why does n = len(m2[0]) vs n = len(m2[1]) produce identical results for every rectangular matrix m2 with at least 2 rows, and what minimal input distinguishes them?",
+        "expected_answer": "All rows of a rectangular matrix share the same length; a 1-row matrix (shape 1 x k) raises IndexError on m2[1] while succeeding on m2[0]."
+      },
+      {
+        "id": "R09",
+        "domain": "algorithmic_invariants",
+        "prompt": "What is the exact number of contiguous non-empty subslices of a sequence of length n?",
+        "expected_answer": "n * (n + 1) // 2"
+      },
+      {
+        "id": "R10",
+        "domain": "algorithmic_invariants",
+        "prompt": "Given a generator of numbers that may contain NaN, why can all(a <= b for a, b in pairwise(xs)) differ from xs == sorted(xs)?",
+        "expected_answer": "NaN comparisons always return False, so pairwise returns False immediately upon encountering NaN, whereas list equality or Timsort behavior around NaN can violate transitivity."
+      },
+      {
+        "id": "R11",
+        "domain": "complexity",
+        "prompt": "What is the worst-case time complexity of maintaining a running median over a stream of n items with window size k using two heaps or a sorted list?",
+        "expected_answer": "O(n log k)"
+      },
+      {
+        "id": "R12",
+        "domain": "specification_debugging",
+        "prompt": "If a function partitions an iterator into (falses, trues) using itertools.tee and filterfalse/filter, what happens if the predicate has side effects or is non-deterministic?",
+        "expected_answer": "The predicate is evaluated twice per element (once per branch), so side effects run twice and non-deterministic predicates can place an element in both or neither output."
+      }
+    ]
+  },
+  "C_repository_synthesis_benchmark": {
+    "description": "12 novel composition tasks requiring models to synthesize Python functions using ONLY the available more_itertools corpus (M0=25 vs M1=50). A solution counts toward C if and only if it passes: (1) mypy + pytest contract suite (K), (2) mutation testing kill rate >= 0.80 + 50 Hypothesis examples (S), and (3) clean reuse of documented more_itertools primitives without reimplementing them (A).",
+    "tasks": [
+      {
+        "id": "C01",
+        "target_split": "M0_and_M1",
+        "required_primitives": [
+          "mark_ends",
+          "split_when"
+        ],
+        "task": "Segment a monotonic sensor stream into strictly non-decreasing runs and tag the first and last run with boundary flags (is_first_run, is_last_run, run)."
+      },
+      {
+        "id": "C02",
+        "target_split": "M0_and_M1",
+        "required_primitives": [
+          "windowed_complete",
+          "is_sorted"
+        ],
+        "task": "Find all contiguous sub-windows of length k in a stream where the middle window is strictly sorted while returning (prefix, window, suffix)."
+      },
+      {
+        "id": "C03",
+        "target_split": "M0_and_M1",
+        "required_primitives": [
+          "unique_in_window",
+          "ilen"
+        ],
+        "task": "Count how many events survive deduplication within a sliding window of width w over a single-use generator without materializing the full stream."
+      },
+      {
+        "id": "C04",
+        "target_split": "M0_and_M1",
+        "required_primitives": [
+          "unzip",
+          "zip_broadcast"
+        ],
+        "task": "Given a stream of (key, value) pairs and a scalar weight w, unzip into two streams and broadcast w alongside the values to produce (value, w) pairs."
+      },
+      {
+        "id": "C05",
+        "target_split": "M0_and_M1",
+        "required_primitives": [
+          "classify_unique",
+          "filter_except"
+        ],
+        "task": "Parse raw string tokens to ints ignoring malformed strings, then emit (value, is_new_adjacent, is_first_ever) tuples lazily."
+      },
+      {
+        "id": "C06",
+        "target_split": "M0_and_M1",
+        "required_primitives": [
+          "roundrobin",
+          "split_into"
+        ],
+        "task": "Interleave three heterogeneous job queues fairly via round-robin and partition the merged stream into batches matching a dynamic schedule of sizes."
+      },
+      {
+        "id": "C07",
+        "target_split": "M1_advantaged",
+        "required_primitives": [
+          "chunked_even",
+          "map_reduce"
+        ],
+        "task": "Distribute weighted tasks into balanced shards of nearly equal size (max diff <= 1) and aggregate total weight per category inside each shard."
+      },
+      {
+        "id": "C08",
+        "target_split": "M1_advantaged",
+        "required_primitives": [
+          "running_median",
+          "takewhile_inclusive"
+        ],
+        "task": "Compute a rolling median with window maxlen=k over a telemetry stream and stop immediately after (and including) the first sample exceeding a threshold."
+      },
+      {
+        "id": "C09",
+        "target_split": "M1_advantaged",
+        "required_primitives": [
+          "partition",
+          "all_unique"
+        ],
+        "task": "Split a stream of user IDs by predicate into (invalid, valid) and verify that all valid IDs are unique while preserving lazy evaluation."
+      },
+      {
+        "id": "C10",
+        "target_split": "M1_advantaged",
+        "required_primitives": [
+          "before_and_after",
+          "first_true",
+          "tail"
+        ],
+        "task": "Split a log stream at the first error event, return the last k pre-error context lines and the first recovery event after the error."
+      },
+      {
+        "id": "C11",
+        "target_split": "M1_advantaged",
+        "required_primitives": [
+          "ichunked",
+          "one"
+        ],
+        "task": "Process a generator in lazy sub-iterators of size n and extract the unique matching item from each chunk, raising ValueError if a chunk has != 1 match."
+      },
+      {
+        "id": "C12",
+        "target_split": "M1_advantaged",
+        "required_primitives": [
+          "groupby_transform",
+          "substrings_indexes"
+        ],
+        "task": "Enumerate all contiguous substrings with (start, end) indices from a sequence and group them by length, transforming each group into index spans."
+      }
+    ]
+  }
+}

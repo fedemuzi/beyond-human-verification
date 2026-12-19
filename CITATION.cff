@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Beyond Human Verification / Más allá de la verificación humana"
+type: software
+authors:
+  - family-names: "Muzi"
+    given-names: "Federico"
+    email: "federicomuzi@gmail.com"
+version: "1.0.0"
+date-released: "2026-12-19"
+abstract: "Paper proposing the multiplicative framework C = A × (M × R × K × S), together with a reproducible empirical pilot on the Python library more-itertools (Phase 1 and a 2×2 factorial Phase 2 with deterministic program-synthesis solvers)."
+keywords:
+  - knowledge production
+  - human verification
+  - applicability
+  - falsifiability
+  - more-itertools
+license: CC-BY-4.0
+preferred-citation:
+  type: unpublished
+  title: "Más allá de la verificación humana: Conocimiento = Aplicabilidad × (Memoria × Razonamiento × Consistencia × Solidez)"
+  authors:
+    - family-names: "Muzi"
+      given-names: "Federico"
+  year: 2026

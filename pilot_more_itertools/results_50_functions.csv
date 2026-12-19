@@ -1,0 +1,51 @@
+name,stratum,raw_category,split,in_M0,in_M1,source_file,loc,mypy_pass,doctest_examples,doctest_failed,doctest_pass,pytest_tests,pytest_subtests,pytest_pass,K_pass,mutation_sites_total,mutants_tested,mutants_killed,mutants_timeout_killed,mutants_survived,mutation_kill_rate,fuzz_examples,fuzz_passed,S_combined,internal_caller_count,internal_callers,is_stdlib_recipe,A_any_verifiable_use
+mark_ends,Augmenting,Augmenting,M0,True,True,more_itertools/more.py,28,True,5,0,True,1,5,True,True,4,4,4,0,0,1.0,50,True,1.0,0,,False,False
+repeat_each,Augmenting,Augmenting,M0,True,True,more_itertools/more.py,7,True,1,0,True,6,0,True,True,1,1,1,0,0,1.0,50,True,1.0,1,more.count_cycle,False,True
+count_cycle,Augmenting,Augmenting,M1_only,False,True,more_itertools/more.py,15,True,1,0,True,3,0,True,True,2,2,2,2,0,1.0,50,True,1.0,0,,False,False
+groupby_transform,Augmenting,Augmenting,M1_only,False,True,more_itertools/more.py,48,True,11,0,True,4,0,True,True,0,0,0,0,0,,50,True,1.0,0,,False,False
+combination_index,Combinatorics,Combinatorics,M0,True,True,more_itertools/more.py,40,True,1,0,True,8,0,True,True,13,8,8,0,0,1.0,50,True,1.0,0,,False,False
+derangements,Combinatorics,Combinatorics,M0,True,True,more_itertools/more.py,61,True,7,0,True,4,5,True,True,0,0,0,0,0,,50,True,1.0,0,,False,False
+random_combination_with_replacement,Combinatorics,Combinatorics,M0,True,True,more_itertools/recipes.py,15,True,1,0,True,2,0,True,True,0,0,0,0,0,,50,True,1.0,0,,True,True
+combination_with_replacement_index,Combinatorics,Combinatorics,M1_only,False,True,more_itertools/more.py,41,True,1,0,True,10,84,True,True,16,8,8,0,0,1.0,50,True,1.0,0,,False,False
+nth_combination,Combinatorics,Combinatorics,M1_only,False,True,more_itertools/recipes.py,32,True,1,0,True,4,0,True,True,20,8,8,0,0,1.0,50,True,1.0,0,,True,True
+powerset,Combinatorics,Combinatorics,M1_only,False,True,more_itertools/recipes.py,19,True,3,0,True,1,0,True,True,2,2,2,0,0,1.0,50,True,1.0,1,more.partitions,True,True
+prepend,Combining,Combining,M0,True,True,more_itertools/recipes.py,13,True,3,0,True,2,0,True,True,0,0,0,0,0,,50,True,1.0,0,,True,True
+roundrobin,Combining,Combining,M0,True,True,more_itertools/recipes.py,16,True,1,0,True,2,0,True,True,2,2,2,0,0,1.0,50,True,1.0,0,,True,True
+zip_broadcast,Combining,Combining,M0,True,True,more_itertools/more.py,52,True,5,0,True,3,108,True,True,6,6,6,0,0,1.0,50,True,1.0,0,,False,False
+interleave_longest,Combining,Combining,M1_only,False,True,more_itertools/more.py,14,True,1,0,True,3,0,True,True,0,0,0,0,0,,50,True,1.0,0,,False,False
+partial_product,Combining,Combining,M1_only,False,True,more_itertools/more.py,28,True,1,0,True,8,0,True,True,2,2,2,0,0,1.0,50,True,1.0,0,,False,False
+value_chain,Combining,Combining,M1_only,False,True,more_itertools/more.py,35,True,4,0,True,7,0,True,True,0,0,0,0,0,,50,True,1.0,0,,False,False
+split_into,Grouping,Grouping,M0,True,True,more_itertools/more.py,43,True,4,0,True,16,0,True,True,1,1,1,0,0,1.0,50,True,1.0,0,,False,False
+split_when,Grouping,Grouping,M0,True,True,more_itertools/more.py,45,True,2,0,True,11,5,True,True,6,6,6,0,0,1.0,50,True,1.0,0,,False,False
+unzip,Grouping,Grouping,M0,True,True,more_itertools/more.py,39,True,4,0,True,5,0,True,True,2,2,2,0,0,1.0,50,True,1.0,0,,False,False
+chunked_even,Grouping,Grouping,M1_only,False,True,more_itertools/more.py,53,True,4,0,True,10,0,True,True,32,8,5,0,3,0.625,50,True,0.625,0,,False,False
+ichunked,Grouping,Grouping,M1_only,False,True,more_itertools/more.py,32,True,6,0,True,8,0,True,True,8,8,8,0,0,1.0,50,True,1.0,0,,False,False
+partition,Grouping,Grouping,M1_only,False,True,more_itertools/recipes.py,40,True,7,0,True,3,0,True,True,2,2,2,0,0,1.0,50,True,1.0,0,,True,True
+polynomial_derivative,Math & Statistics,Math,M0,True,True,more_itertools/recipes.py,17,True,3,0,True,1,6,True,True,1,1,1,0,0,1.0,50,True,1.0,0,,True,True
+polynomial_from_roots,Math & Statistics,Math,M0,True,True,more_itertools/recipes.py,20,True,2,0,True,2,4,True,True,2,2,2,0,0,1.0,50,True,1.0,0,,True,True
+totient,Math & Statistics,Integer math,M0,True,True,more_itertools/recipes.py,22,True,5,0,True,1,9,True,True,1,1,1,0,0,1.0,50,True,1.0,0,,True,True
+dotproduct,Math & Statistics,Math,M1_only,False,True,more_itertools/recipes.py,11,True,2,0,True,1,0,True,True,0,0,0,0,0,,50,True,1.0,0,,True,True
+matmul,Math & Statistics,Math,M1_only,False,True,more_itertools/recipes.py,13,True,1,0,True,2,0,True,True,1,1,0,0,1,0.0,50,True,0.0,0,,True,True
+running_median,Math & Statistics,Statistics,M1_only,False,True,more_itertools/recipes.py,35,True,2,0,True,3,6,True,True,4,4,4,0,0,1.0,50,True,1.0,1,recipes.running_statistics,True,True
+iterate,Others & Utilities,Others,M0,True,True,more_itertools/more.py,18,True,3,0,True,2,0,True,True,1,1,1,0,0,1.0,50,True,1.0,0,,False,False
+repeatfunc,Others & Utilities,Others,M0,True,True,more_itertools/recipes.py,25,True,8,0,True,4,0,True,True,1,1,1,1,0,1.0,50,True,1.0,0,,True,True
+doublestarmap,Others & Utilities,Others,M1_only,False,True,more_itertools/more.py,16,True,2,0,True,8,0,True,True,0,0,0,0,0,,50,True,1.0,0,,False,False
+iter_index,Others & Utilities,Others,M1_only,False,True,more_itertools/recipes.py,44,True,7,0,True,3,4,True,True,11,8,7,1,1,0.875,50,True,0.875,1,recipes.sieve,True,True
+classify_unique,Selecting,Selecting,M0,True,True,more_itertools/more.py,40,True,1,0,True,14,0,True,True,9,8,8,0,0,1.0,50,True,1.0,0,,False,False
+duplicates_everseen,Selecting,Selecting,M0,True,True,more_itertools/more.py,33,True,2,0,True,6,5,True,True,3,3,3,0,0,1.0,50,True,1.0,0,,False,False
+filter_except,Selecting,Selecting,M0,True,True,more_itertools/more.py,22,True,2,0,True,5,0,True,True,0,0,0,0,0,,50,True,1.0,0,,False,False
+unique_in_window,Selecting,Selecting,M0,True,True,more_itertools/more.py,47,True,5,0,True,3,8,True,True,14,8,5,0,3,0.625,50,True,0.625,0,,False,False
+before_and_after,Selecting,Selecting,M1_only,False,True,more_itertools/recipes.py,17,True,4,0,True,5,0,True,True,0,0,0,0,0,,50,True,1.0,0,,True,True
+one,Selecting,Selecting,M1_only,False,True,more_itertools/more.py,57,True,8,0,True,6,0,True,True,2,2,2,0,0,1.0,50,True,1.0,0,,False,False
+tail,Selecting,Selecting,M1_only,False,True,more_itertools/recipes.py,14,True,2,0,True,6,0,True,True,2,2,2,0,0,1.0,50,True,1.0,0,,True,True
+takewhile_inclusive,Selecting,Selecting,M1_only,False,True,more_itertools/more.py,12,True,1,0,True,3,0,True,True,1,1,1,0,0,1.0,50,True,1.0,0,,False,False
+ilen,Summarizing,Summarizing,M0,True,True,more_itertools/more.py,23,True,1,0,True,1,0,True,True,1,1,1,0,0,1.0,50,True,1.0,1,more.run_length,False,True
+is_sorted,Summarizing,Summarizing,M0,True,True,more_itertools/more.py,30,True,4,0,True,1,27,True,True,4,4,2,0,2,0.5,50,True,0.5,0,,False,False
+unique_to_each,Summarizing,Summarizing,M0,True,True,more_itertools/more.py,31,True,2,0,True,3,0,True,True,2,2,2,0,0,1.0,50,True,1.0,0,,False,False
+all_unique,Summarizing,Summarizing,M1_only,False,True,more_itertools/more.py,33,True,3,0,True,6,5,True,True,6,6,6,0,0,1.0,50,True,1.0,0,,False,False
+first_true,Summarizing,Summarizing,M1_only,False,True,more_itertools/recipes.py,18,True,3,0,True,4,0,True,True,0,0,0,0,0,,50,True,1.0,1,more.nth_prime,True,True
+map_reduce,Summarizing,Summarizing,M1_only,False,True,more_itertools/more.py,78,True,19,0,True,4,0,True,True,2,2,2,0,0,1.0,50,True,1.0,0,,False,False
+triplewise,Windowing,Windowing,M0,True,True,more_itertools/recipes.py,14,True,1,0,True,1,5,True,True,0,0,0,0,0,,50,True,1.0,0,,True,True
+windowed_complete,Windowing,Windowing,M0,True,True,more_itertools/more.py,38,True,3,0,True,4,4,True,True,8,8,7,0,1,0.875,50,True,0.875,0,,False,False
+subslices,Windowing,Windowing,M1_only,False,True,more_itertools/recipes.py,12,True,1,0,True,1,6,True,True,3,3,3,0,0,1.0,50,True,1.0,0,,True,True
+substrings_indexes,Windowing,Windowing,M1_only,False,True,more_itertools/more.py,32,True,1,0,True,5,0,True,True,9,8,8,0,0,1.0,50,True,1.0,0,,False,False

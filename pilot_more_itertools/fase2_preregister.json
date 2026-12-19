@@ -1,0 +1,279 @@
+{
+  "created_at": "2026-12-19 15:04:13 UTC-3",
+  "seed": 20261219,
+  "solver_type": "deterministic_algorithmic_program_synthesis (NOT frontier LLMs)",
+  "R_task_count": 20,
+  "C_task_count": 24,
+  "R_tasks": [
+    {
+      "id": "R01",
+      "expected_depth": 1,
+      "description": "Sort integers ascending"
+    },
+    {
+      "id": "R02",
+      "expected_depth": 1,
+      "description": "Reverse sequence"
+    },
+    {
+      "id": "R03",
+      "expected_depth": 1,
+      "description": "Cumulative prefix sums"
+    },
+    {
+      "id": "R04",
+      "expected_depth": 1,
+      "description": "Keep strictly positive integers"
+    },
+    {
+      "id": "R05",
+      "expected_depth": 1,
+      "description": "Adjacent differences b - a"
+    },
+    {
+      "id": "R06",
+      "expected_depth": 1,
+      "description": "Sum of elements"
+    },
+    {
+      "id": "R07",
+      "expected_depth": 1,
+      "description": "Count elements"
+    },
+    {
+      "id": "R08",
+      "expected_depth": 1,
+      "description": "Unique sorted elements"
+    },
+    {
+      "id": "R09",
+      "expected_depth": 2,
+      "description": "Sum of absolute values"
+    },
+    {
+      "id": "R10",
+      "expected_depth": 2,
+      "description": "Sum of squares"
+    },
+    {
+      "id": "R11",
+      "expected_depth": 2,
+      "description": "Count of even integers"
+    },
+    {
+      "id": "R12",
+      "expected_depth": 2,
+      "description": "Sum of strictly positive integers"
+    },
+    {
+      "id": "R13",
+      "expected_depth": 2,
+      "description": "Count of distinct elements"
+    },
+    {
+      "id": "R14",
+      "expected_depth": 2,
+      "description": "Maximum adjacent difference (0 if <2)"
+    },
+    {
+      "id": "R15",
+      "expected_depth": 2,
+      "description": "Sorted squares ascending"
+    },
+    {
+      "id": "R16",
+      "expected_depth": 2,
+      "description": "Even numbers sorted descending"
+    },
+    {
+      "id": "R17",
+      "expected_depth": 2,
+      "description": "Prefix sums of reversed sequence"
+    },
+    {
+      "id": "R18",
+      "expected_depth": 2,
+      "description": "Sum of top-3 largest elements"
+    },
+    {
+      "id": "R19",
+      "expected_depth": 2,
+      "description": "Sum of distinct positive elements"
+    },
+    {
+      "id": "R20",
+      "expected_depth": 2,
+      "description": "Count of odd elements after dropping first"
+    }
+  ],
+  "C_tasks": [
+    {
+      "id": "C01",
+      "quadrant": "M0_d1",
+      "expected_depth": 1,
+      "needs_M1": false,
+      "description": "Repeat each item twice"
+    },
+    {
+      "id": "C02",
+      "quadrant": "M0_d1",
+      "expected_depth": 1,
+      "needs_M1": false,
+      "description": "Prepend 0 to stream"
+    },
+    {
+      "id": "C03",
+      "quadrant": "M0_d1",
+      "expected_depth": 1,
+      "needs_M1": false,
+      "description": "Return overlapping triples"
+    },
+    {
+      "id": "C04",
+      "quadrant": "M0_d1",
+      "expected_depth": 1,
+      "needs_M1": false,
+      "description": "Split into non-decreasing runs"
+    },
+    {
+      "id": "C05",
+      "quadrant": "M0_d1",
+      "expected_depth": 1,
+      "needs_M1": false,
+      "description": "Deduplicate within sliding window of 3"
+    },
+    {
+      "id": "C06",
+      "quadrant": "M0_d1",
+      "expected_depth": 1,
+      "needs_M1": false,
+      "description": "Emit elements already seen earlier"
+    },
+    {
+      "id": "C07",
+      "quadrant": "M1_d1",
+      "expected_depth": 1,
+      "needs_M1": true,
+      "description": "Check if all elements are unique"
+    },
+    {
+      "id": "C08",
+      "quadrant": "M1_d1",
+      "expected_depth": 1,
+      "needs_M1": true,
+      "description": "Return last 3 elements"
+    },
+    {
+      "id": "C09",
+      "quadrant": "M1_d1",
+      "expected_depth": 1,
+      "needs_M1": true,
+      "description": "First strictly positive element or -1"
+    },
+    {
+      "id": "C10",
+      "quadrant": "M1_d1",
+      "expected_depth": 1,
+      "needs_M1": true,
+      "description": "Take while < 5 inclusive of first >= 5"
+    },
+    {
+      "id": "C11",
+      "quadrant": "M1_d1",
+      "expected_depth": 1,
+      "needs_M1": true,
+      "description": "Split into balanced chunks of max size 3"
+    },
+    {
+      "id": "C12",
+      "quadrant": "M1_d1",
+      "expected_depth": 1,
+      "needs_M1": true,
+      "description": "Indices where value 0 occurs"
+    },
+    {
+      "id": "C13",
+      "quadrant": "M0_d2",
+      "expected_depth": 2,
+      "needs_M1": false,
+      "description": "Count non-decreasing runs"
+    },
+    {
+      "id": "C14",
+      "quadrant": "M0_d2",
+      "expected_depth": 2,
+      "needs_M1": false,
+      "description": "Count items surviving window-3 deduplication"
+    },
+    {
+      "id": "C15",
+      "quadrant": "M0_d2",
+      "expected_depth": 2,
+      "needs_M1": false,
+      "description": "Check if window-2 deduplicated stream is sorted"
+    },
+    {
+      "id": "C16",
+      "quadrant": "M0_d2",
+      "expected_depth": 2,
+      "needs_M1": false,
+      "description": "Count duplicate occurrences ever seen"
+    },
+    {
+      "id": "C17",
+      "quadrant": "M0_d2",
+      "expected_depth": 2,
+      "needs_M1": false,
+      "description": "Prepend 0 then repeat each item twice"
+    },
+    {
+      "id": "C18",
+      "quadrant": "M0_d2",
+      "expected_depth": 2,
+      "needs_M1": false,
+      "description": "Mark ends of overlapping triples"
+    },
+    {
+      "id": "C19",
+      "quadrant": "M1_d2",
+      "expected_depth": 2,
+      "needs_M1": true,
+      "description": "Count balanced chunks of size 2"
+    },
+    {
+      "id": "C20",
+      "quadrant": "M1_d2",
+      "expected_depth": 2,
+      "needs_M1": true,
+      "description": "Check if last 3 elements are all unique"
+    },
+    {
+      "id": "C21",
+      "quadrant": "M1_d2",
+      "expected_depth": 2,
+      "needs_M1": true,
+      "description": "Count items taken while < 5 inclusive"
+    },
+    {
+      "id": "C22",
+      "quadrant": "M1_d2",
+      "expected_depth": 2,
+      "needs_M1": true,
+      "description": "First positive element after deduplicating window 2"
+    },
+    {
+      "id": "C23",
+      "quadrant": "M1_d2",
+      "expected_depth": 2,
+      "needs_M1": true,
+      "description": "Last 2 elements of even-partitioned stream"
+    },
+    {
+      "id": "C24",
+      "quadrant": "M1_d2",
+      "expected_depth": 2,
+      "needs_M1": true,
+      "description": "Count all contiguous non-empty subslices"
+    }
+  ]
+}
