@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Más allá de la verificación humana · Beyond Human Verification — C = A × (M × R × K × S)</title>
+<meta name="description" content="Página interactiva del paper de Federico Muzi: la fórmula C = A × (M × R × K × S), los pilotos empíricos en more-itertools y boltons, y el mapa del método.">
+<meta name="author" content="Federico Muzi">
+<style>
+:root{
+  --paper:#f7f3ea; --paper2:#fffdf8; --ink:#1f1d1a; --muted:#6b655c; --rule:#ddd5c5;
+  --accent:#8a3b2a; --accent2:#2f5d62; --gold:#b08a3e; --soft:#efe8d9; --min:#9a3412;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;line-height:1.6;font-size:17px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(247,243,234,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{font-size:15px;letter-spacing:.02em}
+.nav{display:flex;gap:16px;align-items:center}
+.nav a{color:var(--muted);text-decoration:none;font-size:14px}
+.nav a:hover{color:var(--accent)}
+.lang{display:inline-flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:transparent;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer;color:var(--muted)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--paper2)}
+header.hero{padding:56px 0 36px;border-bottom:1px solid var(--rule)}
+.kicker{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+ h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:14px 0 8px;font-weight:500}
+.subtitle{font-size:clamp(17px,2.2vw,21px);color:var(--muted);font-style:italic;margin:0 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:15px}
+.formula{display:inline-block;margin:26px 0 8px;padding:14px 22px;background:var(--paper2);border:1px solid var(--rule);border-radius:10px;font-size:clamp(22px,3.4vw,32px);letter-spacing:.02em}
+.formula .A{color:var(--accent)}
+.formula .m{color:var(--accent2)}
+.buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-block;padding:9px 16px;border-radius:8px;border:1px solid var(--ink);text-decoration:none;color:var(--ink);font-size:15px;background:transparent}
+.btn.primary{background:var(--ink);color:var(--paper2)}
+.btn:hover{border-color:var(--accent)}
+section{padding:48px 0;border-bottom:1px solid var(--rule)}
+h2{font-size:clamp(26px,3.4vw,34px);font-weight:500;margin:0 0 6px}
+h3{font-size:21px;font-weight:500;margin:28px 0 8px}
+.lead{color:var(--muted);max-width:760px;margin:0 0 22px}
+.grid{display:grid;gap:18px}
+.grid.two{grid-template-columns:1fr 1fr}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:12px;padding:20px}
+.factor-row{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.factor{flex:1 1 150px;border:1px solid var(--rule);border-radius:10px;padding:12px 14px;background:var(--paper2);border-top:4px solid var(--accent2)}
+.factor.ceiling{border-top-color:var(--accent);flex:0 1 220px}
+.factor b{font-size:26px;font-weight:500}
+.factor span{display:block;font-size:14px;color:var(--muted)}
+.times{align-self:center;font-size:24px;color:var(--muted)}
+.slider{margin:14px 0}
+.slider label{display:flex;justify-content:space-between;font-size:15px}
+.slider output{font-variant-numeric:tabular-nums;color:var(--accent2)}
+input[type=range]{width:100%;accent-color:var(--accent2)}
+input[type=range].a{accent-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.chip{border:1px solid var(--rule);background:var(--soft);border-radius:999px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+.chip:hover{border-color:var(--accent)}
+.readout{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+.readout div{background:var(--soft);border-radius:10px;padding:12px 14px}
+.readout small{display:block;color:var(--muted);font-size:13px}
+.readout strong{font-size:26px;font-weight:500;font-variant-numeric:tabular-nums}
+.meter{position:relative;height:26px;background:var(--soft);border-radius:6px;margin:10px 0 4px;overflow:hidden}
+.meter .fill{position:absolute;left:0;top:0;bottom:0;background:var(--accent2);transition:width .25s}
+.meter .limit{position:absolute;top:0;bottom:0;width:3px;background:var(--accent);transition:left .25s}
+.legend{font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin:0 4px 0 10px}
+.thesis{margin-top:18px;padding:14px 18px;border-left:4px solid var(--accent);background:var(--paper2);font-size:19px;font-style:italic}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button{border:1px solid var(--rule);background:var(--paper2);border-radius:999px;padding:7px 16px;font:inherit;font-size:15px;cursor:pointer;color:var(--muted)}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper2);border-color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+thead th{font-weight:500;color:var(--muted);font-size:13px;letter-spacing:.04em}
+.heat{display:grid;grid-template-columns:auto repeat(2,1fr);gap:6px;max-width:520px}
+.heat .h{font-size:13px;color:var(--muted);text-align:center;align-self:end;padding-bottom:4px}
+.heat .r{font-size:14px;color:var(--muted);align-self:center;padding-right:6px;white-space:nowrap}
+.cell{border-radius:10px;padding:14px;text-align:center;color:#fff}
+.cell b{display:block;font-size:26px;font-weight:500}
+.cell small{font-size:13px;opacity:.9}
+.note{font-size:14px;color:var(--muted)}
+.callout{margin-top:14px;padding:12px 16px;background:var(--soft);border-radius:10px;font-size:15px}
+.bars svg{width:100%;height:auto;display:block}
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:stretch}
+.step{background:var(--paper2);border:1px solid var(--rule);border-radius:12px;padding:18px;border-top:4px solid var(--accent2)}
+.step .n{font-size:13px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+.step h3{margin:6px 0 8px}
+.step p{margin:0;font-size:15px}
+.arrow{align-self:center;font-size:26px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--gold);color:#7a5d22;margin-top:10px}
+footer{padding:30px 0 44px;color:var(--muted);font-size:14px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em}
+[hidden]{display:none!important}
+@media (max-width:800px){.grid.two{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.arrow{transform:rotate(90deg);justify-self:center}.nav a.sec{display:none}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span class="brand sans" data-es="Más allá de la verificación humana" data-en="Beyond Human Verification">Más allá de la verificación humana</span>
+  <nav class="nav sans">
+    <a class="sec" href="#formula" data-es="Fórmula" data-en="Formula">Fórmula</a>
+    <a class="sec" href="#pilotos" data-es="Pilotos" data-en="Pilots">Pilotos</a>
+    <a class="sec" href="#metodo" data-es="Método" data-en="Method">Método</a>
+    <span class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" id="lang-es" aria-pressed="true">ES</button>
+      <button type="button" id="lang-en" aria-pressed="false">EN</button>
+    </span>
+  </nav>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div class="kicker sans" data-es="Paper · página interactiva" data-en="Paper · interactive page">Paper · página interactiva</div>
+  <h1 data-es="Más allá de la verificación humana" data-en="Beyond Human Verification">Más allá de la verificación humana</h1>
+  <p class="subtitle" data-es="Beyond Human Verification" data-en="Más allá de la verificación humana">Beyond Human Verification</p>
+  <div class="formula">C = <span class="A">A</span> × (<span class="m">M × R × K × S</span>)</div>
+  <div class="meta sans">
+    <span><b>Federico Muzi</b></span>
+    <span>v1.0.0</span>
+  </div>
+  <div class="buttons sans">
+    <a class="btn primary" href="https://doi.org/10.5281/zenodo.25427043" data-es="Preprint en Zenodo (DOI)" data-en="Preprint on Zenodo (DOI)">Preprint en Zenodo (DOI)</a>
+    <a class="btn" href="https://github.com/fedemuzi/beyond-human-verification" data-es="Repositorio en GitHub" data-en="GitHub repository">Repositorio en GitHub</a>
+  </div>
+</div></header>
+
+<section id="formula"><div class="wrap">
+  <h2 data-es="1 · Explorador interactivo de la fórmula" data-en="1 · Interactive formula explorer">1 · Explorador interactivo de la fórmula</h2>
+  <p class="lead" data-es="La máquina puede escalar cuatro factores: memoria, razonamiento, consistencia y solidez. El quinto, A, es la aplicabilidad, y queda fijado desde afuera por el propósito humano. Mové los controles para ver cómo A pone el techo a todo lo demás." data-en="The machine can scale four factors: memory, reasoning, consistency and soundness. The fifth, A, is applicability, set from outside by human purpose. Move the controls to see how A caps everything else.">La máquina puede escalar cuatro factores: memoria, razonamiento, consistencia y solidez. El quinto, A, es la aplicabilidad, y queda fijado desde afuera por el propósito humano. Mové los controles para ver cómo A pone el techo a todo lo demás.</p>
+
+  <div class="factor-row">
+    <div class="factor ceiling"><b style="color:var(--accent)">A</b><span data-es="Aplicabilidad · propósito humano (techo externo)" data-en="Applicability · human purpose (external ceiling)">Aplicabilidad · propósito humano (techo externo)</span></div>
+    <div class="times">×</div>
+    <div class="factor"><b style="color:var(--accent2)">M</b><span data-es="Memoria" data-en="Memory">Memoria</span></div>
+    <div class="times">×</div>
+    <div class="factor"><b style="color:var(--accent2)">R</b><span data-es="Razonamiento" data-en="Reasoning">Razonamiento</span></div>
+    <div class="times">×</div>
+    <div class="factor"><b style="color:var(--accent2)">K</b><span data-es="Consistencia" data-en="Consistency">Consistencia</span></div>
+    <div class="times">×</div>
+    <div class="factor"><b style="color:var(--accent2)">S</b><span data-es="Solidez" data-en="Soundness">Solidez</span></div>
+  </div>
+
+  <div class="grid two" style="margin-top:22px">
+    <div class="card">
+      <div class="chips sans" id="presets"></div>
+      <div id="sliders"></div>
+      <p class="note" data-es="Cada factor va de 0 a 1. El producto es ilustrativo: sirve para explorar la estructura de la fórmula, no es una medición." data-en="Each factor ranges from 0 to 1. The product is illustrative: it explores the structure of the formula and is not a measurement.">Cada factor va de 0 a 1. El producto es ilustrativo: sirve para explorar la estructura de la fórmula, no es una medición.</p>
+    </div>
+    <div class="card">
+      <div class="readout sans">
+        <div><small>M × R × K × S</small><strong id="out-mrks">—</strong></div>
+        <div><small>C = A × (M × R × K × S)</small><strong id="out-c" style="color:var(--accent)">—</strong></div>
+      </div>
+      <h3 class="sans" style="font-size:15px;margin:18px 0 4px" data-es="C frente a su techo" data-en="C against its ceiling">C frente a su techo</h3>
+      <div class="meter" role="img" aria-labelledby="meter-desc">
+        <div class="fill" id="meter-fill"></div>
+        <div class="limit" id="meter-limit"></div>
+      </div>
+      <div class="legend sans" id="meter-desc"><i style="background:var(--accent2)"></i><span data-es="C" data-en="C">C</span><i style="background:var(--accent)"></i><span data-es="techo fijado por A" data-en="ceiling set by A">techo fijado por A</span></div>
+      <p class="note" id="meter-note"></p>
+      <div class="thesis" data-es="«Quien fija el propósito fija el techo»" data-en="“Whoever sets the purpose sets the ceiling”">«Quien fija el propósito fija el techo»</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="pilotos"><div class="wrap">
+  <h2 data-es="2 · Pilotos empíricos interactivos" data-en="2 · Interactive empirical pilots">2 · Pilotos empíricos interactivos</h2>
+  <p class="lead" data-es="Dos pilotos con 24 tareas de C cada uno, en una grilla 2 × 2 de memoria (M₀ = 25 funciones, M₁ = 50) y razonamiento (R₀ y R₁). La fase 2 se ejecutó con dos solucionadores algorítmicos deterministas de síntesis de programas, no con LLMs." data-en="Two pilots with 24 C tasks each, on a 2 × 2 grid of memory (M₀ = 25 functions, M₁ = 50) and reasoning (R₀ and R₁). Phase 2 ran two deterministic algorithmic program-synthesis solvers, not LLMs.">Dos pilotos con 24 tareas de C cada uno, en una grilla 2 × 2 de memoria (M₀ = 25 funciones, M₁ = 50) y razonamiento (R₀ y R₁). La fase 2 se ejecutó con dos solucionadores algorítmicos deterministas de síntesis de programas, no con LLMs.</p>
+
+  <div class="tabs sans" role="tablist">
+    <button type="button" role="tab" data-dom="more" aria-selected="true">more-itertools</button>
+    <button type="button" role="tab" data-dom="boltons" aria-selected="false">boltons</button>
+    <button type="button" role="tab" data-dom="cmp" aria-selected="false" data-es="Comparativa" data-en="Comparison">Comparativa</button>
+  </div>
+
+  <div class="grid two" id="domain-view">
+    <div class="card">
+      <h3 id="grid-title" style="margin-top:0">more-itertools</h3>
+      <div class="heat" id="heat"></div>
+      <p class="note" style="margin-top:10px" data-es="Tareas de C resueltas sobre 24. Debajo, C / C₀ relativo a la celda M₀ × R₀." data-en="C tasks solved out of 24. Below, C / C₀ relative to the M₀ × R₀ cell.">Tareas de C resueltas sobre 24. Debajo, C / C₀ relativo a la celda M₀ × R₀.</p>
+      <div class="callout" id="domain-note"></div>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0" data-es="Modelos rivales: error medio absoluto (MAE)" data-en="Rival models: mean absolute error (MAE)">Modelos rivales: error medio absoluto (MAE)</h3>
+      <div class="bars" id="mae-bars"></div>
+      <p class="note" data-es="MAE sobre las 3 celdas no basales (M₁×R₀, M₀×R₁, M₁×R₁). Menos es mejor." data-en="MAE over the 3 non-baseline cells (M₁×R₀, M₀×R₁, M₁×R₁). Lower is better.">MAE sobre las 3 celdas no basales (M₁×R₀, M₀×R₁, M₁×R₁). Menos es mejor.</p>
+      <div class="callout" id="mae-note"></div>
+    </div>
+  </div>
+
+  <div id="cmp-view" hidden>
+    <div class="card">
+      <h3 style="margin-top:0" data-es="C resueltas y C / C₀ por celda" data-en="C solved and C / C₀ per cell">C resueltas y C / C₀ por celda</h3>
+      <div style="overflow-x:auto"><table id="cmp-grid"></table></div>
+      <div class="callout" data-es="En boltons la compuerta K baja C en M₁ × R₁ de 20/24 a 15/24: 5 de 20 soluciones (25 %) se filtran por apoyarse en funciones con errores reales de mypy." data-en="In boltons the K gate lowers C in M₁ × R₁ from 20/24 to 15/24: 5 of 20 solutions (25 %) are filtered out because they rely on functions with real mypy errors.">En boltons la compuerta K baja C en M₁ × R₁ de 20/24 a 15/24: 5 de 20 soluciones (25 %) se filtran por apoyarse en funciones con errores reales de mypy.</div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3 style="margin-top:0" data-es="MAE de los modelos rivales en ambos dominios" data-en="Rival-model MAE in both domains">MAE de los modelos rivales en ambos dominios</h3>
+      <div style="overflow-x:auto"><table id="cmp-mae"></table></div>
+      <div class="callout" data-es="El modelo de mínimo (cuello de botella) queda refutado en los dos dominios: su MAE es entre 3 y 10 veces mayor que el de los demás. La ventaja del multiplicativo sobre el aditivo aparece con claridad en boltons (MAE 0,125 frente a 0,333 para M × R frente a M + R); en more-itertools el aditivo quedó levemente por debajo (0,389 frente a 0,403)." data-en="The minimum (bottleneck) model is refuted in both domains: its MAE is 3 to 10 times larger than the others'. The multiplicative advantage over the additive model shows clearly in boltons (MAE 0.125 vs. 0.333 for M × R vs. M + R); in more-itertools the additive model came out slightly lower (0.389 vs. 0.403).">El modelo de mínimo (cuello de botella) queda refutado en los dos dominios: su MAE es entre 3 y 10 veces mayor que el de los demás. La ventaja del multiplicativo sobre el aditivo aparece con claridad en boltons (MAE 0,125 frente a 0,333 para M × R frente a M + R); en more-itertools el aditivo quedó levemente por debajo (0,389 frente a 0,403).</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="metodo"><div class="wrap">
+  <h2 data-es="3 · Mapa del método" data-en="3 · Method roadmap">3 · Mapa del método</h2>
+  <p class="lead" data-es="Del marco teórico a los pilotos verificados y al siguiente paso." data-en="From the theoretical framework to the verified pilots and the next step.">Del marco teórico a los pilotos verificados y al siguiente paso.</p>
+  <div class="flow">
+    <div class="step"><div class="n sans" data-es="Paso 1" data-en="Step 1">Paso 1</div><h3 data-es="Marco teórico" data-en="Theoretical framework">Marco teórico</h3><p data-es="C = A × (M × R × K × S): la máquina escala M, R, K y S, pero A, la aplicabilidad, la fija el propósito humano." data-en="C = A × (M × R × K × S): the machine scales M, R, K and S, but A, applicability, is set by human purpose.">C = A × (M × R × K × S): la máquina escala M, R, K y S, pero A, la aplicabilidad, la fija el propósito humano.</p></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="n sans" data-es="Paso 2" data-en="Step 2">Paso 2</div><h3 data-es="Dos pilotos empíricos 2 × 2" data-en="Two empirical 2 × 2 pilots">Dos pilotos empíricos 2 × 2</h3><p data-es="more-itertools y boltons: verificados y reproducibles desde el repositorio. Refutan el modelo de mínimo en ambos dominios." data-en="more-itertools and boltons: verified and reproducible from the repository. They refute the minimum model in both domains.">more-itertools y boltons: verificados y reproducibles desde el repositorio. Refutan el modelo de mínimo en ambos dominios.</p><span class="tag sans" data-es="Con solucionadores algorítmicos, no LLMs" data-en="With algorithmic solvers, not LLMs">Con solucionadores algorítmicos, no LLMs</span></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="n sans" data-es="Paso 3" data-en="Step 3">Paso 3</div><h3 data-es="Banco preregistrado 3 × 3" data-en="Pre-registered 3 × 3 harness">Banco preregistrado 3 × 3</h3><p data-es="llm_3x3/: grilla con tres niveles de memoria, lista para correr con LLMs de frontera." data-en="llm_3x3/: a grid with three memory levels, ready to run with frontier LLMs.">llm_3x3/: grilla con tres niveles de memoria, lista para correr con LLMs de frontera.</p><span class="tag sans" data-es="Preregistrado · todavía no corrido con LLMs" data-en="Pre-registered · not yet run with LLMs">Preregistrado · todavía no corrido con LLMs</span></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap sans">
+  <span>© Federico Muzi · v1.0.0 · </span><a href="https://doi.org/10.5281/zenodo.25427043" style="color:inherit">DOI 10.5281/zenodo.25427043</a> · <a href="https://github.com/fedemuzi/beyond-human-verification" style="color:inherit">GitHub</a>
+</div></footer>
+
+<script>
+(function(){
+  var lang = 'es';
+  function T(es, en){ return lang === 'es' ? es : en; }
+  function fmt(x, d){ var s = x.toFixed(d === undefined ? 3 : d); return lang === 'es' ? s.replace('.', ',') : s; }
+
+  // ---------- language ----------
+  function applyLang(){
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-es]').forEach(function(el){ el.textContent = el.getAttribute('data-' + lang); });
+    document.getElementById('lang-es').setAttribute('aria-pressed', lang === 'es');
+    document.getElementById('lang-en').setAttribute('aria-pressed', lang === 'en');
+    document.title = T('Más allá de la verificación humana', 'Beyond Human Verification') + ' — C = A × (M × R × K × S)';
+    buildPresets(); updateFormula(); renderDomain();
+  }
+  document.getElementById('lang-es').onclick = function(){ lang = 'es'; applyLang(); };
+  document.getElementById('lang-en').onclick = function(){ lang = 'en'; applyLang(); };
+
+  // ---------- formula explorer ----------
+  var F = {
+    A: {es:'A · Aplicabilidad (propósito humano)', en:'A · Applicability (human purpose)', v:0.8, a:true},
+    M: {es:'M · Memoria', en:'M · Memory', v:0.9},
+    R: {es:'R · Razonamiento', en:'R · Reasoning', v:0.9},
+    K: {es:'K · Consistencia', en:'K · Consistency', v:0.9},
+    S: {es:'S · Solidez', en:'S · Soundness', v:0.9}
+  };
+  var PRESETS = [
+    {es:'IA máxima sin propósito (A = 0)', en:'Maximum AI without purpose (A = 0)', v:{A:0, M:1, R:1, K:1, S:1}},
+    {es:'Piloto boltons M₁ × R₁ (K = 15/20 tras la compuerta)', en:'boltons pilot M₁ × R₁ (K = 15/20 after the gate)', v:{A:1, M:1, R:1, K:0.75, S:1}},
+    {es:'Equilibrado', en:'Balanced', v:{A:0.8, M:0.8, R:0.8, K:0.8, S:0.8}},
+    {es:'Reiniciar', en:'Reset', v:{A:0.8, M:0.9, R:0.9, K:0.9, S:0.9}}
+  ];
+  function buildSliders(){
+    var box = document.getElementById('sliders'); box.innerHTML = '';
+    Object.keys(F).forEach(function(k){
+      var d = document.createElement('div'); d.className = 'slider';
+      d.innerHTML = '<label class="sans" for="sl-'+k+'"><span>' + T(F[k].es, F[k].en) + '</span><output id="ov-'+k+'">' + F[k].v.toFixed(2) + '</output></label>' +
+        '<input type="range" id="sl-'+k+'" min="0" max="1" step="0.01" value="' + F[k].v + '"' + (F[k].a ? ' class="a"' : '') + '>';
+      box.appendChild(d);
+      d.querySelector('input').addEventListener('input', function(e){ F[k].v = parseFloat(e.target.value); updateFormula(); });
+    });
+  }
+  function buildPresets(){
+    var p = document.getElementById('presets'); p.innerHTML = '';
+    PRESETS.forEach(function(pr){
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = T(pr.es, pr.en);
+      b.onclick = function(){ Object.keys(pr.v).forEach(function(k){ F[k].v = pr.v[k]; var s = document.getElementById('sl-'+k); if (s) s.value = F[k].v; }); updateFormula(); };
+      p.appendChild(b);
+    });
+  }
+  function updateFormula(){
+    Object.keys(F).forEach(function(k){ var o = document.getElementById('ov-'+k); if (o) o.textContent = fmt(F[k].v, 2); });
+    var mrks = F.M.v * F.R.v * F.K.v * F.S.v, c = F.A.v * mrks;
+    document.getElementById('out-mrks').textContent = fmt(mrks);
+    document.getElementById('out-c').textContent = fmt(c);
+    document.getElementById('meter-fill').style.width = (c * 100) + '%';
+    document.getElementById('meter-limit').style.left = 'calc(' + (F.A.v * 100) + '% - 3px)';
+    var note;
+    if (F.A.v === 0) note = T('A = 0: aunque M, R, K y S estén al máximo, C queda en cero. Sin propósito, el techo es cero.', 'A = 0: even with M, R, K and S at their maximum, C stays at zero. Without purpose, the ceiling is zero.');
+    else if (mrks > 0.999) note = T('M, R, K y S al máximo: C llega justo hasta el techo que fija A (' + fmt(F.A.v, 2) + ').', 'M, R, K and S at maximum: C reaches exactly the ceiling set by A (' + fmt(F.A.v, 2) + ').');
+    else note = T('C = ' + fmt(c) + ' no puede superar el techo A = ' + fmt(F.A.v, 2) + ', por más que crezcan los factores de la máquina.', 'C = ' + fmt(c) + ' cannot exceed the ceiling A = ' + fmt(F.A.v, 2) + ', however much the machine factors grow.');
+    document.getElementById('meter-note').textContent = note;
+  }
+
+  // ---------- pilots (verified data) ----------
+  var D = {
+    more: {
+      name: 'more-itertools',
+      cells: {M0R0:{c:6, rel:1.0}, M1R0:{c:13, rel:13/6}, M0R1:{c:10, rel:10/6}, M1R1:{c:22, rel:22/6}},
+      note: {es:'M₁ × R₁ resuelve 22 de 24 tareas: C / C₀ = 3,667. R₀ = 8/20 y R₁ = 17/20 en el diagnóstico de razonamiento.',
+             en:'M₁ × R₁ solves 22 of 24 tasks: C / C₀ = 3.667. R₀ = 8/20 and R₁ = 17/20 in the reasoning diagnostic.'},
+      mae: [
+        {es:'Multiplicativo M × R', en:'Multiplicative M × R', v:0.402778, t:'mult'},
+        {es:'Multiplicativo 5 factores (A·M·R·K·S)', en:'Multiplicative 5-factor (A·M·R·K·S)', v:0.432074, t:'mult'},
+        {es:'Aditivo M + R', en:'Additive M + R', v:0.388889, t:'add'},
+        {es:'Aditivo 5 factores', en:'Additive 5-factor', v:0.3625, t:'add'},
+        {es:'Mínimo min(M, R)', en:'Minimum min(M, R)', v:1.166667, t:'min'},
+        {es:'Mínimo 5 factores', en:'Minimum 5-factor', v:1.506945, t:'min'}
+      ],
+      maeNote: {es:'El mínimo queda claramente refutado (MAE 1,167 y 1,507). En este dominio el aditivo tuvo un MAE levemente menor que el multiplicativo (0,389 frente a 0,403 para M + R frente a M × R).',
+                en:'The minimum model is clearly refuted (MAE 1.167 and 1.507). In this domain the additive model had a slightly lower MAE than the multiplicative one (0.389 vs. 0.403 for M + R vs. M × R).'}
+    },
+    boltons: {
+      name: 'boltons',
+      cells: {M0R0:{c:5, rel:1.0, k:4}, M1R0:{c:10, rel:2.0, k:8}, M0R1:{c:10, rel:2.0, k:9}, M1R1:{c:20, rel:4.0, k:15}},
+      note: {es:'M₁ × R₁ resuelve 20 de 24 tareas: C / C₀ = 4,000. Con la compuerta K (soluciones cuyas primitivas pasan mypy), baja a 15/24: un 25 % filtrado por errores reales de mypy. R₀ = 8/20 y R₁ = 17/20.',
+             en:'M₁ × R₁ solves 20 of 24 tasks: C / C₀ = 4.000. With the K gate (solutions whose primitives pass mypy), it drops to 15/24: 25 % filtered by real mypy errors. R₀ = 8/20 and R₁ = 17/20.'},
+      mae: [
+        {es:'Multiplicativo M × R', en:'Multiplicative M × R', v:0.125, t:'mult'},
+        {es:'Multiplicativo 5 factores (A·M·R·K·S)', en:'Multiplicative 5-factor (A·M·R·K·S)', v:0.39104, t:'mult'},
+        {es:'Aditivo M + R', en:'Additive M + R', v:0.333333, t:'add'},
+        {es:'Aditivo 5 factores', en:'Additive 5-factor', v:0.471331, t:'add'},
+        {es:'Mínimo min(M, R)', en:'Minimum min(M, R)', v:1.333333, t:'min'},
+        {es:'Mínimo 5 factores', en:'Minimum 5-factor', v:1.805555, t:'min'}
+      ],
+      maeNote: {es:'El mínimo queda refutado (MAE 1,333 y 1,806). Acá el multiplicativo M × R es el mejor (MAE 0,125), muy por debajo del aditivo M + R (0,333).',
+                en:'The minimum model is refuted (MAE 1.333 and 1.806). Here multiplicative M × R is best (MAE 0.125), far below additive M + R (0.333).'}
+    }
+  };
+  var domain = 'more';
+  var COLOR = {mult:'#2f5d62', add:'#b08a3e', min:'#9a3412'};
+  function rel(x){ return fmt(x, 3) + '×'; }
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+
+  function renderHeat(key){
+    var d = D[key], h = document.getElementById('heat');
+    var cells = [['M0R0','M0R1'],['M1R0','M1R1']];
+    var html = '<div></div><div class="h sans">R₀</div><div class="h sans">R₁</div>';
+    ['M₀','M₁'].forEach(function(ml, i){
+      html += '<div class="r sans">' + ml + '</div>';
+      cells[i].forEach(function(ck){
+        var c = d.cells[ck], shade = 0.35 + 0.6 * (c.c / 22);
+        html += '<div class="cell" style="background:rgba(47,93,98,' + shade.toFixed(2) + ')"><small class="sans">' + ml + ' × ' + (ck.indexOf('R0')>0?'R₀':'R₁') + '</small><b>' + c.c + ' / 24</b><small>' + rel(c.rel) + (c.k !== undefined ? ' · K: ' + c.k + '/24' : '') + '</small></div>';
+      });
+    });
+    h.innerHTML = html;
+    document.getElementById('grid-title').textContent = d.name;
+    document.getElementById('domain-note').textContent = T(d.note.es, d.note.en);
+  }
+  function renderMae(key){
+    var rows = D[key].mae, max = 2.0, W = 520, labW = 215, rowH = 34, H = rows.length * rowH + 22;
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="MAE">';
+    rows.forEach(function(r, i){
+      var y = i * rowH + 6, bw = (W - labW - 60) * r.v / max;
+      s += '<text x="' + (labW - 8) + '" y="' + (y + 17) + '" text-anchor="end" font-size="13" font-family="sans-serif" fill="#1f1d1a">' + esc(T(r.es, r.en)) + '</text>';
+      s += '<rect x="' + labW + '" y="' + y + '" width="' + Math.max(bw, 1) + '" height="22" rx="4" fill="' + COLOR[r.t] + '"/>';
+      s += '<text x="' + (labW + bw + 6) + '" y="' + (y + 16) + '" font-size="13" font-family="sans-serif" fill="#1f1d1a">' + fmt(r.v) + '</text>';
+    });
+    s += '</svg>';
+    document.getElementById('mae-bars').innerHTML = s;
+    document.getElementById('mae-note').textContent = T(D[key].maeNote.es, D[key].maeNote.en);
+  }
+  function renderCmp(){
+    var order = ['M0R0','M1R0','M0R1','M1R1'], labels = {'M0R0':'M₀ × R₀','M1R0':'M₁ × R₀','M0R1':'M₀ × R₁','M1R1':'M₁ × R₁'};
+    var t = '<thead><tr><th>' + T('Celda','Cell') + '</th><th>more-itertools C</th><th>more-itertools C / C₀</th><th>boltons C</th><th>boltons C / C₀</th><th>' + T('boltons con compuerta K','boltons with K gate') + '</th></tr></thead><tbody>';
+    order.forEach(function(ck){
+      var m = D.more.cells[ck], b = D.boltons.cells[ck];
+      t += '<tr><td>' + labels[ck] + '</td><td>' + m.c + ' / 24</td><td>' + rel(m.rel) + '</td><td>' + b.c + ' / 24</td><td>' + rel(b.rel) + '</td><td>' + b.k + ' / 24</td></tr>';
+    });
+    document.getElementById('cmp-grid').innerHTML = t + '</tbody>';
+    var mt = '<thead><tr><th>' + T('Modelo','Model') + '</th><th>more-itertools MAE</th><th>boltons MAE</th></tr></thead><tbody>';
+    D.more.mae.forEach(function(r, i){
+      var b = D.boltons.mae[i];
+      mt += '<tr><td><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:' + COLOR[r.t] + ';margin-right:8px"></span>' + esc(T(r.es, r.en)) + '</td><td>' + fmt(r.v) + '</td><td>' + fmt(b.v) + '</td></tr>';
+    });
+    document.getElementById('cmp-mae').innerHTML = mt + '</tbody>';
+  }
+  function renderDomain(){
+    var cmp = domain === 'cmp';
+    document.getElementById('domain-view').hidden = cmp;
+    document.getElementById('cmp-view').hidden = !cmp;
+    document.querySelectorAll('.tabs button').forEach(function(b){ b.setAttribute('aria-selected', b.dataset.dom === domain); });
+    if (!cmp){ renderHeat(domain); renderMae(domain); } else renderCmp();
+  }
+  document.querySelectorAll('.tabs button').forEach(function(b){ b.onclick = function(){ domain = b.dataset.dom; renderDomain(); }; });
+
+  buildSliders();
+  applyLang();
+})();
+</script>
+</body>
+</html>
