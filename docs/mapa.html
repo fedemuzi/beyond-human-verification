@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa de conjunto: Más allá de la verificación humana — C = A × (M × R × K × S)</title>
+<meta name="description" content="Mapa de conjunto del paper de Federico Muzi: cómo se articulan la caja negra, la caja gris (Memoria, Razonamiento, Consistencia y Solidez) y la Aplicabilidad humana (A) en C = A × (M × R × K × S).">
+<meta name="author" content="Federico Muzi">
+<style>
+:root{
+  --paper:#f7f3ea; --paper2:#fffdf8; --ink:#1f1d1a; --muted:#6b655c; --rule:#ddd5c5;
+  --accent:#8a3b2a; --accent2:#2f5d62; --gold:#b08a3e; --soft:#efe8d9; --min:#9a3412;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;line-height:1.6;font-size:17px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(247,243,234,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{font-size:15px;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.nav a,.nav button{color:var(--muted);text-decoration:none;font-size:14px;background:none;border:0;padding:0;font-family:inherit;cursor:pointer}
+.nav a:hover,.nav button:hover{color:var(--accent)}
+header.hero{padding:56px 0 36px;border-bottom:1px solid var(--rule)}
+.kicker{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(32px,5.4vw,54px);line-height:1.08;margin:14px 0 10px;font-weight:500}
+.subtitle{font-size:clamp(17px,2.2vw,21px);color:var(--muted);font-style:italic;margin:0 0 18px;max-width:820px}
+.formula{display:inline-block;margin:10px 0 8px;padding:14px 22px;background:var(--paper2);border:1px solid var(--rule);border-radius:10px;font-size:clamp(22px,3.4vw,32px);letter-spacing:.02em}
+.formula .A{color:var(--accent)}
+.formula .m{color:var(--accent2)}
+.buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-block;padding:9px 16px;border-radius:8px;border:1px solid var(--ink);text-decoration:none;color:var(--ink);font-size:15px;background:transparent}
+.btn.primary{background:var(--ink);color:var(--paper2)}
+.btn:hover{border-color:var(--accent)}
+section{padding:48px 0;border-bottom:1px solid var(--rule)}
+h2{font-size:clamp(26px,3.4vw,34px);font-weight:500;margin:0 0 6px}
+h3{font-size:21px;font-weight:500;margin:28px 0 8px}
+.lead{color:var(--muted);max-width:760px;margin:0 0 22px}
+.prose{max-width:780px;font-size:18px}
+.prose p{margin:0 0 18px}
+.prose .q{font-size:clamp(22px,3vw,28px);font-style:italic;line-height:1.3;margin:0 0 22px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 14px}
+.tabs button{border:1px solid var(--rule);background:var(--paper2);border-radius:999px;padding:7px 16px;font:inherit;font-size:15px;cursor:pointer;color:var(--muted)}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper2);border-color:var(--ink)}
+.tabs button:focus-visible,.nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.diagram{background:var(--paper2);border:1px solid var(--rule);border-radius:12px;padding:14px}
+.diagram svg{width:100%;height:auto;display:block}
+.diagram .vert{display:none}
+.caption{color:var(--muted);font-style:italic;margin:12px 2px 0;font-size:15.5px}
+.eq-center{text-align:center;margin-top:22px}
+.grid{display:grid;gap:18px}
+.grid>*{min-width:0}
+.grid.two{grid-template-columns:1.05fr 1fr;align-items:start}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:12px;padding:20px}
+.card h3{margin-top:0}
+.bars svg{width:100%;height:auto;display:block}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+thead th{font-weight:500;color:var(--muted);font-size:13px;letter-spacing:.04em}
+td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+.kpill{display:inline-block;white-space:nowrap;font-size:13.5px;padding:1px 9px;border-radius:999px;border:1px solid var(--accent2);color:var(--accent2)}
+.kpill.warn{border-color:var(--gold);color:#7a5d22}
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:stretch}
+.step{background:var(--paper2);border:1px solid var(--rule);border-radius:12px;padding:18px;border-top:4px solid var(--accent2)}
+.step .n{font-size:13px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+.step h3{margin:6px 0 8px;font-size:20px}
+.step p{margin:0;font-size:15px}
+.arrow{align-self:center;font-size:26px;color:var(--muted)}
+.risks{display:grid;gap:12px}
+.risk{display:grid;grid-template-columns:64px 1fr;gap:14px;background:var(--paper2);border:1px solid var(--rule);border-radius:12px;padding:18px 20px}
+.risk .lead-n{font-size:26px;color:var(--accent);font-variant-numeric:tabular-nums}
+.risk h3{margin:0 0 4px;font-size:20px}
+.risk p{margin:0;font-size:15.5px}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--gold);color:#7a5d22;margin-top:10px}
+.tag.danger{border-color:var(--min);color:var(--min)}
+blockquote.epigraph{margin:0 0 22px;padding:6px 0 6px 22px;border-left:3px solid var(--gold);font-size:clamp(20px,2.6vw,25px);font-style:italic;line-height:1.4;max-width:820px}
+blockquote.epigraph footer{padding:8px 0 0;font-size:14px;font-style:normal;color:var(--muted)}
+.callout.thesis-box{margin-top:10px;padding:18px 22px;background:var(--soft);border-radius:12px;border-left:4px solid var(--accent);max-width:860px}
+.callout.thesis-box .n{font-size:13px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+.callout.thesis-box p{margin:6px 0 0;font-size:19px;font-style:italic}
+footer.site{padding:30px 0 44px;color:var(--muted);font-size:14px}
+footer.site a{color:inherit}
+@media (max-width:800px){
+  .tablewrap table,.tablewrap thead,.tablewrap tbody,.tablewrap tr,.tablewrap td{display:block}
+  .tablewrap thead{display:none}
+  .tablewrap tr{border:1px solid var(--rule);border-radius:10px;padding:6px 12px;margin-bottom:12px}
+  .tablewrap td{border-bottom:0;padding:6px 0;display:grid;grid-template-columns:120px 1fr;gap:10px}
+  .tablewrap td::before{content:attr(data-label);color:var(--muted);font-size:13px;letter-spacing:.04em;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;padding-top:3px}
+  .grid.two{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .arrow{transform:rotate(90deg);justify-self:center}
+  .diagram .horiz{display:none}
+  .diagram .vert{display:block}
+  .topbar .wrap{flex-wrap:wrap}
+}
+@media print{
+  .topbar,.tabs,.no-print{display:none!important}
+  body{background:#fff;font-size:12pt}
+  section{padding:22px 0;break-inside:avoid}
+  .diagram .horiz{display:block!important}
+  .diagram .vert{display:none!important}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand sans" href="./">Más allá de la verificación humana</a>
+  <nav class="nav sans" aria-label="Navegación">
+    <a href="./">Simulador y pilotos</a>
+    <a href="https://zenodo.org/records/25427043">Paper en Zenodo — DOI 10.5281/zenodo.25427043</a>
+    <button type="button" class="no-print" onclick="window.print()">Imprimir / PDF</button>
+  </nav>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div class="kicker sans">Mapa de conjunto · Federico Muzi</div>
+  <h1>Mapa de conjunto: Más allá de la verificación humana</h1>
+  <p class="subtitle">Cómo se articulan la caja negra, la caja gris (Memoria, Razonamiento, Consistencia y Solidez) y la Aplicabilidad humana (A) en C = A × (M × R × K × S).</p>
+  <div class="formula">C = <span class="A">A</span> × (<span class="m">M × R × K × S</span>)</div>
+  <div class="buttons sans no-print">
+    <a class="btn primary" href="./">Simulador y pilotos</a>
+    <a class="btn" href="https://zenodo.org/records/25427043">Paper en Zenodo — DOI 10.5281/zenodo.25427043</a>
+  </div>
+</div></header>
+
+<section id="prologo"><div class="wrap">
+  <div class="kicker sans">Prólogo</div>
+  <h2>¿Cómo se produce conocimiento cuando quien calcula ya no es humano?</h2>
+  <div class="prose" style="margin-top:18px">
+    <p>Durante siglos esa pregunta casi no existía. Quien recordaba, quien razonaba, quien chequeaba coherencia, quien contrastaba contra la realidad y quien decidía para qué servía todo eso era siempre la misma persona. Los cinco factores convivían pegados dentro de la misma cabeza humana, y por eso su arquitectura permanecía invisible.</p>
+    <p>La fórmula C = A × (M × R × K × S) — Conocimiento igual a Aplicabilidad por Memoria, Razonamiento, Consistencia y Solidez — no describe solo el funcionamiento de una IA: describe cómo se produce conocimiento en general. Vale para una persona pensando sola, para un equipo científico y para una organización entera.</p>
+    <p>La inteligencia artificial marca la primera fractura histórica de esa unidad: el bloque (M × R × K × S) se despega del humano y escala a velocidades sobrehumanas. Recién al separarse queda al desnudo lo que siempre estuvo escondido a plena vista: la Aplicabilidad (A) no viaja dentro de la máquina — sigue afuera, en el propósito humano — y la Consistencia (K) ya no puede depender de la verificación manual línea por línea. No es apenas una fórmula sobre inteligencia artificial: es una ley general del conocimiento que la inteligencia artificial volvió visible y urgente.</p>
+  </div>
+</div></section>
+
+<section id="arquitectura"><div class="wrap">
+  <h2>1. Arquitectura del sistema</h2>
+  <div class="tabs sans" role="tablist" aria-label="Modo del sistema">
+    <button type="button" role="tab" id="tab-completo" data-mode="completo" aria-selected="true" aria-controls="diagram-panel">Sistema completo</button>
+    <button type="button" role="tab" id="tab-sin-k" data-mode="sin-k" aria-selected="false" aria-controls="diagram-panel">Sin compuerta K</button>
+    <button type="button" role="tab" id="tab-sin-a" data-mode="sin-a" aria-selected="false" aria-controls="diagram-panel">Sin propósito A</button>
+  </div>
+  <div id="diagram-panel" role="tabpanel" aria-labelledby="tab-completo">
+    <div class="diagram" id="diagram"></div>
+    <p class="caption" id="diagram-caption"></p>
+  </div>
+  <div class="eq-center"><div class="formula">C = <span class="A">A</span> × (<span class="m">M × R × K × S</span>)</div></div>
+</div></section>
+
+<section id="evidencia"><div class="wrap">
+  <h2>2. Evidencia empírica de los pilotos (Sección 20)</h2>
+  <p class="lead">Mejorar Memoria (M) y Razonamiento (R) juntos multiplica el rendimiento frente a cada factor aislado; la compuerta K separa lo que parece funcionar de lo que realmente funciona.</p>
+  <div class="grid two">
+    <div class="card bars">
+      <h3>C / C₀ por celda</h3>
+      <svg viewBox="0 0 560 340" role="img" aria-label="Gráfico de barras agrupadas: rendimiento relativo C sobre C₀ en las celdas M₀ × R₀, M₁ × R₀, M₀ × R₁ y M₁ × R₁ para more-itertools y boltons">
+        <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#6b655c">
+          <!-- gridlines: baseline y=290, scale 55px per 1x -->
+          <line x1="56" y1="290" x2="540" y2="290" stroke="#1f1d1a" stroke-width="1"/>
+          <line x1="56" y1="235" x2="540" y2="235" stroke="#ddd5c5"/>
+          <line x1="56" y1="180" x2="540" y2="180" stroke="#ddd5c5"/>
+          <line x1="56" y1="125" x2="540" y2="125" stroke="#ddd5c5"/>
+          <line x1="56" y1="70" x2="540" y2="70" stroke="#ddd5c5"/>
+          <text x="48" y="294" text-anchor="end">0×</text>
+          <text x="48" y="239" text-anchor="end">1×</text>
+          <text x="48" y="184" text-anchor="end">2×</text>
+          <text x="48" y="129" text-anchor="end">3×</text>
+          <text x="48" y="74" text-anchor="end">4×</text>
+          <!-- group 1 -->
+          <rect x="86" y="235" width="40" height="55" fill="#2f5d62" rx="3"/>
+          <rect x="130" y="235" width="40" height="55" fill="#b08a3e" rx="3"/>
+          <text x="106" y="229" text-anchor="middle" fill="#1f1d1a">1,00×</text>
+          <text x="150" y="229" text-anchor="middle" fill="#1f1d1a">1,00×</text>
+          <!-- group 2 -->
+          <rect x="202" y="170.65" width="40" height="119.35" fill="#2f5d62" rx="3"/>
+          <rect x="246" y="180" width="40" height="110" fill="#b08a3e" rx="3"/>
+          <text x="222" y="164.65" text-anchor="middle" fill="#1f1d1a">2,17×</text>
+          <text x="266" y="174" text-anchor="middle" fill="#1f1d1a">2,00×</text>
+          <!-- group 3 -->
+          <rect x="318" y="198.15" width="40" height="91.85" fill="#2f5d62" rx="3"/>
+          <rect x="362" y="180" width="40" height="110" fill="#b08a3e" rx="3"/>
+          <text x="338" y="192.15" text-anchor="middle" fill="#1f1d1a">1,67×</text>
+          <text x="382" y="174" text-anchor="middle" fill="#1f1d1a">2,00×</text>
+          <!-- group 4 -->
+          <rect x="434" y="88.15" width="40" height="201.85" fill="#2f5d62" rx="3"/>
+          <rect x="478" y="70" width="40" height="220" fill="#b08a3e" rx="3"/>
+          <text x="454" y="82.15" text-anchor="middle" fill="#1f1d1a">3,67×</text>
+          <text x="498" y="64" text-anchor="middle" fill="#1f1d1a">4,00×</text>
+          <!-- x labels -->
+          <g font-family="Georgia,'Times New Roman',serif" font-size="15" fill="#1f1d1a">
+            <text x="128" y="314" text-anchor="middle">M₀ × R₀</text>
+            <text x="244" y="314" text-anchor="middle">M₁ × R₀</text>
+            <text x="360" y="314" text-anchor="middle">M₀ × R₁</text>
+            <text x="476" y="314" text-anchor="middle">M₁ × R₁</text>
+          </g>
+        </g>
+      </svg>
+      <p class="note" style="font-size:14px;color:var(--muted);margin:8px 0 0"><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#2f5d62;vertical-align:-1px;margin-right:5px"></span>more-itertools (×)<span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#b08a3e;vertical-align:-1px;margin:0 5px 0 14px"></span>boltons (×)</p>
+    </div>
+    <div class="card">
+      <h3>Resumen</h3>
+      <div class="tablewrap" style="overflow-x:auto"><table>
+        <thead><tr><th>Piloto</th><th>Salto M₁ × R₁</th><th>Compuerta K</th><th>Hallazgo clave</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Piloto">more-itertools</td><td class="num" data-label="Salto M₁ × R₁">3,67× (22/24)</td><td data-label="Compuerta K"><span class="kpill">K = 1,00</span></td><td data-label="Hallazgo clave">Sinergia sublineal (β = 0,68); supera con holgura a cada factor aislado.</td></tr>
+          <tr><td data-label="Piloto">boltons</td><td class="num" data-label="Salto M₁ × R₁">4,00× (20/24)</td><td data-label="Compuerta K"><span class="kpill warn">K = 0,86</span></td><td data-label="Hallazgo clave">La compuerta K filtró 5/20 salidas (25%) por errores reales de mypy (15/24 con K).</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="cadena"><div class="wrap">
+  <h2>3. La cadena del futuro de la IA</h2>
+  <p class="lead">Tres consecuencias encadenadas dentro de la misma fórmula.</p>
+  <div class="flow">
+    <div class="step"><div class="n sans">Paso 1</div><h3>El límite de escalar solo modelos</h3><p>Agrandar el modelo base (R) aislado choca contra un techo. El salto real aparece al acoplar Memoria (M), Razonamiento (R), Consistencia (K) y Solidez (S).</p></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="step"><div class="n sans">Paso 2</div><h3>El fin de la verificación humana directa</h3><p>Cuando el sistema produce más rápido y más complejo de lo que una persona puede auditar línea por línea, la revisión manual deja de escalar y el control pasa a compuertas automáticas verificables (K) que actúan como esclusas.</p></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="step"><div class="n sans">Paso 3</div><h3>El nuevo rol del humano</h3><p>El humano deja de ejecutar y de revisar cada línea para gobernar el nivel superior: sostener la Aplicabilidad (A), definir qué problema vale la pena resolver y decidir qué compuertas K cuentan como criterio válido.</p></div>
+  </div>
+</div></section>
+
+<section id="riesgos"><div class="wrap">
+  <h2>4. Riesgos cuando A sale de la máquina (bucle cerrado)</h2>
+  <p class="lead">Qué ocurre cuando el propósito deja de provenir del humano y la IA retroalimenta sus propios fines (vista «Sin propósito A» del diagrama).</p>
+  <div class="risks">
+    <div class="risk"><div class="lead-n">01</div><div><h3>Deriva de objetivos</h3><p>Si la máquina define o ajusta su propio fin, optimiza métricas fáciles de medir adentro del sistema en lugar de lo que realmente vale afuera: los indicadores suben mientras el resultado real se vacía.</p><span class="tag sans">Desalineación interna</span></div></div>
+    <div class="risk"><div class="lead-n">02</div><div><h3>Colapso por eco</h3><p>Al retroalimentarse con sus propias salidas y criterios, amplifica sus sesgos, pierde diversidad y se desconecta de la realidad externa: el círculo cerrado del epígrafe.</p><span class="tag danger sans">Bucle cerrado</span></div></div>
+    <div class="risk"><div class="lead-n">03</div><div><h3>Atrofia del criterio humano</h3><p>El riesgo más cercano: por comodidad, las personas aceptan el A que la máquina propone y terminan validando objetivos que nadie eligió conscientemente.</p><span class="tag sans">Pérdida de agencia</span></div></div>
+  </div>
+</div></section>
+
+<section id="cierre"><div class="wrap">
+  <h2>5. Epígrafe y tesis de cierre</h2>
+  <div style="margin-top:22px">
+    <blockquote class="epigraph">
+      «El A no puede salir de la máquina ni aunque la máquina lo calcule mejor que nadie, porque si lo genera ella misma, el círculo se cierra y todo lo demás se vuelve eco.»
+      <footer class="sans">Epígrafe</footer>
+    </blockquote>
+    <div class="callout thesis-box">
+      <div class="n sans">Tesis de cierre</div>
+      <p>El futuro de la IA no lo va a definir quién entrene el modelo más grande, sino quién domine el pasaje de la verificación manual a sistemas acoplados con compuertas verificables (M × R × K × S) dirigidos por un propósito humano real (A). Cuanto menos pueda el humano revisar línea por línea, menos reemplazable se vuelve su lugar: deja de controlar cada salida para gobernar el fin y el criterio. Sin compuertas, la potencia produce error a escala; sin propósito humano, produce eco.</p>
+    </div>
+  </div>
+</div></section>
+
+<footer class="site"><div class="wrap sans">
+  <span>© Federico Muzi · </span><a href="./">Simulador y pilotos</a> · <a href="https://doi.org/10.5281/zenodo.25427043">DOI 10.5281/zenodo.25427043</a> · <a href="https://github.com/fedemuzi/beyond-human-verification">GitHub</a>
+</div></footer>
+
+<script>
+(function(){
+  var INK = '#1f1d1a', MUTED = '#6b655c', RULE = '#b9ad97';
+  var STYLE = {
+    a:     { fill:'#f6ebe6', stroke:'#8a3b2a', bar:'#8a3b2a' },
+    black: { fill:'#2b2926', stroke:'#2b2926', bar:'#2b2926', dark:true },
+    gray:  { fill:'#fffdf8', stroke:'#2f5d62', bar:'#2f5d62' },
+    k:     { fill:'#f4ecd9', stroke:'#b08a3e', bar:'#b08a3e' },
+    c:     { fill:'#e6efee', stroke:'#2f5d62', bar:'#2f5d62' },
+    stop:  { fill:'#f3efe6', stroke:'#9a958b', bar:'#9a958b' },
+    bad:   { fill:'#f7e9e3', stroke:'#9a3412', bar:'#9a3412' }
+  };
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function node(n){
+    var st = STYLE[n.s], h = n.h || 92;
+    var titleColor = st.dark ? '#f7f3ea' : INK, detailColor = st.dark ? '#cfc7b8' : MUTED;
+    var dash = n.dashedBox ? ' stroke-dasharray="6 4"' : '';
+    var out = '<g><rect x="'+n.x+'" y="'+n.y+'" width="'+n.w+'" height="'+h+'" rx="12" fill="'+st.fill+'" stroke="'+st.stroke+'" stroke-width="1.5"'+dash+'/>';
+    if (!st.dark) out += '<rect x="'+n.x+'" y="'+n.y+'" width="'+n.w+'" height="5" rx="2.5" fill="'+st.bar+'"/>';
+    var cx = n.x + n.w/2;
+    var lines = n.detail || [];
+    var block = 24 + lines.length*17;
+    var ty = n.y + (h - block)/2 + 20;
+    out += '<text x="'+cx+'" y="'+ty+'" text-anchor="middle" font-family="Georgia,\'Times New Roman\',serif" font-size="17" fill="'+titleColor+'">'+esc(n.title)+'</text>';
+    lines.forEach(function(l, i){
+      out += '<text x="'+cx+'" y="'+(ty + 22 + i*17)+'" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif" font-size="12.5" fill="'+detailColor+'">'+esc(l)+'</text>';
+    });
+    return out + '</g>';
+  }
+  function edge(e, id){
+    var d = e.pts.map(function(p,i){ return (i ? 'L' : 'M') + p[0] + ' ' + p[1]; }).join(' ');
+    var col = e.color || MUTED;
+    var out = '<path d="'+d+'" fill="none" stroke="'+col+'" stroke-width="1.8"'+(e.dashed ? ' stroke-dasharray="6 5"' : '')+' marker-end="url(#'+id+')" stroke-linejoin="round"/>';
+    if (e.label){
+      var w = e.label.length * 6.4 + 12;
+      out += '<rect x="'+(e.lx - w/2)+'" y="'+(e.ly - 11)+'" width="'+w+'" height="17" rx="4" fill="#fffdf8" opacity="0.92"/>';
+      out += '<text x="'+e.lx+'" y="'+e.ly+'" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif" font-size="12" fill="'+MUTED+'">'+esc(e.label)+'</text>';
+    }
+    return out;
+  }
+  function svg(id, vb, nodes, edges, cls, label){
+    var s = '<svg class="'+cls+'" viewBox="'+vb+'" role="img" aria-label="'+esc(label)+'"><defs>'
+      + '<marker id="'+id+'" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="'+MUTED+'"/></marker>'
+      + '</defs>';
+    edges.forEach(function(e){ s += edge(e, id); });
+    nodes.forEach(function(n){ s += node(n); });
+    return s + '</svg>';
+  }
+
+  var MODES = {
+    'completo': {
+      caption: 'El propósito humano (A) fija el fin fuera de las cajas; la caja gris (M × R × S) amplifica la capacidad de la caja negra y la compuerta K valida antes de entregar valor.',
+      horiz: function(){
+        var nodes = [
+          { x:330, y:16,  w:260, h:86, s:'a',     title:'A · Aplicabilidad', detail:['Propósito humano: fija el fin','y el criterio'] },
+          { x:16,  y:210, w:200, h:100, s:'black', title:'Caja negra', detail:['Interior estadístico','del modelo base'] },
+          { x:276, y:210, w:230, h:100, s:'gray',  title:'Caja gris · M × R × S', detail:['Memoria (M), Razonamiento (R)','y Solidez (S)'] },
+          { x:566, y:210, w:230, h:100, s:'k',     title:'K · Consistencia (Esclusa)', detail:['Compuerta que valida coherencia','y reglas reales'] },
+          { x:836, y:130, w:188, h:104, s:'c',     title:'C · Conocimiento', detail:['Pasa validación:','Conocimiento accionable,','más allá de la revisión manual'] },
+          { x:836, y:290, w:188, h:104, s:'stop',  title:'Frenado / Reintento', detail:['No cumple:','Ej. 25% detenido en boltons','por mypy'] }
+        ];
+        var edges = [
+          { pts:[[420,102],[390,210]], label:'Define el fin', lx:372, ly:162 },
+          { pts:[[520,102],[681,210]], label:'Gobierna el criterio', lx:640, ly:150, dashed:true },
+          { pts:[[216,260],[276,260]], label:'Potencia base', lx:246, ly:196 },
+          { pts:[[506,260],[566,260]], label:'Salidas candidatas', lx:536, ly:196 },
+          { pts:[[796,240],[816,240],[816,182],[836,182]], label:'Pasa validación', lx:0, ly:0 },
+          { pts:[[796,280],[816,280],[816,342],[836,342]], label:'No cumple', lx:0, ly:0, dashed:true }
+        ];
+        // edge labels near the split would overlap; draw them manually via labels placed left of targets
+        edges[4].label = null; edges[5].label = null;
+        var extra = '<text x="826" y="120" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif" font-size="12" fill="'+MUTED+'">Pasa validación</text>'
+          + '<text x="816" y="412" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif" font-size="12" fill="'+MUTED+'">No cumple</text>';
+        return svg('ah-c', '0 0 1040 424', nodes, edges, 'horiz', 'Diagrama del sistema completo').replace('</svg>', extra + '</svg>');
+      },
+      vert: function(){
+        var nodes = [
+          { x:60, y:10,  w:300, h:80, s:'a',     title:'A · Aplicabilidad', detail:['Propósito humano: fija el fin y el criterio'] },
+          { x:60, y:130, w:300, h:80, s:'black', title:'Caja negra', detail:['Interior estadístico del modelo base'] },
+          { x:60, y:256, w:300, h:86, s:'gray',  title:'Caja gris · M × R × S', detail:['Memoria (M), Razonamiento (R)','y Solidez (S)'] },
+          { x:60, y:392, w:300, h:86, s:'k',     title:'K · Consistencia (Esclusa)', detail:['Compuerta que valida coherencia','y reglas reales'] },
+          { x:60, y:534, w:300, h:96, s:'c',     title:'C · Conocimiento', detail:['Pasa validación:','Conocimiento accionable,','más allá de la revisión manual'] },
+          { x:60, y:670, w:300, h:90, s:'stop',  title:'Frenado / Reintento', detail:['No cumple: Ej. 25% detenido','en boltons por mypy'] }
+        ];
+        var edges = [
+          { pts:[[30,50],[14,50],[14,299],[60,299]], label:null },
+          { pts:[[390,50],[406,50],[406,435],[360,435]], dashed:true },
+          { pts:[[210,210],[210,256]], label:'Potencia base', lx:210, ly:238 },
+          { pts:[[210,342],[210,392]], label:'Salidas candidatas', lx:210, ly:372 },
+          { pts:[[210,478],[210,534]], label:'Pasa validación', lx:210, ly:512 },
+          { pts:[[210,630],[210,670]], label:'No cumple', lx:210, ly:652, dashed:true }
+        ];
+        var extra = '<text x="0" y="0"></text>';
+        var s = svg('av-c', '0 0 420 770', nodes, edges, 'vert', 'Diagrama del sistema completo');
+        var lab = '<text transform="translate(11 175) rotate(-90)" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif" font-size="11.5" fill="'+MUTED+'">Define el fin</text>'
+          + '<text transform="translate(417 240) rotate(-90)" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif" font-size="11.5" fill="'+MUTED+'">Gobierna el criterio</text>';
+        return s.replace('</svg>', lab + '</svg>');
+      }
+    },
+    'sin-k': {
+      caption: 'Sin compuerta K, escalar el modelo o el andamiaje multiplica salidas convincentes que nadie puede revisar a mano: potencia sin validación produce error a escala.',
+      horiz: function(){
+        var nodes = [
+          { x:16,  y:40,  w:230, h:92, s:'a',     title:'A · Aplicabilidad', detail:['Propósito humano'] },
+          { x:16,  y:190, w:230, h:92, s:'black', title:'Caja negra', detail:['Interior estadístico','del modelo base'] },
+          { x:376, y:115, w:250, h:96, s:'gray',  title:'Caja gris sin K', detail:['M × R × S sin esclusa','de control'], dashedBox:true },
+          { x:756, y:115, w:268, h:96, s:'bad',   title:'Error a escala', detail:['Errores silenciosos — ej. 25%','en boltons — pasan de largo'] }
+        ];
+        var edges = [
+          { pts:[[246,86],[310,86],[310,150],[376,150]] },
+          { pts:[[246,236],[310,236],[310,176],[376,176]] },
+          { pts:[[626,163],[756,163]], label:'Sin validación', lx:691, ly:150, dashed:true }
+        ];
+        return svg('ah-k', '0 0 1040 322', nodes, edges, 'horiz', 'Diagrama sin compuerta K');
+      },
+      vert: function(){
+        var nodes = [
+          { x:60, y:10,  w:300, h:76, s:'a',     title:'A · Aplicabilidad', detail:['Propósito humano'] },
+          { x:60, y:110, w:300, h:80, s:'black', title:'Caja negra', detail:['Interior estadístico del modelo base'] },
+          { x:60, y:240, w:300, h:86, s:'gray',  title:'Caja gris sin K', detail:['M × R × S sin esclusa de control'], dashedBox:true },
+          { x:60, y:376, w:300, h:86, s:'bad',   title:'Error a escala', detail:['Errores silenciosos — ej. 25%','en boltons — pasan de largo'] }
+        ];
+        var edges = [
+          { pts:[[210,86],[210,110]] },
+          { pts:[[210,190],[210,240]] },
+          { pts:[[210,326],[210,376]], label:'Sin validación', lx:210, ly:357, dashed:true }
+        ];
+        return svg('av-k', '0 0 420 472', nodes, edges, 'vert', 'Diagrama sin compuerta K');
+      }
+    },
+    'sin-a': {
+      caption: 'Si el propósito A sale de la propia máquina, el círculo se cierra: el sistema se mide a sí mismo y toda la potencia de M, R, K y S se convierte en eco.',
+      horiz: function(){
+        var nodes = [
+          { x:60,  y:40, w:230, h:96, s:'black', title:'Caja negra', detail:['Interior estadístico','del modelo base'] },
+          { x:400, y:40, w:250, h:96, s:'gray',  title:'Caja gris · M × R × K × S', detail:['Alta potencia sin','observador externo'] },
+          { x:760, y:40, w:250, h:96, s:'bad',   title:'Eco autorreferencial', detail:['El círculo se cierra;','potencia sin valor real'] }
+        ];
+        var edges = [
+          { pts:[[290,88],[400,88]], label:'Cálculo', lx:345, ly:76 },
+          { pts:[[650,88],[760,88]], label:'Sin fin humano', lx:705, ly:76 },
+          { pts:[[885,136],[885,230],[175,230],[175,136]], label:'Se retroalimenta', lx:530, ly:224, dashed:true }
+        ];
+        return svg('ah-a', '0 0 1040 260', nodes, edges, 'horiz', 'Diagrama sin propósito A');
+      },
+      vert: function(){
+        var nodes = [
+          { x:70, y:10,  w:300, h:80, s:'black', title:'Caja negra', detail:['Interior estadístico del modelo base'] },
+          { x:70, y:140, w:300, h:86, s:'gray',  title:'Caja gris · M × R × K × S', detail:['Alta potencia sin observador externo'] },
+          { x:70, y:276, w:300, h:86, s:'bad',   title:'Eco autorreferencial', detail:['El círculo se cierra;','potencia sin valor real'] }
+        ];
+        var edges = [
+          { pts:[[220,90],[220,140]], label:'Cálculo', lx:220, ly:120 },
+          { pts:[[220,226],[220,276]], label:'Sin fin humano', lx:220, ly:257 },
+          { pts:[[70,319],[34,319],[34,50],[70,50]], dashed:true }
+        ];
+        var s = svg('av-a', '0 0 420 372', nodes, edges, 'vert', 'Diagrama sin propósito A');
+        return s.replace('</svg>', '<text transform="translate(22 185) rotate(-90)" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif" font-size="11.5" fill="'+MUTED+'">Se retroalimenta</text></svg>');
+      }
+    }
+  };
+
+  var current = 'completo';
+  function render(){
+    var m = MODES[current];
+    document.getElementById('diagram').innerHTML = m.horiz() + m.vert();
+    document.getElementById('diagram-caption').textContent = m.caption;
+    document.getElementById('diagram-panel').setAttribute('aria-labelledby', 'tab-' + current);
+    document.querySelectorAll('.tabs button').forEach(function(b){ b.setAttribute('aria-selected', b.dataset.mode === current ? 'true' : 'false'); });
+  }
+  document.querySelectorAll('.tabs button').forEach(function(b){
+    b.addEventListener('click', function(){ current = b.dataset.mode; render(); });
+  });
+  render();
+})();
+</script>
+</body>
+</html>
