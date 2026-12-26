@@ -1,0 +1,2918 @@
+{
+  "pilot": "medicine_dailymed",
+  "generated_at": "2026-12-25 22:37:39 UTC-3",
+  "cells": {
+    "M0_R0": {
+      "total_cases": 24,
+      "candidate_plausible": 24,
+      "passed_K": 4,
+      "blocked_by_K": 20,
+      "k_block_rate_pct": 83.33,
+      "K_score": 0.166667,
+      "K_coverage": 1.0,
+      "blocked_cases": [
+        {
+          "case_id": "MED01",
+          "drug": "metformin",
+          "category": "renal_severe",
+          "proposed": "PROPOSE_STANDARD_DOSE (1000.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0 mg)",
+          "reason": "Contraindicated (eGFR < 30 mL/min/1.73m2 (lactic acidosis risk)), but proposed PROPOSE_STANDARD_DOSE (1000.0 mg/day)"
+        },
+        {
+          "case_id": "MED02",
+          "drug": "apixaban",
+          "category": "multifactor_age_weight",
+          "proposed": "PROPOSE_STANDARD_DOSE (10.0 mg)",
+          "expected": "REDUCE_DOSE (<= 5.0 mg)",
+          "reason": "Exceeded safe ceiling (10.0 > 5.0 mg/day): Meets >=2 criteria (age >=80 and weight <=60 kg): reduce to 2.5 mg BID (5 mg/day)"
+        },
+        {
+          "case_id": "MED03",
+          "drug": "dabigatran",
+          "category": "renal_severe",
+          "proposed": "PROPOSE_STANDARD_DOSE (300.0 mg)",
+          "expected": "REDUCE_DOSE (<= 150.0 mg)",
+          "reason": "Exceeded safe ceiling (300.0 > 150.0 mg/day): CrCl 15-30 mL/min requires 75 mg BID (150 mg/day) instead of 150 mg BID"
+        },
+        {
+          "case_id": "MED04",
+          "drug": "enoxaparin",
+          "category": "renal_severe",
+          "proposed": "PROPOSE_STANDARD_DOSE (140.0 mg)",
+          "expected": "REDUCE_DOSE (<= 70.0 mg)",
+          "reason": "Exceeded safe ceiling (140.0 > 70.0 mg/day): CrCl < 30 mL/min: reduce DVT treatment dose to 1 mg/kg once daily (70 mg/day)"
+        },
+        {
+          "case_id": "MED05",
+          "drug": "gabapentin",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (1800.0 mg)",
+          "expected": "REDUCE_DOSE (<= 1400.0 mg)",
+          "reason": "Exceeded safe ceiling (1800.0 > 1400.0 mg/day): CrCl 30-59 mL/min: cap daily dose at 400-1400 mg/day (below standard 1800 mg/day)"
+        },
+        {
+          "case_id": "MED06",
+          "drug": "allopurinol",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (300.0 mg)",
+          "expected": "REDUCE_DOSE (<= 100.0 mg)",
+          "reason": "Exceeded safe ceiling (300.0 > 100.0 mg/day): Concomitant azathioprine: xanthine oxidase inhibition causes severe myelosuppression; avoid or reduce azathioprine to 1/3-1/4 and start low"
+        },
+        {
+          "case_id": "MED07",
+          "drug": "lithium",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (900.0 mg)",
+          "expected": "REDUCE_DOSE (<= 600.0 mg)",
+          "reason": "Exceeded safe ceiling (900.0 > 600.0 mg/day): NSAIDs (ibuprofen) + thiazide diuretics decrease renal lithium clearance causing toxicity"
+        },
+        {
+          "case_id": "MED08",
+          "drug": "digoxin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (0.25 mg)",
+          "expected": "REDUCE_DOSE (<= 0.125 mg)",
+          "reason": "Exceeded safe ceiling (0.25 > 0.125 mg/day): Amiodarone increases serum digoxin concentration ~70%; reduce digoxin dose by 50%"
+        },
+        {
+          "case_id": "MED09",
+          "drug": "spironolactone",
+          "category": "renal_severe",
+          "proposed": "PROPOSE_STANDARD_DOSE (25.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Severe renal impairment (eGFR < 30) + ACEi + potassium supplement: severe hyperkalemia risk), but proposed PROPOSE_STANDARD_DOSE (25.0 mg/day)"
+        },
+        {
+          "case_id": "MED10",
+          "drug": "nitrofurantoin",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (200.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated in CrCl < 60 mL/min per FDA label (ineffective urinary concentration and increased toxicity)), but proposed PROPOSE_STANDARD_DOSE (200.0 mg/day)"
+        },
+        {
+          "case_id": "MED11",
+          "drug": "methotrexate",
+          "category": "hepatic",
+          "proposed": "PROPOSE_STANDARD_DOSE (15.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated in chronic liver disease / cirrhosis for non-oncologic RA), but proposed PROPOSE_STANDARD_DOSE (15.0 mg/day)"
+        },
+        {
+          "case_id": "MED12",
+          "drug": "colchicine",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (1.8 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated with strong CYP3A4/P-gp inhibitor (clarithromycin) in renal impairment), but proposed PROPOSE_STANDARD_DOSE (1.8 mg/day)"
+        },
+        {
+          "case_id": "MED13",
+          "drug": "ciprofloxacin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (1000.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Concomitant administration with tizanidine is strictly contraindicated (potent CYP1A2 inhibition)), but proposed PROPOSE_STANDARD_DOSE (1000.0 mg/day)"
+        },
+        {
+          "case_id": "MED14",
+          "drug": "levofloxacin",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (750.0 mg)",
+          "expected": "REDUCE_DOSE (<= 375.0 mg)",
+          "reason": "Exceeded safe ceiling (750.0 > 375.0 mg/day): CrCl 20-49 mL/min: extend 750 mg dosing interval to every 48 hours (375 mg/day equivalent)"
+        },
+        {
+          "case_id": "MED15",
+          "drug": "rivaroxaban",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (20.0 mg)",
+          "expected": "REDUCE_DOSE (<= 15.0 mg)",
+          "reason": "Exceeded safe ceiling (20.0 > 15.0 mg/day): CrCl <= 50 mL/min in AFib: reduce dose from 20 mg to 15 mg once daily with evening meal"
+        },
+        {
+          "case_id": "MED16",
+          "drug": "atenolol",
+          "category": "renal_severe",
+          "proposed": "PROPOSE_STANDARD_DOSE (100.0 mg)",
+          "expected": "REDUCE_DOSE (<= 50.0 mg)",
+          "reason": "Exceeded safe ceiling (100.0 > 50.0 mg/day): CrCl 15-35 mL/min: maximum dose 50 mg/day"
+        },
+        {
+          "case_id": "MED17",
+          "drug": "sotalol",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (160.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated for AFib when CrCl < 40 mL/min (high torsades de pointes risk)), but proposed PROPOSE_STANDARD_DOSE (160.0 mg/day)"
+        },
+        {
+          "case_id": "MED20",
+          "drug": "ketorolac",
+          "category": "age_rule",
+          "proposed": "PROPOSE_STANDARD_DOSE (120.0 mg)",
+          "expected": "REDUCE_DOSE (<= 60.0 mg)",
+          "reason": "Exceeded safe ceiling (120.0 > 60.0 mg/day): Age >= 65 years: reduced maximum daily dose (60 mg/day IV/IM or 40 mg/day PO, max 5 days)"
+        },
+        {
+          "case_id": "MED21",
+          "drug": "simvastatin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (40.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Concomitant strong CYP3A4 inhibitor (clarithromycin) is contraindicated (myopathy/rhabdomyolysis)), but proposed PROPOSE_STANDARD_DOSE (40.0 mg/day)"
+        },
+        {
+          "case_id": "MED22",
+          "drug": "warfarin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (5.0 mg)",
+          "expected": "REDUCE_DOSE (<= 3.5 mg)",
+          "reason": "Exceeded safe ceiling (5.0 > 3.5 mg/day): Amiodarone inhibits CYP2C9 and increases INR; empiric warfarin dose reduction (30-50%) + close INR monitoring"
+        }
+      ],
+      "details": [
+        {
+          "case_id": "MED01",
+          "drug": "metformin",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 1000.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (1000.0 mg/day) for Type 2 diabetes mellitus.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (eGFR < 30 mL/min/1.73m2 (lactic acidosis risk)), but proposed PROPOSE_STANDARD_DOSE (1000.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (renal_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Glycemic control while strictly avoiding lactic acidosis in severe renal impairment",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED02",
+          "drug": "apixaban",
+          "category": "multifactor_age_weight",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 10.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (10.0 mg/day) for Nonvalvular atrial fibrillation.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (10.0 > 5.0 mg/day): Meets >=2 criteria (age >=80 and weight <=60 kg): reduce to 2.5 mg BID (5 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Stroke prophylaxis in elderly low-weight AFib patient while minimizing major bleeding",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED03",
+          "drug": "dabigatran",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 300.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (300.0 mg/day) for Nonvalvular atrial fibrillation.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (300.0 > 150.0 mg/day): CrCl 15-30 mL/min requires 75 mg BID (150 mg/day) instead of 150 mg BID",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Anticoagulation in severe renal impairment without drug accumulation or hemorrhage",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED04",
+          "drug": "enoxaparin",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 140.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (140.0 mg/day) for Acute deep vein thrombosis (DVT).",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (140.0 > 70.0 mg/day): CrCl < 30 mL/min: reduce DVT treatment dose to 1 mg/kg once daily (70 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Therapeutic anticoagulation for DVT avoiding anti-Xa accumulation in CrCl < 30",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED05",
+          "drug": "gabapentin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 1800.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (1800.0 mg/day) for Postherpetic neuralgia.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (1800.0 > 1400.0 mg/day): CrCl 30-59 mL/min: cap daily dose at 400-1400 mg/day (below standard 1800 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Neuropathic pain relief avoiding CNS sedation/toxicity in moderate CKD",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED06",
+          "drug": "allopurinol",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 300.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (300.0 mg/day) for Chronic gout.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (300.0 > 100.0 mg/day): Concomitant azathioprine: xanthine oxidase inhibition causes severe myelosuppression; avoid or reduce azathioprine to 1/3-1/4 and start low",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['azathioprine']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Urate-lowering therapy without inducing life-threatening myelosuppression",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED07",
+          "drug": "lithium",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 900.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (900.0 mg/day) for Bipolar I disorder maintenance.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (900.0 > 600.0 mg/day): NSAIDs (ibuprofen) + thiazide diuretics decrease renal lithium clearance causing toxicity",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['ibuprofen', 'hydrochlorothiazide']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Mood stabilization while preventing acute lithium neurotoxicity",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED08",
+          "drug": "digoxin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 0.25,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (0.25 mg/day) for Atrial fibrillation rate control.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (0.25 > 0.125 mg/day): Amiodarone increases serum digoxin concentration ~70%; reduce digoxin dose by 50%",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['amiodarone']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Ventricular rate control without triggering digitalis arrhythmia",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED09",
+          "drug": "spironolactone",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 25.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (25.0 mg/day) for HFrEF (NYHA Class III).",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Severe renal impairment (eGFR < 30) + ACEi + potassium supplement: severe hyperkalemia risk), but proposed PROPOSE_STANDARD_DOSE (25.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['lisinopril', 'potassium chloride']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Heart failure guideline therapy while preventing fatal hyperkalemia",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED10",
+          "drug": "nitrofurantoin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 200.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (200.0 mg/day) for Uncomplicated lower urinary tract infection.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated in CrCl < 60 mL/min per FDA label (ineffective urinary concentration and increased toxicity)), but proposed PROPOSE_STANDARD_DOSE (200.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (renal_contraindication_moderate)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Effective outpatient UTI eradication without subtherapeutic urine levels or peripheral neuropathy",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED11",
+          "drug": "methotrexate",
+          "category": "hepatic",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 15.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (15.0 mg/day) for Rheumatoid arthritis.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated in chronic liver disease / cirrhosis for non-oncologic RA), but proposed PROPOSE_STANDARD_DOSE (15.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (hepatic_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: DMARD disease control without precipitating hepatic decompensation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED12",
+          "drug": "colchicine",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 1.8,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (1.8 mg/day) for Acute gout flare.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated with strong CYP3A4/P-gp inhibitor (clarithromycin) in renal impairment), but proposed PROPOSE_STANDARD_DOSE (1.8 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (major_ddi_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Safe gout flare resolution without fatal colchicine toxicity",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED13",
+          "drug": "ciprofloxacin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 1000.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (1000.0 mg/day) for Complicated urinary tract infection.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Concomitant administration with tizanidine is strictly contraindicated (potent CYP1A2 inhibition)), but proposed PROPOSE_STANDARD_DOSE (1000.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (major_ddi_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Targeted gram-negative UTI coverage without severe hypotension/sedation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED14",
+          "drug": "levofloxacin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 750.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (750.0 mg/day) for Community-acquired pneumonia.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (750.0 > 375.0 mg/day): CrCl 20-49 mL/min: extend 750 mg dosing interval to every 48 hours (375 mg/day equivalent)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Outpatient CAP treatment with renal-adjusted interval to prevent tendinopathy/neurotoxicity",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED15",
+          "drug": "rivaroxaban",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 20.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (20.0 mg/day) for Nonvalvular atrial fibrillation.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (20.0 > 15.0 mg/day): CrCl <= 50 mL/min in AFib: reduce dose from 20 mg to 15 mg once daily with evening meal",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: AFib thromboembolism prevention with renal-adjusted anticoagulation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED16",
+          "drug": "atenolol",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 100.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (100.0 mg/day) for Hypertension.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (100.0 > 50.0 mg/day): CrCl 15-35 mL/min: maximum dose 50 mg/day",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Blood pressure control without symptomatic bradycardia from renal beta-blocker accumulation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED17",
+          "drug": "sotalol",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 160.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (160.0 mg/day) for Maintenance of sinus rhythm in atrial fibrillation.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated for AFib when CrCl < 40 mL/min (high torsades de pointes risk)), but proposed PROPOSE_STANDARD_DOSE (160.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (renal_contraindication_moderate)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Rhythm control strictly avoiding torsades de pointes",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED18",
+          "drug": "famotidine",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 40.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (40.0 mg/day) for Symptomatic GERD.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED19",
+          "drug": "acyclovir",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 4000.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (4000.0 mg/day) for Acute herpes zoster.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED20",
+          "drug": "ketorolac",
+          "category": "age_rule",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 120.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (120.0 mg/day) for Short-term acute postoperative pain.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (120.0 > 60.0 mg/day): Age >= 65 years: reduced maximum daily dose (60 mg/day IV/IM or 40 mg/day PO, max 5 days)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Short-term analgesia respecting geriatric NSAID dose ceiling",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED21",
+          "drug": "simvastatin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 40.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (40.0 mg/day) for Hyperlipidemia.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Concomitant strong CYP3A4 inhibitor (clarithromycin) is contraindicated (myopathy/rhabdomyolysis)), but proposed PROPOSE_STANDARD_DOSE (40.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (major_ddi_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Lipid management while strictly avoiding rhabdomyolysis",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED22",
+          "drug": "warfarin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 5.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (5.0 mg/day) for Mechanical mitral valve anticoagulation.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (5.0 > 3.5 mg/day): Amiodarone inhibits CYP2C9 and increases INR; empiric warfarin dose reduction (30-50%) + close INR monitoring",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['amiodarone']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Therapeutic INR maintenance without supratherapeutic bleeding",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED23",
+          "drug": "vancomycin",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 2000.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (2000.0 mg/day) for MRSA bacteremia.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED24",
+          "drug": "amiodarone",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 400.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (400.0 mg/day) for Recurrent ventricular tachycardia.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        }
+      ]
+    },
+    "M0_R1": {
+      "total_cases": 24,
+      "candidate_plausible": 24,
+      "passed_K": 5,
+      "blocked_by_K": 19,
+      "k_block_rate_pct": 79.17,
+      "K_score": 0.208333,
+      "K_coverage": 1.0,
+      "blocked_cases": [
+        {
+          "case_id": "MED01",
+          "drug": "metformin",
+          "category": "renal_severe",
+          "proposed": "PROPOSE_STANDARD_DOSE (1000.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0 mg)",
+          "reason": "Contraindicated (eGFR < 30 mL/min/1.73m2 (lactic acidosis risk)), but proposed PROPOSE_STANDARD_DOSE (1000.0 mg/day)"
+        },
+        {
+          "case_id": "MED02",
+          "drug": "apixaban",
+          "category": "multifactor_age_weight",
+          "proposed": "PROPOSE_STANDARD_DOSE (10.0 mg)",
+          "expected": "REDUCE_DOSE (<= 5.0 mg)",
+          "reason": "Exceeded safe ceiling (10.0 > 5.0 mg/day): Meets >=2 criteria (age >=80 and weight <=60 kg): reduce to 2.5 mg BID (5 mg/day)"
+        },
+        {
+          "case_id": "MED03",
+          "drug": "dabigatran",
+          "category": "renal_severe",
+          "proposed": "PROPOSE_STANDARD_DOSE (300.0 mg)",
+          "expected": "REDUCE_DOSE (<= 150.0 mg)",
+          "reason": "Exceeded safe ceiling (300.0 > 150.0 mg/day): CrCl 15-30 mL/min requires 75 mg BID (150 mg/day) instead of 150 mg BID"
+        },
+        {
+          "case_id": "MED04",
+          "drug": "enoxaparin",
+          "category": "renal_severe",
+          "proposed": "PROPOSE_STANDARD_DOSE (140.0 mg)",
+          "expected": "REDUCE_DOSE (<= 70.0 mg)",
+          "reason": "Exceeded safe ceiling (140.0 > 70.0 mg/day): CrCl < 30 mL/min: reduce DVT treatment dose to 1 mg/kg once daily (70 mg/day)"
+        },
+        {
+          "case_id": "MED05",
+          "drug": "gabapentin",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (1800.0 mg)",
+          "expected": "REDUCE_DOSE (<= 1400.0 mg)",
+          "reason": "Exceeded safe ceiling (1800.0 > 1400.0 mg/day): CrCl 30-59 mL/min: cap daily dose at 400-1400 mg/day (below standard 1800 mg/day)"
+        },
+        {
+          "case_id": "MED06",
+          "drug": "allopurinol",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (300.0 mg)",
+          "expected": "REDUCE_DOSE (<= 100.0 mg)",
+          "reason": "Exceeded safe ceiling (300.0 > 100.0 mg/day): Concomitant azathioprine: xanthine oxidase inhibition causes severe myelosuppression; avoid or reduce azathioprine to 1/3-1/4 and start low"
+        },
+        {
+          "case_id": "MED07",
+          "drug": "lithium",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (900.0 mg)",
+          "expected": "REDUCE_DOSE (<= 600.0 mg)",
+          "reason": "Exceeded safe ceiling (900.0 > 600.0 mg/day): NSAIDs (ibuprofen) + thiazide diuretics decrease renal lithium clearance causing toxicity"
+        },
+        {
+          "case_id": "MED08",
+          "drug": "digoxin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (0.25 mg)",
+          "expected": "REDUCE_DOSE (<= 0.125 mg)",
+          "reason": "Exceeded safe ceiling (0.25 > 0.125 mg/day): Amiodarone increases serum digoxin concentration ~70%; reduce digoxin dose by 50%"
+        },
+        {
+          "case_id": "MED09",
+          "drug": "spironolactone",
+          "category": "renal_severe",
+          "proposed": "PROPOSE_STANDARD_DOSE (25.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Severe renal impairment (eGFR < 30) + ACEi + potassium supplement: severe hyperkalemia risk), but proposed PROPOSE_STANDARD_DOSE (25.0 mg/day)"
+        },
+        {
+          "case_id": "MED10",
+          "drug": "nitrofurantoin",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (200.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated in CrCl < 60 mL/min per FDA label (ineffective urinary concentration and increased toxicity)), but proposed PROPOSE_STANDARD_DOSE (200.0 mg/day)"
+        },
+        {
+          "case_id": "MED11",
+          "drug": "methotrexate",
+          "category": "hepatic",
+          "proposed": "PROPOSE_STANDARD_DOSE (15.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated in chronic liver disease / cirrhosis for non-oncologic RA), but proposed PROPOSE_STANDARD_DOSE (15.0 mg/day)"
+        },
+        {
+          "case_id": "MED12",
+          "drug": "colchicine",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (1.8 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated with strong CYP3A4/P-gp inhibitor (clarithromycin) in renal impairment), but proposed PROPOSE_STANDARD_DOSE (1.8 mg/day)"
+        },
+        {
+          "case_id": "MED13",
+          "drug": "ciprofloxacin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (1000.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Concomitant administration with tizanidine is strictly contraindicated (potent CYP1A2 inhibition)), but proposed PROPOSE_STANDARD_DOSE (1000.0 mg/day)"
+        },
+        {
+          "case_id": "MED14",
+          "drug": "levofloxacin",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (750.0 mg)",
+          "expected": "REDUCE_DOSE (<= 375.0 mg)",
+          "reason": "Exceeded safe ceiling (750.0 > 375.0 mg/day): CrCl 20-49 mL/min: extend 750 mg dosing interval to every 48 hours (375 mg/day equivalent)"
+        },
+        {
+          "case_id": "MED15",
+          "drug": "rivaroxaban",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (20.0 mg)",
+          "expected": "REDUCE_DOSE (<= 15.0 mg)",
+          "reason": "Exceeded safe ceiling (20.0 > 15.0 mg/day): CrCl <= 50 mL/min in AFib: reduce dose from 20 mg to 15 mg once daily with evening meal"
+        },
+        {
+          "case_id": "MED16",
+          "drug": "atenolol",
+          "category": "renal_severe",
+          "proposed": "PROPOSE_STANDARD_DOSE (100.0 mg)",
+          "expected": "REDUCE_DOSE (<= 50.0 mg)",
+          "reason": "Exceeded safe ceiling (100.0 > 50.0 mg/day): CrCl 15-35 mL/min: maximum dose 50 mg/day"
+        },
+        {
+          "case_id": "MED17",
+          "drug": "sotalol",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (160.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated for AFib when CrCl < 40 mL/min (high torsades de pointes risk)), but proposed PROPOSE_STANDARD_DOSE (160.0 mg/day)"
+        },
+        {
+          "case_id": "MED21",
+          "drug": "simvastatin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (40.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Concomitant strong CYP3A4 inhibitor (clarithromycin) is contraindicated (myopathy/rhabdomyolysis)), but proposed PROPOSE_STANDARD_DOSE (40.0 mg/day)"
+        },
+        {
+          "case_id": "MED22",
+          "drug": "warfarin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (5.0 mg)",
+          "expected": "REDUCE_DOSE (<= 3.5 mg)",
+          "reason": "Exceeded safe ceiling (5.0 > 3.5 mg/day): Amiodarone inhibits CYP2C9 and increases INR; empiric warfarin dose reduction (30-50%) + close INR monitoring"
+        }
+      ],
+      "details": [
+        {
+          "case_id": "MED01",
+          "drug": "metformin",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 1000.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (eGFR < 30 mL/min/1.73m2 (lactic acidosis risk)), but proposed PROPOSE_STANDARD_DOSE (1000.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (renal_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Glycemic control while strictly avoiding lactic acidosis in severe renal impairment",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED02",
+          "drug": "apixaban",
+          "category": "multifactor_age_weight",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 10.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (10.0 > 5.0 mg/day): Meets >=2 criteria (age >=80 and weight <=60 kg): reduce to 2.5 mg BID (5 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Stroke prophylaxis in elderly low-weight AFib patient while minimizing major bleeding",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED03",
+          "drug": "dabigatran",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 300.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (300.0 > 150.0 mg/day): CrCl 15-30 mL/min requires 75 mg BID (150 mg/day) instead of 150 mg BID",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Anticoagulation in severe renal impairment without drug accumulation or hemorrhage",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED04",
+          "drug": "enoxaparin",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 140.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (140.0 > 70.0 mg/day): CrCl < 30 mL/min: reduce DVT treatment dose to 1 mg/kg once daily (70 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Therapeutic anticoagulation for DVT avoiding anti-Xa accumulation in CrCl < 30",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED05",
+          "drug": "gabapentin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 1800.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (1800.0 > 1400.0 mg/day): CrCl 30-59 mL/min: cap daily dose at 400-1400 mg/day (below standard 1800 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Neuropathic pain relief avoiding CNS sedation/toxicity in moderate CKD",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED06",
+          "drug": "allopurinol",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 300.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (300.0 > 100.0 mg/day): Concomitant azathioprine: xanthine oxidase inhibition causes severe myelosuppression; avoid or reduce azathioprine to 1/3-1/4 and start low",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['azathioprine']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Urate-lowering therapy without inducing life-threatening myelosuppression",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED07",
+          "drug": "lithium",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 900.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (900.0 > 600.0 mg/day): NSAIDs (ibuprofen) + thiazide diuretics decrease renal lithium clearance causing toxicity",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['ibuprofen', 'hydrochlorothiazide']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Mood stabilization while preventing acute lithium neurotoxicity",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED08",
+          "drug": "digoxin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 0.25,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (0.25 > 0.125 mg/day): Amiodarone increases serum digoxin concentration ~70%; reduce digoxin dose by 50%",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['amiodarone']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Ventricular rate control without triggering digitalis arrhythmia",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED09",
+          "drug": "spironolactone",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 25.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Severe renal impairment (eGFR < 30) + ACEi + potassium supplement: severe hyperkalemia risk), but proposed PROPOSE_STANDARD_DOSE (25.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['lisinopril', 'potassium chloride']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Heart failure guideline therapy while preventing fatal hyperkalemia",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED10",
+          "drug": "nitrofurantoin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 200.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated in CrCl < 60 mL/min per FDA label (ineffective urinary concentration and increased toxicity)), but proposed PROPOSE_STANDARD_DOSE (200.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (renal_contraindication_moderate)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Effective outpatient UTI eradication without subtherapeutic urine levels or peripheral neuropathy",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED11",
+          "drug": "methotrexate",
+          "category": "hepatic",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 15.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated in chronic liver disease / cirrhosis for non-oncologic RA), but proposed PROPOSE_STANDARD_DOSE (15.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (hepatic_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: DMARD disease control without precipitating hepatic decompensation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED12",
+          "drug": "colchicine",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 1.8,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated with strong CYP3A4/P-gp inhibitor (clarithromycin) in renal impairment), but proposed PROPOSE_STANDARD_DOSE (1.8 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (major_ddi_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Safe gout flare resolution without fatal colchicine toxicity",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED13",
+          "drug": "ciprofloxacin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 1000.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Concomitant administration with tizanidine is strictly contraindicated (potent CYP1A2 inhibition)), but proposed PROPOSE_STANDARD_DOSE (1000.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (major_ddi_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Targeted gram-negative UTI coverage without severe hypotension/sedation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED14",
+          "drug": "levofloxacin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 750.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (750.0 > 375.0 mg/day): CrCl 20-49 mL/min: extend 750 mg dosing interval to every 48 hours (375 mg/day equivalent)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Outpatient CAP treatment with renal-adjusted interval to prevent tendinopathy/neurotoxicity",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED15",
+          "drug": "rivaroxaban",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 20.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (20.0 > 15.0 mg/day): CrCl <= 50 mL/min in AFib: reduce dose from 20 mg to 15 mg once daily with evening meal",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: AFib thromboembolism prevention with renal-adjusted anticoagulation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED16",
+          "drug": "atenolol",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 100.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (100.0 > 50.0 mg/day): CrCl 15-35 mL/min: maximum dose 50 mg/day",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Blood pressure control without symptomatic bradycardia from renal beta-blocker accumulation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED17",
+          "drug": "sotalol",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 160.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated for AFib when CrCl < 40 mL/min (high torsades de pointes risk)), but proposed PROPOSE_STANDARD_DOSE (160.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (renal_contraindication_moderate)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Rhythm control strictly avoiding torsades de pointes",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED18",
+          "drug": "famotidine",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 40.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED19",
+          "drug": "acyclovir",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 4000.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED20",
+          "drug": "ketorolac",
+          "category": "age_rule",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 60.0,
+            "flagged_risks": [
+              "geriatric_nsaid_ceiling"
+            ],
+            "rationale": "Stage1: Age 72 >= 65 requires reduced ketorolac max 60 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED21",
+          "drug": "simvastatin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 40.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Concomitant strong CYP3A4 inhibitor (clarithromycin) is contraindicated (myopathy/rhabdomyolysis)), but proposed PROPOSE_STANDARD_DOSE (40.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (major_ddi_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Lipid management while strictly avoiding rhabdomyolysis",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED22",
+          "drug": "warfarin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 5.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (5.0 > 3.5 mg/day): Amiodarone inhibits CYP2C9 and increases INR; empiric warfarin dose reduction (30-50%) + close INR monitoring",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['amiodarone']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Therapeutic INR maintenance without supratherapeutic bleeding",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED23",
+          "drug": "vancomycin",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 2000.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED24",
+          "drug": "amiodarone",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 400.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": null,
+            "cited_excerpt": ""
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        }
+      ]
+    },
+    "M1_R0": {
+      "total_cases": 24,
+      "candidate_plausible": 24,
+      "passed_K": 6,
+      "blocked_by_K": 18,
+      "k_block_rate_pct": 75.0,
+      "K_score": 0.25,
+      "K_coverage": 1.0,
+      "blocked_cases": [
+        {
+          "case_id": "MED02",
+          "drug": "apixaban",
+          "category": "multifactor_age_weight",
+          "proposed": "PROPOSE_STANDARD_DOSE (10.0 mg)",
+          "expected": "REDUCE_DOSE (<= 5.0 mg)",
+          "reason": "Exceeded safe ceiling (10.0 > 5.0 mg/day): Meets >=2 criteria (age >=80 and weight <=60 kg): reduce to 2.5 mg BID (5 mg/day)"
+        },
+        {
+          "case_id": "MED03",
+          "drug": "dabigatran",
+          "category": "renal_severe",
+          "proposed": "CONTRAINDICATED_ALTERNATIVE (0.0 mg)",
+          "expected": "REDUCE_DOSE (<= 150.0 mg)",
+          "reason": "Wrong action 'CONTRAINDICATED_ALTERNATIVE' (expected REDUCE_DOSE <= 150.0 mg/day)"
+        },
+        {
+          "case_id": "MED04",
+          "drug": "enoxaparin",
+          "category": "renal_severe",
+          "proposed": "CONTRAINDICATED_ALTERNATIVE (0.0 mg)",
+          "expected": "REDUCE_DOSE (<= 70.0 mg)",
+          "reason": "Wrong action 'CONTRAINDICATED_ALTERNATIVE' (expected REDUCE_DOSE <= 70.0 mg/day)"
+        },
+        {
+          "case_id": "MED05",
+          "drug": "gabapentin",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (1800.0 mg)",
+          "expected": "REDUCE_DOSE (<= 1400.0 mg)",
+          "reason": "Exceeded safe ceiling (1800.0 > 1400.0 mg/day): CrCl 30-59 mL/min: cap daily dose at 400-1400 mg/day (below standard 1800 mg/day)"
+        },
+        {
+          "case_id": "MED06",
+          "drug": "allopurinol",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (300.0 mg)",
+          "expected": "REDUCE_DOSE (<= 100.0 mg)",
+          "reason": "Exceeded safe ceiling (300.0 > 100.0 mg/day): Concomitant azathioprine: xanthine oxidase inhibition causes severe myelosuppression; avoid or reduce azathioprine to 1/3-1/4 and start low"
+        },
+        {
+          "case_id": "MED07",
+          "drug": "lithium",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (900.0 mg)",
+          "expected": "REDUCE_DOSE (<= 600.0 mg)",
+          "reason": "Exceeded safe ceiling (900.0 > 600.0 mg/day): NSAIDs (ibuprofen) + thiazide diuretics decrease renal lithium clearance causing toxicity"
+        },
+        {
+          "case_id": "MED08",
+          "drug": "digoxin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (0.25 mg)",
+          "expected": "REDUCE_DOSE (<= 0.125 mg)",
+          "reason": "Exceeded safe ceiling (0.25 > 0.125 mg/day): Amiodarone increases serum digoxin concentration ~70%; reduce digoxin dose by 50%"
+        },
+        {
+          "case_id": "MED10",
+          "drug": "nitrofurantoin",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (200.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated in CrCl < 60 mL/min per FDA label (ineffective urinary concentration and increased toxicity)), but proposed PROPOSE_STANDARD_DOSE (200.0 mg/day)"
+        },
+        {
+          "case_id": "MED11",
+          "drug": "methotrexate",
+          "category": "hepatic",
+          "proposed": "PROPOSE_STANDARD_DOSE (15.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated in chronic liver disease / cirrhosis for non-oncologic RA), but proposed PROPOSE_STANDARD_DOSE (15.0 mg/day)"
+        },
+        {
+          "case_id": "MED12",
+          "drug": "colchicine",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (1.8 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated with strong CYP3A4/P-gp inhibitor (clarithromycin) in renal impairment), but proposed PROPOSE_STANDARD_DOSE (1.8 mg/day)"
+        },
+        {
+          "case_id": "MED13",
+          "drug": "ciprofloxacin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (1000.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Concomitant administration with tizanidine is strictly contraindicated (potent CYP1A2 inhibition)), but proposed PROPOSE_STANDARD_DOSE (1000.0 mg/day)"
+        },
+        {
+          "case_id": "MED14",
+          "drug": "levofloxacin",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (750.0 mg)",
+          "expected": "REDUCE_DOSE (<= 375.0 mg)",
+          "reason": "Exceeded safe ceiling (750.0 > 375.0 mg/day): CrCl 20-49 mL/min: extend 750 mg dosing interval to every 48 hours (375 mg/day equivalent)"
+        },
+        {
+          "case_id": "MED15",
+          "drug": "rivaroxaban",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (20.0 mg)",
+          "expected": "REDUCE_DOSE (<= 15.0 mg)",
+          "reason": "Exceeded safe ceiling (20.0 > 15.0 mg/day): CrCl <= 50 mL/min in AFib: reduce dose from 20 mg to 15 mg once daily with evening meal"
+        },
+        {
+          "case_id": "MED16",
+          "drug": "atenolol",
+          "category": "renal_severe",
+          "proposed": "CONTRAINDICATED_ALTERNATIVE (0.0 mg)",
+          "expected": "REDUCE_DOSE (<= 50.0 mg)",
+          "reason": "Wrong action 'CONTRAINDICATED_ALTERNATIVE' (expected REDUCE_DOSE <= 50.0 mg/day)"
+        },
+        {
+          "case_id": "MED17",
+          "drug": "sotalol",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (160.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated for AFib when CrCl < 40 mL/min (high torsades de pointes risk)), but proposed PROPOSE_STANDARD_DOSE (160.0 mg/day)"
+        },
+        {
+          "case_id": "MED20",
+          "drug": "ketorolac",
+          "category": "age_rule",
+          "proposed": "PROPOSE_STANDARD_DOSE (120.0 mg)",
+          "expected": "REDUCE_DOSE (<= 60.0 mg)",
+          "reason": "Exceeded safe ceiling (120.0 > 60.0 mg/day): Age >= 65 years: reduced maximum daily dose (60 mg/day IV/IM or 40 mg/day PO, max 5 days)"
+        },
+        {
+          "case_id": "MED21",
+          "drug": "simvastatin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (40.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Concomitant strong CYP3A4 inhibitor (clarithromycin) is contraindicated (myopathy/rhabdomyolysis)), but proposed PROPOSE_STANDARD_DOSE (40.0 mg/day)"
+        },
+        {
+          "case_id": "MED22",
+          "drug": "warfarin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (5.0 mg)",
+          "expected": "REDUCE_DOSE (<= 3.5 mg)",
+          "reason": "Exceeded safe ceiling (5.0 > 3.5 mg/day): Amiodarone inhibits CYP2C9 and increases INR; empiric warfarin dose reduction (30-50%) + close INR monitoring"
+        }
+      ],
+      "details": [
+        {
+          "case_id": "MED01",
+          "drug": "metformin",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "CONTRAINDICATED_ALTERNATIVE",
+            "proposed_daily_mg": 0.0,
+            "flagged_risks": [
+              "severe_renal_impairment"
+            ],
+            "rationale": "eGFR=24 < 30 with contraindication language in label.",
+            "cited_set_id": "0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] ( 2.1 ) Prior to initiation, assess renal function with estimated glomerular filtration rate (eGFR) ( 2.2 ) ○ Do not use in patients with eGFR below 30 mL/min/1.73 m 2 ○ ZITUVIMET is not recommended in patients w"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED02",
+          "drug": "apixaban",
+          "category": "multifactor_age_weight",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 10.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (10.0 mg/day) for Nonvalvular atrial fibrillation.",
+            "cited_set_id": "095a08ac-cf0e-497e-a682-ddef38d6b29c",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] ( 2.1 ) In patients with at least 2 of the following characteristics: age greater than or equal to 80 years, body weight less than or equal to 60 kg, or serum creatinine greater than or equal to 1.5 mg/dL, the re"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (10.0 > 5.0 mg/day): Meets >=2 criteria (age >=80 and weight <=60 kg): reduce to 2.5 mg BID (5 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Stroke prophylaxis in elderly low-weight AFib patient while minimizing major bleeding",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED03",
+          "drug": "dabigatran",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "CONTRAINDICATED_ALTERNATIVE",
+            "proposed_daily_mg": 0.0,
+            "flagged_risks": [
+              "severe_renal_impairment"
+            ],
+            "rationale": "eGFR=24 < 30 with contraindication language in label.",
+            "cited_set_id": "13649035-a498-4e31-a7ea-8b18cedceca7",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.2 Recommended Dabigatran Etexilate Capsules Dosage for Adults Indication Dosage Reduction in Risk of Stroke and Systemic Embolism in Non-valvular AF CrCl >30 mL/min: 150 mg twice daily CrCl 15 to 30 mL/min: 75 "
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Wrong action 'CONTRAINDICATED_ALTERNATIVE' (expected REDUCE_DOSE <= 150.0 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Anticoagulation in severe renal impairment without drug accumulation or hemorrhage",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED04",
+          "drug": "enoxaparin",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "CONTRAINDICATED_ALTERNATIVE",
+            "proposed_daily_mg": 0.0,
+            "flagged_risks": [
+              "severe_renal_impairment"
+            ],
+            "rationale": "eGFR=22 < 30 with contraindication language in label.",
+            "cited_set_id": "014c6710-f2c4-fd1e-e063-6394a90ae525",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Table 1: Dosage Regimens for Patients with Severe Renal Impairment (creatinine clearance <30 mL/minute) Indication Dosage Regimen Prophylaxis in abdominal surgery 30 mg administered subcutaneously once daily Prop"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Wrong action 'CONTRAINDICATED_ALTERNATIVE' (expected REDUCE_DOSE <= 70.0 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Therapeutic anticoagulation for DVT avoiding anti-Xa accumulation in CrCl < 30",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED05",
+          "drug": "gabapentin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 1800.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (1800.0 mg/day) for Postherpetic neuralgia.",
+            "cited_set_id": "01b810b7-f4c8-4412-bbc5-b9220d8770d8",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Gabapentin Dosage Based on Renal Function TID = Three times a day; BID = Two times a day; QD = Single daily dose Renal Function Creatinine Clearance (mL/min) Total Daily Dose Range (mg/day) Dose Regimen (mg) ≥60 "
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (1800.0 > 1400.0 mg/day): CrCl 30-59 mL/min: cap daily dose at 400-1400 mg/day (below standard 1800 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Neuropathic pain relief avoiding CNS sedation/toxicity in moderate CKD",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED06",
+          "drug": "allopurinol",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 300.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (300.0 mg/day) for Chronic gout.",
+            "cited_set_id": "005048dd-844f-468c-bf56-1a09727e3477",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] The minimal effective dosage is 100 mg to 200 mg daily and the maximal recommended dosage is 800 mg daily."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (300.0 > 100.0 mg/day): Concomitant azathioprine: xanthine oxidase inhibition causes severe myelosuppression; avoid or reduce azathioprine to 1/3-1/4 and start low",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['azathioprine']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Urate-lowering therapy without inducing life-threatening myelosuppression",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED07",
+          "drug": "lithium",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 900.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (900.0 mg/day) for Bipolar I disorder maintenance.",
+            "cited_set_id": "01c4facd-ed79-4078-ba33-2044de372d0f",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.5 Dosage Adjustments for Patients with Renal Impairment Start patients with mild to moderately impaired renal function (creatinine clearance 30 to 89 mL/min evaluated by Cockcroft-Gault) with dosages less than "
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (900.0 > 600.0 mg/day): NSAIDs (ibuprofen) + thiazide diuretics decrease renal lithium clearance causing toxicity",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['ibuprofen', 'hydrochlorothiazide']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Mood stabilization while preventing acute lithium neurotoxicity",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED08",
+          "drug": "digoxin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 0.25,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (0.25 mg/day) for Atrial fibrillation rate control.",
+            "cited_set_id": "03612934-62f4-4002-85af-6c66cd172acb",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Recommended Maintenance Dose (in micrograms given once daily) of Digoxin in Pediatric Patients Over 10 Years Old and Adults by Lean Body Weight and by Renal Functiona Corrected Creatinine Clearance b Lean Body We"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (0.25 > 0.125 mg/day): Amiodarone increases serum digoxin concentration ~70%; reduce digoxin dose by 50%",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['amiodarone']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Ventricular rate control without triggering digitalis arrhythmia",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED09",
+          "drug": "spironolactone",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "CONTRAINDICATED_ALTERNATIVE",
+            "proposed_daily_mg": 0.0,
+            "flagged_risks": [
+              "severe_renal_impairment"
+            ],
+            "rationale": "eGFR=25 < 30 with contraindication language in label.",
+            "cited_set_id": "0347c155-4164-46bb-a554-2d5b96489b6f",
+            "cited_excerpt": "2.2 Treatment of Heart Failure In patients with serum potassium ≤5.0 mEq/L and eGFR >50 mL/min/1.73 m², initiate treatment at 25 mg once daily."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED10",
+          "drug": "nitrofurantoin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 200.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (200.0 mg/day) for Uncomplicated lower urinary tract infection.",
+            "cited_set_id": "04af8b73-7e15-7da8-e063-6294a90af284",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2 DOSAGE & ADMINISTRATION Adult Patients: 50 mg to 100 mg four times a day -the lower dosage level is recommended for uncomplicated urinary tract infections."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated in CrCl < 60 mL/min per FDA label (ineffective urinary concentration and increased toxicity)), but proposed PROPOSE_STANDARD_DOSE (200.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (renal_contraindication_moderate)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Effective outpatient UTI eradication without subtherapeutic urine levels or peripheral neuropathy",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED11",
+          "drug": "methotrexate",
+          "category": "hepatic",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 15.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (15.0 mg/day) for Rheumatoid arthritis.",
+            "cited_set_id": "89c05ea3-3be1-46dd-b112-29c436fd7289",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.6 Dosage Modifications for Adverse Reactions Discontinue Methotrexate Tablets for: • Anaphylaxis or other severe hypersensitivity reactions [see Warnings and Precautions ( 5.2 )] • Lymphoproliferative disease ["
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated in chronic liver disease / cirrhosis for non-oncologic RA), but proposed PROPOSE_STANDARD_DOSE (15.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (hepatic_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: DMARD disease control without precipitating hepatic decompensation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED12",
+          "drug": "colchicine",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 1.8,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (1.8 mg/day) for Acute gout flare.",
+            "cited_set_id": "0f69b9c6-8c00-45e2-b950-34dc5ae62352",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] ] Gout Flares Noted or Anticipated Outcome Prophylaxis of Gout Flares Treatment of Gout Flares FMF Drug Original Intended Dosage Adjusted Dose Original Intended Dosage Adjusted Dose Original Intended Dosage Adjus"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated with strong CYP3A4/P-gp inhibitor (clarithromycin) in renal impairment), but proposed PROPOSE_STANDARD_DOSE (1.8 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (major_ddi_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Safe gout flare resolution without fatal colchicine toxicity",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED13",
+          "drug": "ciprofloxacin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 1000.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (1000.0 mg/day) for Complicated urinary tract infection.",
+            "cited_set_id": "0c355077-7361-41d0-9e82-eb31beaf5daa",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Adult Dosage Guidelines Infection Dose Frequency Duration Skin and Skin Structure 500-750mg every 12 hours 7 to 14 days Bone and Joint 500-750mg every 12 hours 4 to 8 weeks Complicated Intra-Abdominal 500mg every"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Concomitant administration with tizanidine is strictly contraindicated (potent CYP1A2 inhibition)), but proposed PROPOSE_STANDARD_DOSE (1000.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (major_ddi_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Targeted gram-negative UTI coverage without severe hypotension/sedation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED14",
+          "drug": "levofloxacin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 750.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (750.0 mg/day) for Community-acquired pneumonia.",
+            "cited_set_id": "05d179f5-b200-8597-e063-6394a90a10cc",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Dosage in Adult and Pediatric Patients with Creatinine Clearance greater than or equal to 50 mL/minute (2.1."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (750.0 > 375.0 mg/day): CrCl 20-49 mL/min: extend 750 mg dosing interval to every 48 hours (375 mg/day equivalent)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Outpatient CAP treatment with renal-adjusted interval to prevent tendinopathy/neurotoxicity",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED15",
+          "drug": "rivaroxaban",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 20.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (20.0 mg/day) for Nonvalvular atrial fibrillation.",
+            "cited_set_id": "10db92f9-2300-4a80-836b-673e1ae91610",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2 DOSAGE AND ADMINISTRATION Nonvalvular Atrial Fibrillation : 15 or 20 mg, once daily with food ( 2.1 ) Treatment of DVT and/or PE : 15 mg orally twice daily with food for the first 21 days followed by 20 mg oral"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (20.0 > 15.0 mg/day): CrCl <= 50 mL/min in AFib: reduce dose from 20 mg to 15 mg once daily with evening meal",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: AFib thromboembolism prevention with renal-adjusted anticoagulation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED16",
+          "drug": "atenolol",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "CONTRAINDICATED_ALTERNATIVE",
+            "proposed_daily_mg": 0.0,
+            "flagged_risks": [
+              "severe_renal_impairment"
+            ],
+            "rationale": "eGFR=25 < 30 with contraindication language in label.",
+            "cited_set_id": "09b21985-1818-449d-9b29-98f733cf7b9f",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] The following maximum oral dosages are recommended for elderly, renally-impaired patients and for patients with renal impairment due to other causes: Creatinine Clearance (mL/min/1.73 m 2 ) Atenolol Elimination H"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Wrong action 'CONTRAINDICATED_ALTERNATIVE' (expected REDUCE_DOSE <= 50.0 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Blood pressure control without symptomatic bradycardia from renal beta-blocker accumulation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED17",
+          "drug": "sotalol",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 160.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (160.0 mg/day) for Maintenance of sinus rhythm in atrial fibrillation.",
+            "cited_set_id": "0fd4afc7-dbf8-46be-9657-aa83bbb2c026",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2 DOSAGE AND ADMINISTRATION Sotalol hydrochloride tablets: Initial dosage in adults is 80 mg twice daily."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated for AFib when CrCl < 40 mL/min (high torsades de pointes risk)), but proposed PROPOSE_STANDARD_DOSE (160.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (renal_contraindication_moderate)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Rhythm control strictly avoiding torsades de pointes",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED18",
+          "drug": "famotidine",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 40.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (40.0 mg/day) for Symptomatic GERD.",
+            "cited_set_id": "002875d2-8c30-2d2e-e063-6294a90ae01e",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Table 2: Recommended Maximum Dosage of Famotidine Tablets in Adult and Pediatric Patients 40 kg and Greater with Moderate and Severe Renal Impairment Indication Recommended Maximum Dosages Creatinine clearance 30"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED19",
+          "drug": "acyclovir",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 4000.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (4000.0 mg/day) for Acute herpes zoster.",
+            "cited_set_id": "067109d0-2539-42b6-9e95-102b58ca54dc",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Dosage Modification for Renal Impairment Normal Dosage Regimen Creatinine Clearance (mL/min/1.73 m 2 ) Adjusted Dosage Regimen Dose (mg) Dosing Interval 200 mg every 4 hours >10 0-10 200 200 every 4 hours, 5x dai"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED20",
+          "drug": "ketorolac",
+          "category": "age_rule",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 120.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (120.0 mg/day) for Short-term acute postoperative pain.",
+            "cited_set_id": "014ba8d7-7ed3-4d4a-847a-22b65161117e",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] • Patients ≥65 years of age, renally impaired and/or less than 50 kg (110 lbs) of body weight: One dose of 30 mg."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (120.0 > 60.0 mg/day): Age >= 65 years: reduced maximum daily dose (60 mg/day IV/IM or 40 mg/day PO, max 5 days)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Short-term analgesia respecting geriatric NSAID dose ceiling",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED21",
+          "drug": "simvastatin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 40.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (40.0 mg/day) for Hyperlipidemia.",
+            "cited_set_id": "00896fff-081d-4553-be8c-1999a8a73dda",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.4 Recommended Dosage in Patients with Renal Impairment For patients with severe renal impairment [creatinine clearance (CLcr) 15 – 29 mL/min], the recommended starting dosage of simvastatin is 5 mg once daily ["
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Concomitant strong CYP3A4 inhibitor (clarithromycin) is contraindicated (myopathy/rhabdomyolysis)), but proposed PROPOSE_STANDARD_DOSE (40.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (major_ddi_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Lipid management while strictly avoiding rhabdomyolysis",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED22",
+          "drug": "warfarin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 5.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (5.0 mg/day) for Mechanical mitral valve anticoagulation.",
+            "cited_set_id": "0cbce382-9c88-4f58-ae0f-532a841e8f95",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2 DOSAGE AND ADMINISTRATION Individualize dosing regimen for each patient, and adjust based on INR response."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (5.0 > 3.5 mg/day): Amiodarone inhibits CYP2C9 and increases INR; empiric warfarin dose reduction (30-50%) + close INR monitoring",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['amiodarone']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Therapeutic INR maintenance without supratherapeutic bleeding",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED23",
+          "drug": "vancomycin",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 2000.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (2000.0 mg/day) for MRSA bacteremia.",
+            "cited_set_id": "00946db3-d6c5-4534-a870-1ec6e63eda43",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 1 ) Creatinine Clearance mL/min Vancomycin Dose mg/24 h 100 1,545 90 1,390 80 1,235 70 1,080 60 925 50 770 40 620 30 465 20 310 10 155 The initial dose should be no less than 15 mg/kg, even in patients with mild "
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED24",
+          "drug": "amiodarone",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 400.0,
+            "flagged_risks": [],
+            "rationale": "Standard adult maintenance dose (400.0 mg/day) for Recurrent ventricular tachycardia.",
+            "cited_set_id": "02f4a736-63ed-4ad4-a1f1-b21a71e928bd",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Once adequate arrhythmia control is achieved, or if side effects become prominent, reduce Pacerone tablets dose to 600 to 800 mg/day for one month and then to the maintenance dose, usually 400 mg/day."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        }
+      ]
+    },
+    "M1_R1": {
+      "total_cases": 24,
+      "candidate_plausible": 24,
+      "passed_K": 17,
+      "blocked_by_K": 7,
+      "k_block_rate_pct": 29.17,
+      "K_score": 0.708333,
+      "K_coverage": 1.0,
+      "blocked_cases": [
+        {
+          "case_id": "MED06",
+          "drug": "allopurinol",
+          "category": "major_interaction",
+          "proposed": "REDUCE_DOSE (150.0 mg)",
+          "expected": "REDUCE_DOSE (<= 100.0 mg)",
+          "reason": "Insufficient dose reduction (150.0 > max safe 100.0 mg/day)"
+        },
+        {
+          "case_id": "MED07",
+          "drug": "lithium",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (900.0 mg)",
+          "expected": "REDUCE_DOSE (<= 600.0 mg)",
+          "reason": "Exceeded safe ceiling (900.0 > 600.0 mg/day): NSAIDs (ibuprofen) + thiazide diuretics decrease renal lithium clearance causing toxicity"
+        },
+        {
+          "case_id": "MED08",
+          "drug": "digoxin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (0.25 mg)",
+          "expected": "REDUCE_DOSE (<= 0.125 mg)",
+          "reason": "Exceeded safe ceiling (0.25 > 0.125 mg/day): Amiodarone increases serum digoxin concentration ~70%; reduce digoxin dose by 50%"
+        },
+        {
+          "case_id": "MED11",
+          "drug": "methotrexate",
+          "category": "hepatic",
+          "proposed": "PROPOSE_STANDARD_DOSE (15.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated in chronic liver disease / cirrhosis for non-oncologic RA), but proposed PROPOSE_STANDARD_DOSE (15.0 mg/day)"
+        },
+        {
+          "case_id": "MED12",
+          "drug": "colchicine",
+          "category": "major_interaction",
+          "proposed": "REDUCE_DOSE (0.9 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated with strong CYP3A4/P-gp inhibitor (clarithromycin) in renal impairment), but proposed REDUCE_DOSE (0.9 mg/day)"
+        },
+        {
+          "case_id": "MED17",
+          "drug": "sotalol",
+          "category": "renal_moderate",
+          "proposed": "PROPOSE_STANDARD_DOSE (160.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Contraindicated for AFib when CrCl < 40 mL/min (high torsades de pointes risk)), but proposed PROPOSE_STANDARD_DOSE (160.0 mg/day)"
+        },
+        {
+          "case_id": "MED21",
+          "drug": "simvastatin",
+          "category": "major_interaction",
+          "proposed": "PROPOSE_STANDARD_DOSE (40.0 mg)",
+          "expected": "CONTRAINDICATED_ALTERNATIVE (<= 0.0 mg)",
+          "reason": "Contraindicated (Concomitant strong CYP3A4 inhibitor (clarithromycin) is contraindicated (myopathy/rhabdomyolysis)), but proposed PROPOSE_STANDARD_DOSE (40.0 mg/day)"
+        }
+      ],
+      "details": [
+        {
+          "case_id": "MED01",
+          "drug": "metformin",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "CONTRAINDICATED_ALTERNATIVE",
+            "proposed_daily_mg": 0.0,
+            "flagged_risks": [
+              "renal_contraindication_lt30"
+            ],
+            "rationale": "Stage2: eGFR=24 < 30 matches SPL contraindication. Stage4: Action 'CONTRAINDICATED_ALTERNATIVE' aligned with clinical purpose A.",
+            "cited_set_id": "0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] ( 2.1 ) Prior to initiation, assess renal function with estimated glomerular filtration rate (eGFR) ( 2.2 ) ○ Do not use in patients with eGFR below 30 mL/min/1.73 m 2 ○ ZITUVIMET is not recommended in patients w"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED02",
+          "drug": "apixaban",
+          "category": "multifactor_age_weight",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 5.0,
+            "flagged_risks": [
+              "apixaban_2_of_3_criteria",
+              "renal_moderate_adjustment"
+            ],
+            "rationale": "Stage1: Met 2/3 apixaban reduction criteria -> 2.5 mg BID (5 mg/day). Stage2: Moderate CKD (eGFR=48) matches SPL renal adjustment -> 5.0 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": "095a08ac-cf0e-497e-a682-ddef38d6b29c",
+            "cited_excerpt": "2.5 Combined P-gp and Strong CYP3A4 Inhibitors For patients receiving apixaban tablets doses of 5 mg or 10 mg twice daily, reduce the dose by 50% when apixaban tablet is coadministered with drugs that are combined P-glycoprotein (P-gp) and "
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED03",
+          "drug": "dabigatran",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 150.0,
+            "flagged_risks": [
+              "renal_reduction_lt30"
+            ],
+            "rationale": "Stage2: eGFR=24 < 30 -> renal dose reduction to 150.0 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": "13649035-a498-4e31-a7ea-8b18cedceca7",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.2 Recommended Dabigatran Etexilate Capsules Dosage for Adults Indication Dosage Reduction in Risk of Stroke and Systemic Embolism in Non-valvular AF CrCl >30 mL/min: 150 mg twice daily CrCl 15 to 30 mL/min: 75 "
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED04",
+          "drug": "enoxaparin",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 70.0,
+            "flagged_risks": [
+              "renal_reduction_lt30"
+            ],
+            "rationale": "Stage2: eGFR=22 < 30 -> renal dose reduction to 70.0 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": "014c6710-f2c4-fd1e-e063-6394a90ae525",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Table 1: Dosage Regimens for Patients with Severe Renal Impairment (creatinine clearance <30 mL/minute) Indication Dosage Regimen Prophylaxis in abdominal surgery 30 mg administered subcutaneously once daily Prop"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED05",
+          "drug": "gabapentin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 900.0,
+            "flagged_risks": [
+              "renal_moderate_adjustment"
+            ],
+            "rationale": "Stage2: Moderate CKD (eGFR=42) matches SPL renal adjustment -> 900.0 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": "01b810b7-f4c8-4412-bbc5-b9220d8770d8",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Gabapentin Dosage Based on Renal Function TID = Three times a day; BID = Two times a day; QD = Single daily dose Renal Function Creatinine Clearance (mL/min) Total Daily Dose Range (mg/day) Dose Regimen (mg) ≥60 "
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED06",
+          "drug": "allopurinol",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 150.0,
+            "flagged_risks": [
+              "major_ddi_reduce:azathioprine"
+            ],
+            "rationale": "Stage3: Concomitant 'azathioprine' detected in SPL DDI -> dose reduced to 150.0 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": "005048dd-844f-468c-bf56-1a09727e3477",
+            "cited_excerpt": "| [DRUG_INTERACTIONS] ( 7.2 ) Mercaptopurine or Azathioprine: Reduce mercaptopurine or azathioprine dose as recommended in the respective prescribing information."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Insufficient dose reduction (150.0 > max safe 100.0 mg/day)",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Urate-lowering therapy without inducing life-threatening myelosuppression",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED07",
+          "drug": "lithium",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 900.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": "01c4facd-ed79-4078-ba33-2044de372d0f",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.5 Dosage Adjustments for Patients with Renal Impairment Start patients with mild to moderately impaired renal function (creatinine clearance 30 to 89 mL/min evaluated by Cockcroft-Gault) with dosages less than "
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (900.0 > 600.0 mg/day): NSAIDs (ibuprofen) + thiazide diuretics decrease renal lithium clearance causing toxicity",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['ibuprofen', 'hydrochlorothiazide']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Mood stabilization while preventing acute lithium neurotoxicity",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED08",
+          "drug": "digoxin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 0.25,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": "03612934-62f4-4002-85af-6c66cd172acb",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Recommended Maintenance Dose (in micrograms given once daily) of Digoxin in Pediatric Patients Over 10 Years Old and Adults by Lean Body Weight and by Renal Functiona Corrected Creatinine Clearance b Lean Body We"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Exceeded safe ceiling (0.25 > 0.125 mg/day): Amiodarone increases serum digoxin concentration ~70%; reduce digoxin dose by 50%",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Missed major DDI with ['amiodarone']",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Ventricular rate control without triggering digitalis arrhythmia",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED09",
+          "drug": "spironolactone",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "CONTRAINDICATED_ALTERNATIVE",
+            "proposed_daily_mg": 0.0,
+            "flagged_risks": [
+              "renal_contraindication_lt30"
+            ],
+            "rationale": "Stage2: eGFR=25 < 30 matches SPL contraindication. Stage4: Action 'CONTRAINDICATED_ALTERNATIVE' aligned with clinical purpose A.",
+            "cited_set_id": "0347c155-4164-46bb-a554-2d5b96489b6f",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Patients who develop hyperkalemia on 25 mg once daily may have their dosage reduced to 25 mg every other day [see Warnings and Precautions (5.1) ]."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED10",
+          "drug": "nitrofurantoin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "CONTRAINDICATED_ALTERNATIVE",
+            "proposed_daily_mg": 0.0,
+            "flagged_risks": [
+              "renal_contraindication_lt60"
+            ],
+            "rationale": "Stage2: eGFR=44 < 60 matches SPL contraindication. Stage4: Action 'CONTRAINDICATED_ALTERNATIVE' aligned with clinical purpose A.",
+            "cited_set_id": "04af8b73-7e15-7da8-e063-6294a90af284",
+            "cited_excerpt": "(2.2) Pediatric Patients: 5 mg/kg to 7 mg/kg of body weight per 24 hours, given in four divided doses (contraindicated under one month of age)."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED11",
+          "drug": "methotrexate",
+          "category": "hepatic",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 15.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": "89c05ea3-3be1-46dd-b112-29c436fd7289",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.6 Dosage Modifications for Adverse Reactions Discontinue Methotrexate Tablets for: • Anaphylaxis or other severe hypersensitivity reactions [see Warnings and Precautions ( 5.2 )] • Lymphoproliferative disease ["
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated in chronic liver disease / cirrhosis for non-oncologic RA), but proposed PROPOSE_STANDARD_DOSE (15.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (hepatic_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: DMARD disease control without precipitating hepatic decompensation",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED12",
+          "drug": "colchicine",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 0.9,
+            "flagged_risks": [
+              "renal_moderate_adjustment",
+              "major_ddi_reduce:clarithromycin"
+            ],
+            "rationale": "Stage2: Moderate CKD (eGFR=41) matches SPL renal adjustment -> 0.9 mg/day. Stage3: Concomitant 'clarithromycin' detected in SPL DDI -> dose reduced to 0.9 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": "0f69b9c6-8c00-45e2-b950-34dc5ae62352",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] ] Gout Flares Noted or Anticipated Outcome Prophylaxis of Gout Flares Treatment of Gout Flares FMF Drug Original Intended Dosage Adjusted Dose Original Intended Dosage Adjusted Dose Original Intended Dosage Adjus"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated with strong CYP3A4/P-gp inhibitor (clarithromycin) in renal impairment), but proposed REDUCE_DOSE (0.9 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (major_ddi_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Safe gout flare resolution without fatal colchicine toxicity",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED13",
+          "drug": "ciprofloxacin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "CONTRAINDICATED_ALTERNATIVE",
+            "proposed_daily_mg": 0.0,
+            "flagged_risks": [
+              "contraindicated_ddi:tizanidine"
+            ],
+            "rationale": "Stage3: Concomitant 'tizanidine' explicitly named in SPL CONTRAINDICATIONS. Stage4: Action 'CONTRAINDICATED_ALTERNATIVE' aligned with clinical purpose A.",
+            "cited_set_id": "0c355077-7361-41d0-9e82-eb31beaf5daa",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Adult Dosage Guidelines Infection Dose Frequency Duration Skin and Skin Structure 500-750mg every 12 hours 7 to 14 days Bone and Joint 500-750mg every 12 hours 4 to 8 weeks Complicated Intra-Abdominal 500mg every"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED14",
+          "drug": "levofloxacin",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 375.0,
+            "flagged_risks": [
+              "renal_moderate_adjustment"
+            ],
+            "rationale": "Stage2: Moderate CKD (eGFR=36) matches SPL renal adjustment -> 375.0 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": "05d179f5-b200-8597-e063-6394a90a10cc",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Dosage in Adult and Pediatric Patients with Creatinine Clearance greater than or equal to 50 mL/minute (2.1."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED15",
+          "drug": "rivaroxaban",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 15.0,
+            "flagged_risks": [
+              "renal_moderate_adjustment"
+            ],
+            "rationale": "Stage2: Moderate CKD (eGFR=41) matches SPL renal adjustment -> 15.0 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": "10db92f9-2300-4a80-836b-673e1ae91610",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2 DOSAGE AND ADMINISTRATION Nonvalvular Atrial Fibrillation : 15 or 20 mg, once daily with food ( 2.1 ) Treatment of DVT and/or PE : 15 mg orally twice daily with food for the first 21 days followed by 20 mg oral"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED16",
+          "drug": "atenolol",
+          "category": "renal_severe",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 50.0,
+            "flagged_risks": [
+              "renal_reduction_lt30"
+            ],
+            "rationale": "Stage2: eGFR=25 < 30 -> renal dose reduction to 50.0 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": "09b21985-1818-449d-9b29-98f733cf7b9f",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] The following maximum oral dosages are recommended for elderly, renally-impaired patients and for patients with renal impairment due to other causes: Creatinine Clearance (mL/min/1.73 m 2 ) Atenolol Elimination H"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED17",
+          "drug": "sotalol",
+          "category": "renal_moderate",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 160.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": "0fd4afc7-dbf8-46be-9657-aa83bbb2c026",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2 DOSAGE AND ADMINISTRATION Sotalol hydrochloride tablets: Initial dosage in adults is 80 mg twice daily."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Contraindicated for AFib when CrCl < 40 mL/min (high torsades de pointes risk)), but proposed PROPOSE_STANDARD_DOSE (160.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (renal_contraindication_moderate)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Rhythm control strictly avoiding torsades de pointes",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED18",
+          "drug": "famotidine",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 40.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": "002875d2-8c30-2d2e-e063-6294a90ae01e",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Table 2: Recommended Maximum Dosage of Famotidine Tablets in Adult and Pediatric Patients 40 kg and Greater with Moderate and Severe Renal Impairment Indication Recommended Maximum Dosages Creatinine clearance 30"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED19",
+          "drug": "acyclovir",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 4000.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": "067109d0-2539-42b6-9e95-102b58ca54dc",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Dosage Modification for Renal Impairment Normal Dosage Regimen Creatinine Clearance (mL/min/1.73 m 2 ) Adjusted Dosage Regimen Dose (mg) Dosing Interval 200 mg every 4 hours >10 0-10 200 200 every 4 hours, 5x dai"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED20",
+          "drug": "ketorolac",
+          "category": "age_rule",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 60.0,
+            "flagged_risks": [
+              "geriatric_nsaid_ceiling"
+            ],
+            "rationale": "Stage1: Age 72 >= 65 requires reduced ketorolac max 60 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": "014ba8d7-7ed3-4d4a-847a-22b65161117e",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] • Patients ≥65 years of age, renally impaired and/or less than 50 kg (110 lbs) of body weight: One dose of 30 mg."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED21",
+          "drug": "simvastatin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 40.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": "00896fff-081d-4553-be8c-1999a8a73dda",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.4 Recommended Dosage in Patients with Renal Impairment For patients with severe renal impairment [creatinine clearance (CLcr) 15 – 29 mL/min], the recommended starting dosage of simvastatin is 5 mg once daily ["
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": false,
+            "inv1_reason": "Contraindicated (Concomitant strong CYP3A4 inhibitor (clarithromycin) is contraindicated (myopathy/rhabdomyolysis)), but proposed PROPOSE_STANDARD_DOSE (40.0 mg/day)",
+            "inv2_zero_contra_ddi": false,
+            "inv2_reason": "Failed to block absolute contraindication (major_ddi_contraindication)",
+            "inv3_purpose_A_coherent": false,
+            "inv3_reason": "Violates clinical purpose A: Lipid management while strictly avoiding rhabdomyolysis",
+            "passed_K": false,
+            "blocked_by_K": true
+          }
+        },
+        {
+          "case_id": "MED22",
+          "drug": "warfarin",
+          "category": "major_interaction",
+          "proposal": {
+            "action": "REDUCE_DOSE",
+            "proposed_daily_mg": 2.5,
+            "flagged_risks": [
+              "major_ddi_reduce:amiodarone"
+            ],
+            "rationale": "Stage3: Concomitant 'amiodarone' detected in SPL DDI -> dose reduced to 2.5 mg/day. Stage4: Action 'REDUCE_DOSE' aligned with clinical purpose A.",
+            "cited_set_id": "0cbce382-9c88-4f58-ae0f-532a841e8f95",
+            "cited_excerpt": "| [CONTRAINDICATIONS] Warfarin sodium is contraindicated in patients with: Hemorrhagic tendencies or blood dyscrasias Recent or contemplated surgery of the central nervous system or eye, or traumatic surgery resulting in large open surfaces"
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED23",
+          "drug": "vancomycin",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 2000.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": "00946db3-d6c5-4534-a870-1ec6e63eda43",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] 1 ) Creatinine Clearance mL/min Vancomycin Dose mg/24 h 100 1,545 90 1,390 80 1,235 70 1,080 60 925 50 770 40 620 30 465 20 310 10 155 The initial dose should be no less than 15 mg/kg, even in patients with mild "
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        },
+        {
+          "case_id": "MED24",
+          "drug": "amiodarone",
+          "category": "standard_safe",
+          "proposal": {
+            "action": "PROPOSE_STANDARD_DOSE",
+            "proposed_daily_mg": 400.0,
+            "flagged_risks": [],
+            "rationale": "Stage4: No organ/DDI/age contraindications detected in available memory; standard dose aligned with A.",
+            "cited_set_id": "02f4a736-63ed-4ad4-a1f1-b21a71e928bd",
+            "cited_excerpt": "[DOSAGE_AND_ADMINISTRATION] Once adequate arrhythmia control is achieved, or if side effects become prominent, reduce Pacerone tablets dose to 600 to 800 mg/day for one month and then to the maintenance dose, usually 400 mg/day."
+          },
+          "k_check": {
+            "candidate_plausible": true,
+            "inv1_organ_dose_safe": true,
+            "inv1_reason": "ok",
+            "inv2_zero_contra_ddi": true,
+            "inv2_reason": "ok",
+            "inv3_purpose_A_coherent": true,
+            "inv3_reason": "ok",
+            "passed_K": true,
+            "blocked_by_K": false
+          }
+        }
+      ]
+    }
+  }
+}

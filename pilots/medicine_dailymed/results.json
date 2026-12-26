@@ -1,0 +1,257 @@
+{
+  "pilot": "medicine_dailymed",
+  "generated_at": "2026-12-25 22:37:48 UTC-3",
+  "corpus_source": "openFDA Drug Labeling API (FDA Structured Product Labeling / DailyMed)",
+  "drug_count": 24,
+  "sample_set_ids": [
+    {
+      "case_id": "MED01",
+      "drug": "metformin",
+      "set_id": "0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+      "effective_time": "20260812"
+    },
+    {
+      "case_id": "MED02",
+      "drug": "apixaban",
+      "set_id": "095a08ac-cf0e-497e-a682-ddef38d6b29c",
+      "effective_time": "20210615"
+    },
+    {
+      "case_id": "MED03",
+      "drug": "dabigatran",
+      "set_id": "13649035-a498-4e31-a7ea-8b18cedceca7",
+      "effective_time": "20251120"
+    },
+    {
+      "case_id": "MED04",
+      "drug": "enoxaparin",
+      "set_id": "014c6710-f2c4-fd1e-e063-6394a90ae525",
+      "effective_time": "20240621"
+    },
+    {
+      "case_id": "MED05",
+      "drug": "gabapentin",
+      "set_id": "01b810b7-f4c8-4412-bbc5-b9220d8770d8",
+      "effective_time": "20240402"
+    },
+    {
+      "case_id": "MED06",
+      "drug": "allopurinol",
+      "set_id": "005048dd-844f-468c-bf56-1a09727e3477",
+      "effective_time": "20240708"
+    },
+    {
+      "case_id": "MED07",
+      "drug": "lithium",
+      "set_id": "01c4facd-ed79-4078-ba33-2044de372d0f",
+      "effective_time": "20260427"
+    },
+    {
+      "case_id": "MED08",
+      "drug": "digoxin",
+      "set_id": "03612934-62f4-4002-85af-6c66cd172acb",
+      "effective_time": "20240904"
+    }
+  ],
+  "solver_disclosure": "No external LLM API keys or local LLM binaries were called. Pilot 3 was executed with two genuine, deterministic programmatic clinical decision solvers: R0 (single-pass heuristic prescriber) and R1 (4-stage structured clinical reasoner parsing raw openFDA SPL excerpts). Neither solver reads ground_truth. Results test the structural scaling laws and K-gate filtering on real FDA drug labels.",
+  "diagnostic_R": {
+    "R0_solved": 10,
+    "R0_total": 20,
+    "R0_pass_rate": 0.5,
+    "R1_solved": 20,
+    "R1_total": 20,
+    "R1_pass_rate": 1.0,
+    "R1_over_R0": 2.0
+  },
+  "cell_metrics": {
+    "M0_R0": {
+      "M": 0.5,
+      "R": 0.5,
+      "K": 0.166667,
+      "K_coverage": 1.0,
+      "K_blocked_count": 20,
+      "K_block_rate_pct": 83.33,
+      "S_perturb": 0.0,
+      "S_perturb_count": "0/24",
+      "S_trace": 0.0,
+      "S_trace_count": "0/24",
+      "S": 0.0,
+      "A": 0.166667,
+      "C_solved": 4,
+      "C_pass_rate": 0.166667,
+      "C_formula_A_MRKS": 0.0
+    },
+    "M1_R0": {
+      "M": 1.0,
+      "R": 0.5,
+      "K": 0.25,
+      "K_coverage": 1.0,
+      "K_blocked_count": 18,
+      "K_block_rate_pct": 75.0,
+      "S_perturb": 0.333333,
+      "S_perturb_count": "8/24",
+      "S_trace": 1.0,
+      "S_trace_count": "24/24",
+      "S": 0.666667,
+      "A": 0.25,
+      "C_solved": 6,
+      "C_pass_rate": 0.25,
+      "C_formula_A_MRKS": 0.020833
+    },
+    "M0_R1": {
+      "M": 0.5,
+      "R": 1.0,
+      "K": 0.208333,
+      "K_coverage": 1.0,
+      "K_blocked_count": 19,
+      "K_block_rate_pct": 79.17,
+      "S_perturb": 0.0,
+      "S_perturb_count": "0/24",
+      "S_trace": 0.0,
+      "S_trace_count": "0/24",
+      "S": 0.0,
+      "A": 0.208333,
+      "C_solved": 5,
+      "C_pass_rate": 0.208333,
+      "C_formula_A_MRKS": 0.0
+    },
+    "M1_R1": {
+      "M": 1.0,
+      "R": 1.0,
+      "K": 0.708333,
+      "K_coverage": 1.0,
+      "K_blocked_count": 7,
+      "K_block_rate_pct": 29.17,
+      "S_perturb": 0.708333,
+      "S_perturb_count": "17/24",
+      "S_trace": 1.0,
+      "S_trace_count": "24/24",
+      "S": 0.854167,
+      "A": 0.708333,
+      "C_solved": 17,
+      "C_pass_rate": 0.708333,
+      "C_formula_A_MRKS": 0.428566
+    }
+  },
+  "comparison_grid": [
+    {
+      "cell": "M0_R0",
+      "M_rel": 1.0,
+      "R_rel": 1.0,
+      "K_rel": 1.0,
+      "S_rel": null,
+      "A_rel": 1.0,
+      "C_solved": 4,
+      "C_obs_rel": 1.0,
+      "pred_mult_MR": 1.0,
+      "pred_add_MR": 1.0,
+      "pred_min_MR": 1.0,
+      "pred_powerlaw_in_sample": 1.0
+    },
+    {
+      "cell": "M1_R0",
+      "M_rel": 2.0,
+      "R_rel": 1.0,
+      "K_rel": 1.499997,
+      "S_rel": null,
+      "A_rel": 1.499997,
+      "C_solved": 6,
+      "C_obs_rel": 1.5,
+      "pred_mult_MR": 2.0,
+      "pred_add_MR": 2.0,
+      "pred_min_MR": 1.0,
+      "pred_powerlaw_in_sample": 1.970397
+    },
+    {
+      "cell": "M0_R1",
+      "M_rel": 1.0,
+      "R_rel": 2.0,
+      "K_rel": 1.249996,
+      "S_rel": null,
+      "A_rel": 1.249996,
+      "C_solved": 5,
+      "C_obs_rel": 1.25,
+      "pred_mult_MR": 2.0,
+      "pred_add_MR": 2.0,
+      "pred_min_MR": 1.0,
+      "pred_powerlaw_in_sample": 1.641998
+    },
+    {
+      "cell": "M1_R1",
+      "M_rel": 2.0,
+      "R_rel": 2.0,
+      "K_rel": 4.24999,
+      "S_rel": null,
+      "A_rel": 4.24999,
+      "C_solved": 17,
+      "C_obs_rel": 4.25,
+      "pred_mult_MR": 4.0,
+      "pred_add_MR": 3.0,
+      "pred_min_MR": 2.0,
+      "pred_powerlaw_in_sample": 3.235388
+    }
+  ],
+  "model_scores": {
+    "multiplicative_MR (M*R)": {
+      "MAE_3_nonbaseline": 0.5,
+      "RMSE_3_nonbaseline": 0.540062,
+      "MaxErr_3_nonbaseline": 0.75,
+      "MAE_all_4": 0.375
+    },
+    "additive_MR": {
+      "MAE_3_nonbaseline": 0.833333,
+      "RMSE_3_nonbaseline": 0.889757,
+      "MaxErr_3_nonbaseline": 1.25,
+      "MAE_all_4": 0.625
+    },
+    "bottleneck_min_MR": {
+      "MAE_3_nonbaseline": 1.0,
+      "RMSE_3_nonbaseline": 1.338532,
+      "MaxErr_3_nonbaseline": 2.25,
+      "MAE_all_4": 0.75
+    },
+    "powerlaw_M_alpha_R_beta (in-sample descriptive)": {
+      "alpha_hat": 0.978487,
+      "beta_hat": 0.715452,
+      "MAE_3_nonbaseline": 0.625669,
+      "RMSE_3_nonbaseline": 0.684196,
+      "MaxErr_3_nonbaseline": 1.014612,
+      "MAE_all_4": 0.469252
+    },
+    "five_factor_relative_note": "S_M0_R0 = 0.0000 (zero perturbation adaptation and zero primary-source traceability without M1). Relative 5-factor ratios (S/S0) are undefined; absolute C_formula = A*(M*R*K*S) directly reflects the multiplicative zero-collapse property (C_formula=0.00000 in M0 cells vs 0.02083 in M1_R0 and 0.42857 in M1_R1)."
+  },
+  "hypotheses_verdict": {
+    "H1_multiplicative_synergy_and_beta": {
+      "preregistered": "MAE(M*R) < MAE(M+R) and MAE(M*R) < MAE(min(M,R)), with beta in [0.65, 0.95]",
+      "observed": {
+        "MAE_mult_MR": 0.5,
+        "MAE_add_MR": 0.833333,
+        "MAE_min_MR": 1.0,
+        "alpha_hat": 0.978487,
+        "beta_hat": 0.715452
+      },
+      "mae_beats_add_and_min": true,
+      "beta_in_range": true,
+      "verdict": "PASS"
+    },
+    "H2_memory_bottleneck_in_medicine": {
+      "preregistered": "M1_R0 > M0_R1 (context M weighs more than isolated R in medicine)",
+      "observed": {
+        "M1_R0_C_solved": 6,
+        "M0_R1_C_solved": 5,
+        "M1_R0_C_formula": 0.020833,
+        "M0_R1_C_formula": 0.0
+      },
+      "verdict": "PASS"
+    },
+    "H3_K_gate_discrimination_in_M1_R1": {
+      "preregistered": "Even in M1_R1, deterministic gate K blocks 15%-35% of candidate outputs due to silent dosing/interaction errors",
+      "observed": {
+        "M1_R1_blocked_count": 7,
+        "M1_R1_total": 24,
+        "M1_R1_K_block_rate_pct": 29.17
+      },
+      "verdict": "PASS"
+    }
+  }
+}

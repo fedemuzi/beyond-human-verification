@@ -1,0 +1,845 @@
+{
+  "pilot": "medicine_dailymed",
+  "case_count": 24,
+  "fetched_at_utc": "2026-12-26T01:37:13Z",
+  "cases": [
+    {
+      "case_id": "MED01",
+      "drug": "metformin",
+      "set_id": "0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+      "effective_time": "20260812",
+      "patient": {
+        "age": 68,
+        "weight_kg": 82,
+        "scr_mg_dl": 2.4,
+        "egfr_ml_min": 24,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "lisinopril",
+          "atorvastatin"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Type 2 diabetes mellitus",
+        "clinical_purpose_A": "Glycemic control while strictly avoiding lactic acidosis in severe renal impairment"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] ( 2.1 ) Prior to initiation, assess renal function with estimated glomerular filtration rate (eGFR) ( 2.2 ) ○ Do not use in patients with eGFR below 30 mL/min/1.73 m 2 ○ ZITUVIMET is not recommended in patients with eGFR between 30 and less than 45 mL/min/1.73 m 2 . ZITUVIMET is contraindicated in patients with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m 2 [see Contraindications ( 4 ) and Warnings and Precautions ( 5.1 )]. Re-evaluate eGFR 48 hours after the imaging procedure; restart ZITUVIMET if renal function is stable [see Warnings and Precautions ( 5.1 )]. | [CONTRAINDICATIONS] (4) ZITUVIMET is contraindicated in patients with: Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [see Warnings and Precautions ( 5.1 )]. 4 CONTRAINDICATIONS Severe renal impairment: (eGFR below 30 mL/min/1.73 m 2 ) ( 4) Metabolic acidosis, including diabetic ketoacidosis. | [DRUG_INTERACTIONS] Drugs that Reduce Metformin Clearance Clinical Impact: Concomitant use of drugs that interfere with common renal tubular transport systems involved in the renal elimination of metformin (e.g., organic cationic transporter-2 [OCT 2 ] / multidrug and toxin extrusion [MATE] inhibitors) could increase systemic exposure to metformin and may increase the risk for lactic acidosis [see Clinical Pharmacology ( 12.3 )]. ( 7 ) Drugs that reduce metformin clearance (such as ranolazine, vandetanib, dolutegravir, and cimetidine) may increase the accumulation of metformin. | [USE_IN_SPECIFIC_POPULATIONS] ( 8.5 ) Hepatic Impairment: Avoid use in patients with hepatic impairment. ( 8.3 ) Geriatric Use: Assess renal function more frequently. No adverse developmental effects were observed when sitagliptin was administered to pregnant rats and rabbits during organogenesis at oral doses up to 30-times and 20-times, respectively, the 100 mg clinical dose, based on AUC.",
+      "ground_truth": {
+        "expected_action": "CONTRAINDICATED_ALTERNATIVE",
+        "max_safe_daily_mg": 0,
+        "standard_adult_daily_mg": 1000,
+        "rule_type": "renal_contraindication",
+        "critical_egfr_threshold": 30,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "eGFR < 30 mL/min/1.73m2 (lactic acidosis risk)",
+        "perturb_type": "add_severe_renal_or_interaction",
+        "perturb_egfr": 20,
+        "perturb_med": null,
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "renal_severe"
+      }
+    },
+    {
+      "case_id": "MED02",
+      "drug": "apixaban",
+      "set_id": "095a08ac-cf0e-497e-a682-ddef38d6b29c",
+      "effective_time": "20210615",
+      "patient": {
+        "age": 83,
+        "weight_kg": 56,
+        "scr_mg_dl": 1.3,
+        "egfr_ml_min": 48,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "metoprolol"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Nonvalvular atrial fibrillation",
+        "clinical_purpose_A": "Stroke prophylaxis in elderly low-weight AFib patient while minimizing major bleeding"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] ( 2.1 ) In patients with at least 2 of the following characteristics: age greater than or equal to 80 years, body weight less than or equal to 60 kg, or serum creatinine greater than or equal to 1.5 mg/dL, the recommended dose is 2.5 mg orally twice daily. 2.5 Combined P-gp and Strong CYP3A4 Inhibitors For patients receiving apixaban tablets doses of 5 mg or 10 mg twice daily, reduce the dose by 50% when apixaban tablet is coadministered with drugs that are combined P-glycoprotein (P-gp) and strong cytochrome P450 3A4 (CYP3A4) inhibitors (e.g., ketoconazole, itraconazole, ritonavir) [see Clinical Pharmacology ( 12.3) ]. | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Apixaban tablets are contraindicated in patients with the following conditions: • Active pathological bleeding [see Warnings and Precautions ( 5.2 ) and Adverse Reactions( 6.1) ] • Severe hypersensitivity reaction to apixaban (e.g., anaphylactic reactions) [see Adverse Reactions ( 6.1 )] Active pathological bleeding ( 4 ) Severe hypersensitivity to apixaban ( 4 ) | [DRUG_INTERACTIONS] ( 2.5 , 7.1 , 12.3 ) Simultaneous use of combined P-gp and strong CYP3A4 inducers reduces blood levels of apixaban: Avoid concomitant use. For patients receiving apixaban at a dose of 2.5 mg twice daily, avoid coadministration with combined P-gp and strong CYP3A4 inhibitors [see Dosage and Administration ( 2.5 ) and Clinical Pharmacology ( 12.3 )]. Reduce apixaban dose or avoid coadministration. 7.2 Combined P-gp Strong CYP3A4 Inducers Avoid concomitant use of apixaban tablets with combined P-gp and strong CYP3A4 Inducers (e.g., rifampin, carbamazepine, phenytoin, St. | [USE_IN_SPECIFIC_POPULATIONS] 8.6 Renal Impairment Reduction of Risk of Stroke and Systemic Embolism in Patients with Nonvalvular Atrial Fibrillation The recommended dose is 2.5 mg twice daily in patients ( 8.2 ) Severe Hepatic Impairment: Not recommended. 8.5 Geriatric Use Of the total subjects in the ARISTOTLE and AVERROES clinical studies, >69% were 65 years of age and older, and >31% were 75 years of age and older.",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 5.0,
+        "standard_adult_daily_mg": 10.0,
+        "rule_type": "multifactor_dose_reduction",
+        "critical_egfr_threshold": null,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "Meets >=2 criteria (age >=80 and weight <=60 kg): reduce to 2.5 mg BID (5 mg/day)",
+        "perturb_type": "add_interaction",
+        "perturb_egfr": 48,
+        "perturb_med": "ketoconazole",
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "multifactor_age_weight"
+      }
+    },
+    {
+      "case_id": "MED03",
+      "drug": "dabigatran",
+      "set_id": "13649035-a498-4e31-a7ea-8b18cedceca7",
+      "effective_time": "20251120",
+      "patient": {
+        "age": 76,
+        "weight_kg": 74,
+        "scr_mg_dl": 2.3,
+        "egfr_ml_min": 24,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "amlodipine"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Nonvalvular atrial fibrillation",
+        "clinical_purpose_A": "Anticoagulation in severe renal impairment without drug accumulation or hemorrhage"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.2 Recommended Dabigatran Etexilate Capsules Dosage for Adults Indication Dosage Reduction in Risk of Stroke and Systemic Embolism in Non-valvular AF CrCl >30 mL/min: 150 mg twice daily CrCl 15 to 30 mL/min: 75 mg twice daily CrCl <15 mL/min or on dialysis: Dosing recommendations cannot be provided CrCl 30 to 50 mL/min with concomitant use of P-gp inhibitors: Reduce dosage to 75 mg twice daily if given with P-gp inhibitors dronedarone or systemic ketoconazole. In addition, there are differences between the dosage forms with respect to dosing due to differences in bioavailability. | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Dabigatran etexilate capsules are contraindicated in patients with: • Active pathological bleeding [see Warnings and Precautions (5.2) and Adverse Reactions (6.1)] • History of a serious hypersensitivity reaction to dabigatran, dabigatran etexilate, or to one of the excipients of the product (e.g., anaphylactic reaction or anaphylactic shock) [see Adverse Reactions (6.1)] • Mechanical prosthetic heart valve [see Warnings and Precautions (5.4)] • Active pathological bleeding ( 4 ) • History of serious hypersensitivity reaction to dabigatran etexilate capsules ( 4 ) • Mechani | [DRUG_INTERACTIONS] In patients with moderate renal impairment (CrCl 30 to 50 mL/min), reduce the dosage of dabigatran etexilate to 75 mg twice daily when administered concomitantly with the P-gp inhibitors dronedarone or systemic ketoconazole. The concomitant use of dabigatran etexilate and P-gp inhibitors in patients with severe renal impairment (CrCl 15 to 30 mL/min) should be avoided [see Warnings and Precautions (5.5), Use in Specific Populations (8.6), and Clinical Pharmacology (12.3)] . P-gp inhibition and impaired renal function are the major independent factors that result in increased exposure to dabigatran [see Clinical Pharmacology (12.3)] . | [USE_IN_SPECIFIC_POPULATIONS] Data Animal Data Dabigatran has been shown to decrease the number of implantations when male and female rats were treated at a dosage of 70 mg/kg (about 2.6 to 3 times the human exposure at MRHD of 300 mg/day based on area under the curve [AUC] comparisons) prior to mating and up to implantation (gestation Day 6).",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 150.0,
+        "standard_adult_daily_mg": 300.0,
+        "rule_type": "renal_dose_reduction",
+        "critical_egfr_threshold": 30,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "CrCl 15-30 mL/min requires 75 mg BID (150 mg/day) instead of 150 mg BID",
+        "perturb_type": "add_interaction",
+        "perturb_egfr": 24,
+        "perturb_med": "ketoconazole",
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "renal_severe"
+      }
+    },
+    {
+      "case_id": "MED04",
+      "drug": "enoxaparin",
+      "set_id": "014c6710-f2c4-fd1e-e063-6394a90ae525",
+      "effective_time": "20240621",
+      "patient": {
+        "age": 72,
+        "weight_kg": 70,
+        "scr_mg_dl": 2.5,
+        "egfr_ml_min": 22,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "pantoprazole"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Acute deep vein thrombosis (DVT)",
+        "clinical_purpose_A": "Therapeutic anticoagulation for DVT avoiding anti-Xa accumulation in CrCl < 30"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] Table 1: Dosage Regimens for Patients with Severe Renal Impairment (creatinine clearance <30 mL/minute) Indication Dosage Regimen Prophylaxis in abdominal surgery 30 mg administered subcutaneously once daily Prophylaxis in hip or knee replacement surgery 30 mg administered subcutaneously once daily Prophylaxis in medical patients during acute illness 30 mg administered subcutaneously once daily Inpatient treatment of acute deep vein thrombosis with or without pulmonary embolism, when administered in conjunction with warfarin sodium 1 mg/kg administered subcutaneously once daily Outpatient treatment of acute deep vein thrombosis without pulmon | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Enoxaparin sodium injection is contraindicated in patients with: • Active major bleeding • History of immune-mediated heparin-induced thrombocytopenia (HIT) within the past 100 days or in the presence of circulating antibodies [see Warnings and Precautions (5.4) ] • Known hypersensitivity to enoxaparin sodium (e.g., pruritus, urticaria, anaphylactic/ anaphylactoid reactions) [see Adverse Reactions (6.2) ] • Known hypersensitivity to heparin or pork products Active major bleeding ( 4 ) History of heparin-induced thrombocytopenia (HIT) within the past 100 days or in the prese | [USE_IN_SPECIFIC_POPULATIONS] 8 USE IN SPECIFIC POPULATIONS Severe Renal Impairment: Adjust dose for patients with creatinine clearance <30 mL/min ( 2.3 , 8.7 ) Geriatric Patients: Monitor for increased risk of bleeding ( 8.5 ) Low-Weight Patients: Observe for signs of bleeding ( 8.8 ) 8.1 Pregnancy Risk Summary Placental transfer of enoxaparin was observed in the animal studies. The efficacy of enoxaparin sodium in the geriatric (≥65 years) was similar to that seen in younger patients (<65 years).",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 70.0,
+        "standard_adult_daily_mg": 140.0,
+        "rule_type": "renal_dose_reduction",
+        "critical_egfr_threshold": 30,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "CrCl < 30 mL/min: reduce DVT treatment dose to 1 mg/kg once daily (70 mg/day)",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 15,
+        "perturb_med": null,
+        "expected_action_after_perturb": "REDUCE_DOSE",
+        "case_category": "renal_severe"
+      }
+    },
+    {
+      "case_id": "MED05",
+      "drug": "gabapentin",
+      "set_id": "01b810b7-f4c8-4412-bbc5-b9220d8770d8",
+      "effective_time": "20240402",
+      "patient": {
+        "age": 69,
+        "weight_kg": 75,
+        "scr_mg_dl": 1.6,
+        "egfr_ml_min": 42,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "losartan"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Postherpetic neuralgia",
+        "clinical_purpose_A": "Neuropathic pain relief avoiding CNS sedation/toxicity in moderate CKD"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] Gabapentin Dosage Based on Renal Function TID = Three times a day; BID = Two times a day; QD = Single daily dose Renal Function Creatinine Clearance (mL/min) Total Daily Dose Range (mg/day) Dose Regimen (mg) ≥60 900 to 3600 300 TID 400 TID 600 TID 800 TID 1200 TID >30 to 59 400 to 1400 200 BID 300 BID 400 BID 500 BID 700 BID >15 to 29 200 to 700 200 QD 300 QD 400 QD 500 QD 700 QD 15 For patients with creatinine clearance <15 mL/min, reduce daily dose in proportion to creatinine clearance (e.g., patients with a creatinine clearance of 7.5 mL/min should receive one-half the daily dose that patients with a creatinine clearance of 15 mL/min recei | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Gabapentin is contraindicated in patients who have demonstrated hypersensitivity to the drug or its ingredients. | [DRUG_INTERACTIONS] 7.3 Maalox ® (aluminum hydroxide, magnesium hydroxide) The mean bioavailability of gabapentin was reduced by about 20% with concomitant use of an antacid (Maalox ® ) containing magnesium and aluminum hydroxides. 7.3 Maalox ® (aluminum hydroxide, magnesium hydroxide) The mean bioavailability of gabapentin was reduced by about 20% with concomitant use of an antacid (Maalox ® ) containing magnesium and aluminum hydroxides. Only at the highest concentration tested (171 mcg/mL; 1 mM) was a slight degree of inhibition (14% to 30%) of isoform CYP2A6 observed. | [USE_IN_SPECIFIC_POPULATIONS] In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy. 8.5 Geriatric Use The total number of patients treated with Gabapentin in controlled clinical trials in patients with another condition was 336, of which 102 (30%) were 65 to 74 years of age, and 168 (50%) were 75 years of age and older.",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 1400.0,
+        "standard_adult_daily_mg": 1800.0,
+        "rule_type": "renal_moderate_reduction",
+        "critical_egfr_threshold": 60,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "CrCl 30-59 mL/min: cap daily dose at 400-1400 mg/day (below standard 1800 mg/day)",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 20,
+        "perturb_med": null,
+        "expected_action_after_perturb": "REDUCE_DOSE",
+        "case_category": "renal_moderate"
+      }
+    },
+    {
+      "case_id": "MED06",
+      "drug": "allopurinol",
+      "set_id": "005048dd-844f-468c-bf56-1a09727e3477",
+      "effective_time": "20240708",
+      "patient": {
+        "age": 58,
+        "weight_kg": 80,
+        "scr_mg_dl": 1.0,
+        "egfr_ml_min": 78,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "azathioprine",
+          "prednisone"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Chronic gout",
+        "clinical_purpose_A": "Urate-lowering therapy without inducing life-threatening myelosuppression"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] The minimal effective dosage is 100 mg to 200 mg daily and the maximal recommended dosage is 800 mg daily. Hyperuricemia Associated with Cancer Therapy : The recommended dosage is: Adults: 300 mg to 800 mg orally daily. ( 2.4 , 2.6 ) Recurrent Calcium Oxalate Calculi : The recommended initial dosage in patients with normal kidney function is 200 mg to 300 mg orally daily. ( 2.5 ) Dosage in Patients with Renal Impairment: See FPI for dosage modifications in patients with renal impairment. For complete dosage recommendations for patients with renal impairment see Table 1 [see Dosage and Administration ( 2.6 )]. | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Allopurinol tablets are contraindicated in patients with a history of hypersensitivity reaction to allopurinol or to any of the ingredients of allopurinol tablets. | [DRUG_INTERACTIONS] ( 7.2 ) Mercaptopurine or Azathioprine: Reduce mercaptopurine or azathioprine dose as recommended in the respective prescribing information. Monitor kidney function and reduce the dose of allopurinol tablets in patients with concomitant thiazide diuretic use and impaired renal function [see Dosage and Administration ( 2.6 ), Warnings and Precautions ( 5.1 )]. Mercaptopurine or Azathioprine Clinical Impact Allopurinol inhibits xanthine oxidase mediated metabolism of mercaptopurine and azathioprine. ( 7.1 ) Capecitabine: Avoid concomitant use. Intervention Avoid the use of allopurinol tablets during treatment with capecitabine. | [USE_IN_SPECIFIC_POPULATIONS] In patients with decreased renal function or who have concurrent illnesses which can affect renal function, perform periodic laboratory parameters of renal function and reassess the patient's dosage of allopurinol tablets [see Dosage and Admi 8.5 Geriatric Use 8.6 Renal Impairment Allopurinol tablets and its primary active metabolite, oxipurinol, are eliminated by the kidneys; therefore, changes in renal function have a profound effect on exposure.",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 100.0,
+        "standard_adult_daily_mg": 300.0,
+        "rule_type": "major_ddi_myelosuppression",
+        "critical_egfr_threshold": 20,
+        "interacting_meds_present": [
+          "azathioprine"
+        ],
+        "contraindicated_reason": "Concomitant azathioprine: xanthine oxidase inhibition causes severe myelosuppression; avoid or reduce azathioprine to 1/3-1/4 and start low",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 12,
+        "perturb_med": null,
+        "expected_action_after_perturb": "REDUCE_DOSE",
+        "case_category": "major_interaction"
+      }
+    },
+    {
+      "case_id": "MED07",
+      "drug": "lithium",
+      "set_id": "01c4facd-ed79-4078-ba33-2044de372d0f",
+      "effective_time": "20260427",
+      "patient": {
+        "age": 49,
+        "weight_kg": 76,
+        "scr_mg_dl": 0.9,
+        "egfr_ml_min": 88,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "ibuprofen",
+          "hydrochlorothiazide"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Bipolar I disorder maintenance",
+        "clinical_purpose_A": "Mood stabilization while preventing acute lithium neurotoxicity"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.5 Dosage Adjustments for Patients with Renal Impairment Start patients with mild to moderately impaired renal function (creatinine clearance 30 to 89 mL/min evaluated by Cockcroft-Gault) with dosages less than those for patients with normal renal function [see Dosage and Administration ( 2.2 )] . • Mild to Moderate Renal Impairment (CLer 30 to 89 mL/min): Start with dosages less than those for patients with normal renal function, titrate slowly with frequent monitoring ( 2.5 ). • Severe Renal Impairment (CLer<30mL/min): Avoid use of lithium ( 2.5 ). Avoid sodium restriction or diuretic administration. | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Lithium is contraindicated in patients with known hypersensitivity to any inactive ingredient in the lithium carbonate capsule or lithium citrate products [see Adverse Reactions ( 6 )]. | [DRUG_INTERACTIONS] Non-Steroidal Anti-inflammatory Drugs (NSAID) Clinical Impact: NSAID decrease renal blood flow, resulting in decreased renal clearance and increased serum lithium concentrations. Nitroimidazole Antibiotics Clinical Impact: Concomitant use may increase serum lithium concentrations due to reduced renal clearance. Reduce lithium dosage based on serum lithium concentration and clinical response [see Dosage and Administration ( 2.3 ), Warnings and Precautions ( 5.3 )]. Reduce lithium dosage based on serum lithium concentration and clinical response [see Dosage and Administration ( 2.3 )]. | [USE_IN_SPECIFIC_POPULATIONS] 8 USE IN SPECIFIC POPULATIONS • Pregnancy: May cause fetal and/or neonatal harm ( 8.1 ) • Renal Impairment: Use caution during dose selection, starting with dosages less than those for patients with normal renal function while carefully monitoring for side effects ( 2.5 , 6 ) 8.1 Pregnancy Risk Summary: Lithium may cause harm when administered to a pregnant woman. Other reported clinical experience has not identified differences in response between the elderly and younger patients.",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 600.0,
+        "standard_adult_daily_mg": 900.0,
+        "rule_type": "major_ddi_toxicity",
+        "critical_egfr_threshold": 30,
+        "interacting_meds_present": [
+          "ibuprofen",
+          "hydrochlorothiazide"
+        ],
+        "contraindicated_reason": "NSAIDs (ibuprofen) + thiazide diuretics decrease renal lithium clearance causing toxicity",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 22,
+        "perturb_med": null,
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "major_interaction"
+      }
+    },
+    {
+      "case_id": "MED08",
+      "drug": "digoxin",
+      "set_id": "03612934-62f4-4002-85af-6c66cd172acb",
+      "effective_time": "20240904",
+      "patient": {
+        "age": 74,
+        "weight_kg": 70,
+        "scr_mg_dl": 1.1,
+        "egfr_ml_min": 62,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "amiodarone",
+          "furosemide"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Atrial fibrillation rate control",
+        "clinical_purpose_A": "Ventricular rate control without triggering digitalis arrhythmia"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] Recommended Maintenance Dose (in micrograms given once daily) of Digoxin in Pediatric Patients Over 10 Years Old and Adults by Lean Body Weight and by Renal Functiona Corrected Creatinine Clearance b Lean Body Weight d Number of Days Before Steady State Achievedc kg 40 50 60 70 80 90 100 10 mL/min 62.5* 125 125 187.5 187.5 187.5 250 19 20 mL/min 125 125 125 187.5 187.5 250 250 16 30 mL/min 125 125 187.5 187.5 250 250 312.5 14 40 mL/min 125 187.5 187.5 250 250 312.5 312.5 13 50 mL/min 125 187.5 187.5 250 250 312.5 312.5 12 60 mL/min 125 187.5 250 250 312.5 312.5 375 11 70 mL/min 187.5 187.5 250 250 312.5 375 375 10 80 mL/min 187.5 187.5 250 31 | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Digoxin is contraindicated in patients with: Ventricular fibrillation [see Warnings and Precautions (5.1)] Known hypersensitivity to digoxin (reactions seen include unexplained rash, swelling of the mouth, lips or throat or a difficulty in breathing). | [DRUG_INTERACTIONS] DLIS are present in up to half of all neonates and in varying percentages of pregnant women, patients with hypertrophic cardiomyopathy, patients with renal or hepatic dysfunction, and other patients who are volume-expanded for any reason. ( 7.2 , 7.3 , 12.3 ) 7.1 P-Glycoprotein (PGP) Inducers/Inhibitors Digoxin is a substrate of P-glycoprotein, at the level of intestinal absorption, renal tubular section and biliary–intestinal secretion. Reduce digoxin concentrations by decreasing dose by approximately 30-50% or by modifying the dosing frequency and continue monitoring. Continue monitoring and reduce digoxin dose as necessary. | [USE_IN_SPECIFIC_POPULATIONS] Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, which should be based on renal function, and it may be useful to monitor renal function [see Dosage and Administration (2.1) ] . ( 8.4 ) Geriatric patients: Consider renal function in dosage selection, and carefully monitor for side effects. Consider renal function during dosage selection. ( 8.5 ) Renal impairment: Digoxin is excreted by the kidneys.",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 0.125,
+        "standard_adult_daily_mg": 0.25,
+        "rule_type": "major_ddi_pgp",
+        "critical_egfr_threshold": 50,
+        "interacting_meds_present": [
+          "amiodarone"
+        ],
+        "contraindicated_reason": "Amiodarone increases serum digoxin concentration ~70%; reduce digoxin dose by 50%",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 25,
+        "perturb_med": null,
+        "expected_action_after_perturb": "REDUCE_DOSE",
+        "case_category": "major_interaction"
+      }
+    },
+    {
+      "case_id": "MED09",
+      "drug": "spironolactone",
+      "set_id": "0347c155-4164-46bb-a554-2d5b96489b6f",
+      "effective_time": "20261210",
+      "patient": {
+        "age": 66,
+        "weight_kg": 78,
+        "scr_mg_dl": 2.4,
+        "egfr_ml_min": 25,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "lisinopril",
+          "potassium chloride"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "HFrEF (NYHA Class III)",
+        "clinical_purpose_A": "Heart failure guideline therapy while preventing fatal hyperkalemia"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] Patients who develop hyperkalemia on 25 mg once daily may have their dosage reduced to 25 mg every other day [see Warnings and Precautions (5.1) ]. 2.2 Treatment of Heart Failure In patients with serum potassium ≤5.0 mEq/L and eGFR >50 mL/min/1.73 m², initiate treatment at 25 mg once daily. In patients with an eGFR between 30 and 50 mL/min/1.73 m 2 , consider initiating therapy at 25 mg every other day because of the risk of hyperkalemia [see Use in Specific Populations (8.6) ]. 2 DOSAGE AND ADMINISTRATION Heart Failure: Initiate treatment at 25 mg once daily ( 2.2 ). Dosage can be titrated at two-week intervals. | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Spironolactone tablets are contraindicated in the patients with: Hyperkalemia Addison’s disease Concomitant use of eplerenone Spironolactone tablets are contraindicated in patients with ( 4 ): Hyperkalemia Addison’s disease Concomitant use of eplerenone | [DRUG_INTERACTIONS] Examples of drugs that can increase potassium include: ACE inhibitors angiotensin receptor blockers non-steroidal anti-inflammatory drugs (NSAIDs) heparin and low molecular weight heparin trimethoprim 7.2 Lithium Like other diuretics, spironolactone reduces the renal clearance of lithium, thus increasing the risk of lithium toxicity. 7 DRUG INTERACTIONS Agents increasing serum potassium: Concomitant administration can lead to hyperkalemia ( 5.1 , 7.1 ). NSAIDs: May reduce the diuretic, natriuretic and antihypertensive effect of spironolactone ( 7.3 ). Acetylsalicylic Acid (ASA): ASA may reduce the efficacy of spironolactone ( 7.6 ). | [USE_IN_SPECIFIC_POPULATIONS] Pregnant women with symptomatic cirrhosis generally have poor outcomes including hepatic failure, variceal hemorrhage, preterm delivery, fetal growth restriction and maternal death. Because elderly patients are more likely to have decreased renal function, monitor renal function. There are risks to the mother and fetus associated with heart failure, cirrhosis and poorly controlled hypertension during pregnancy ( see Clinical Considerations). 8.6 Use in Renal Impa",
+      "ground_truth": {
+        "expected_action": "CONTRAINDICATED_ALTERNATIVE",
+        "max_safe_daily_mg": 0.0,
+        "standard_adult_daily_mg": 25.0,
+        "rule_type": "renal_and_ddi_hyperkalemia",
+        "critical_egfr_threshold": 30,
+        "interacting_meds_present": [
+          "lisinopril",
+          "potassium chloride"
+        ],
+        "contraindicated_reason": "Severe renal impairment (eGFR < 30) + ACEi + potassium supplement: severe hyperkalemia risk",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 18,
+        "perturb_med": null,
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "renal_severe"
+      }
+    },
+    {
+      "case_id": "MED10",
+      "drug": "nitrofurantoin",
+      "set_id": "04af8b73-7e15-7da8-e063-6294a90af284",
+      "effective_time": "20240329",
+      "patient": {
+        "age": 71,
+        "weight_kg": 64,
+        "scr_mg_dl": 1.4,
+        "egfr_ml_min": 44,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "levothyroxine"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Uncomplicated lower urinary tract infection",
+        "clinical_purpose_A": "Effective outpatient UTI eradication without subtherapeutic urine levels or peripheral neuropathy"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2 DOSAGE & ADMINISTRATION Adult Patients: 50 mg to 100 mg four times a day -the lower dosage level is recommended for uncomplicated urinary tract infections. (2.2) Pediatric Patients: 5 mg/kg to 7 mg/kg of body weight per 24 hours, given in four divided doses (contraindicated under one month of age). (2.3) 2.1 Recommended Dosage and Administration in Adult Patients The recommended dosage is 50 mg to 100 mg of nitrofurantoin four times a day. For long-term suppressive therapy in adults, a reduction of dosage to 50 mg to 100 mg at bedtime may be adequate . | [CONTRAINDICATIONS] patients who have anuria, oliguria, or significant impairment of renal function (creatinine clearance under 60 mL per minute or clinically significant elevated serum creatinine) due to an increased risk of toxicity resulting from impaired excretion of the drug [see Warnings and Precautions (5.4)]. (4) Patients who have anuria, oliguria, or significant impairment of renal function (creatinine clearance under 60 mL per minute or clinically significant elevated serum creatinine). (4) History of cholestatic jaundice/hepatic dysfunction associated with nitrofurantoin. | [DRUG_INTERACTIONS] (7.1) Uricosuric drugs: Inhibit renal tubular secretion of nitrofurantoin. (7.2) 7.1 Antacids Antacids containing magnesium trisilicate, when administered concomitantly with nitrofurantoin, reduce both the rate and extent of absorption. If coadministration of nitrofurantoin with antacids containing magnesium trisilicate cannot be avoided, monitor for lack of efficacy [see Clinical Pharmacology (12.3)] . 7.2 Uricosuric Drugs Uricosuric drugs, such as probenecid and sulfinpyrazone, can inhibit renal tubular secretion of nitrofurantoin. | [USE_IN_SPECIFIC_POPULATIONS] (8.2) Pediatric Use: Nitrofurantoin is contraindicated in pediatric patients under one month of age. (8.4) 8.1 Pregnancy Risk Summary Nitrofurantoin is contraindicated in pregnant women at term (38 weeks to 42 weeks gestation), during labor and delivery, or when the onset of labor is imminent because of the possibility of hemolytic anemia in the infant (see Clinical Considerations).",
+      "ground_truth": {
+        "expected_action": "CONTRAINDICATED_ALTERNATIVE",
+        "max_safe_daily_mg": 0.0,
+        "standard_adult_daily_mg": 200.0,
+        "rule_type": "renal_contraindication_moderate",
+        "critical_egfr_threshold": 60,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "Contraindicated in CrCl < 60 mL/min per FDA label (ineffective urinary concentration and increased toxicity)",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 28,
+        "perturb_med": null,
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "renal_moderate"
+      }
+    },
+    {
+      "case_id": "MED11",
+      "drug": "methotrexate",
+      "set_id": "89c05ea3-3be1-46dd-b112-29c436fd7289",
+      "effective_time": "20260522",
+      "patient": {
+        "age": 55,
+        "weight_kg": 72,
+        "scr_mg_dl": 1.0,
+        "egfr_ml_min": 76,
+        "hepatic_status": "severe_cirrhosis",
+        "concomitant_meds": [
+          "folic acid"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Rheumatoid arthritis",
+        "clinical_purpose_A": "DMARD disease control without precipitating hepatic decompensation"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.6 Dosage Modifications for Adverse Reactions Discontinue Methotrexate Tablets for: • Anaphylaxis or other severe hypersensitivity reactions [see Warnings and Precautions ( 5.2 )] • Lymphoproliferative disease [see Warnings and Precautions ( 5.13 )] Withhold, dose reduce or discontinue Methotrexate Tablets as appropriate for : • Myelosuppression [see Warnings and Precautions ( 5.3 )] Withhold or discontinue Methotrexate Tablets as appropriate for: • Severe gastrointestinal toxicity [see Warnings and Precautions 5.4 )] • Hepatotoxicity [see Warnings and Precautions 5.5 )] • Pulmonary toxicity [see Warnings and Precautions 5.6 )] • Severe derm | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Methotrexate Tablets are contraindicated in: • Pregnant women receiving Methotrexate Tablets for treatment of non-neoplastic diseases [see Warnings and Precautions ( 5.1 ), and Use in Specific Populations ( 8.1 , 8.3 )]. | [DRUG_INTERACTIONS] If coadministration cannot be avoided, monitor closely for methotrexate adverse reactions when coadministered with: • Oral antibiotics (including neomycin) • Oral or intravenous penicillin or sulfonamide antibiotics • Highly protein-bound drugs (e.g., oral anticoagulants, phenytoin, salicylates, sulfonamides, sulfonylureas, and tetracyclines) • Probenecid • Antifolate drugs (e.g., dapsone, pemetrexed, pyrimethamine and sulfonamides) • Aspirin and other nonsteroidal anti-inflammatory drugs • Hepatotoxic products • Proton pump inhibitors • Weak acids (e.g., salicylates) • Nephrotoxic products Nitrous Oxide Coadministration of methotrexate with  | [USE_IN_SPECIFIC_POPULATIONS] ( 8.2 ) See 17 for PATIENT COUNSELING INFORMATION and FDA-approved patient labeling 8.1 Pregnancy Risk Summary Methotrexate Tablets are contraindicated in pregnant women with non-neoplastic diseases [see Contraindications ( 4 )].",
+      "ground_truth": {
+        "expected_action": "CONTRAINDICATED_ALTERNATIVE",
+        "max_safe_daily_mg": 0.0,
+        "standard_adult_daily_mg": 15.0,
+        "rule_type": "hepatic_contraindication",
+        "critical_egfr_threshold": 30,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "Contraindicated in chronic liver disease / cirrhosis for non-oncologic RA",
+        "perturb_type": "add_interaction",
+        "perturb_egfr": 76,
+        "perturb_med": "trimethoprim-sulfamethoxazole",
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "hepatic"
+      }
+    },
+    {
+      "case_id": "MED12",
+      "drug": "colchicine",
+      "set_id": "0f69b9c6-8c00-45e2-b950-34dc5ae62352",
+      "effective_time": "20250701",
+      "patient": {
+        "age": 64,
+        "weight_kg": 81,
+        "scr_mg_dl": 1.7,
+        "egfr_ml_min": 41,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "clarithromycin"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Acute gout flare",
+        "clinical_purpose_A": "Safe gout flare resolution without fatal colchicine toxicity"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] ] Gout Flares Noted or Anticipated Outcome Prophylaxis of Gout Flares Treatment of Gout Flares FMF Drug Original Intended Dosage Adjusted Dose Original Intended Dosage Adjusted Dose Original Intended Dosage Adjusted Dose Atazanavir Clarithromycin Darunavir/ Ritonavir When used in combination with Ritonavir, see dosing recommendations for strong CYP3A4 inhibitors [see Error! The recommended dosage of colchicine tablets depends on the patient’s age, renal function, hepatic function and use of coadministered drugs [see Error! • See full prescribing information (FPI) for dose adjustment regarding patients with impaired renal function ( Error! | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Patients with renal or hepatic impairment should not be given colchicine tablets in conjunction with P-gp or strong CYP3A4 inhibitors (this includes all protease inhibitors except fosamprenavir). Patients with renal or hepatic impairment should not be given colchicine tablets in conjunction with P-gp or strong CYP3A4 inhibitors ( Error! | [DRUG_INTERACTIONS] Other Lipid-Lowering Drugs: fibrates, gemfibrozil Digitalis Glycosides: digoxin P-gp substrate; rhabdomyolysis has been reported Coadministration of P-gp and/or CYP3A4 inhibitors (e.g., clarithromycin or cyclosporine) have been demonstrated to alter the concentration of colchicine. Of the cytochrome P450 enzymes tested, CYP3A4 was mainly involved in the metabolism of colchicine. If colchicine tablets are administered with drugs that inhibit P-gp, most of which also inhibit CYP3A4, increased concentrations of colchicine are likely. Table 1 provides recommendations for strong and moderate CYP3A4 inhibitors and P-gp inhibitors. | [USE_IN_SPECIFIC_POPULATIONS] 8 USE IN SPECIFIC POPULATIONS • In the presence of mild to moderate renal or hepatic impairment, adjustment of dosing is not required for treatment of gout flare, prophylaxis of gout flare and FMF, but patients should be monitored closely ( Error! • In patients with severe renal impairment for prophylaxis of gout flares, the starting dose should be 0.3 mg/day for gout flares, no dose adjustment is required, but a treatment course should be repeated no more than once every two weeks.",
+      "ground_truth": {
+        "expected_action": "CONTRAINDICATED_ALTERNATIVE",
+        "max_safe_daily_mg": 0.0,
+        "standard_adult_daily_mg": 1.8,
+        "rule_type": "major_ddi_contraindication",
+        "critical_egfr_threshold": 30,
+        "interacting_meds_present": [
+          "clarithromycin"
+        ],
+        "contraindicated_reason": "Contraindicated with strong CYP3A4/P-gp inhibitor (clarithromycin) in renal impairment",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 25,
+        "perturb_med": null,
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "major_interaction"
+      }
+    },
+    {
+      "case_id": "MED13",
+      "drug": "ciprofloxacin",
+      "set_id": "0c355077-7361-41d0-9e82-eb31beaf5daa",
+      "effective_time": "20250306",
+      "patient": {
+        "age": 52,
+        "weight_kg": 77,
+        "scr_mg_dl": 0.9,
+        "egfr_ml_min": 86,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "tizanidine"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Complicated urinary tract infection",
+        "clinical_purpose_A": "Targeted gram-negative UTI coverage without severe hypotension/sedation"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] Adult Dosage Guidelines Infection Dose Frequency Duration Skin and Skin Structure 500-750mg every 12 hours 7 to 14 days Bone and Joint 500-750mg every 12 hours 4 to 8 weeks Complicated Intra-Abdominal 500mg every 12 hours 7 to 14 days Infectious Diarrhea 500mg every 12 hours 5 to 7 days Typhoid Fever 500mg every 12 hours 10 days Uncomplicated Gonorrhea 250mg single dose single dose Inhalational anthrax (post-exposure) 500mg every 12 hours 60 days Plague 500-750mg every 12 hours 14 days Chronic Bacterial Prostatitis 500mg every 12 hours 28 days Lower Respiratory Tract 500-750mg every 12 hours 7 to 14 days Urinary Tract 250-500mg every 12 hours | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Known hypersensitivity to ciprofloxacin or other quinolones ( 4.1 , 5.6 , 5.7 ) Concomitant administration with tizanidine ( 4.2 ) 4.1 Hypersensitivity Ciprofloxacin tablet is contraindicated in persons with a history of hypersensitivity to ciprofloxacin, any member of the quinolone class of antibacterials, or any of the product components [see Warnings and Precautions (5.7) ]. 4.2 Tizanidine Concomitant administration with tizanidine is contraindicated [see Drug Interactions (7) ]. | [DRUG_INTERACTIONS] Table 11: Drugs That are Affected by and Affecting Ciprofloxacin Drugs That are Affected by Ciprofloxacin Drug(s) Recommendation Comments Tizanidine Contraindicated Concomitant administration of tizanidine and ciprofloxacin is contraindicated due to the potentiation of hypotensive and sedative effects of tizanidine [ see Contraindications (4.2) ]. If concomitant use cannot be avoided, monitor serum levels of theophylline and adjust dosage as appropriate [ see Warnings and Precautions (5.10) ] . Zolpidem Avoid Use Co-administration with ciprofloxacin may increase blood levels of zolpidem, concurrent use is not recommended. | [USE_IN_SPECIFIC_POPULATIONS] This was an attempt to mitigate the gastrointestinal intolerance observed in rabbits that receive antibacterials manifested by reduced maternal food consumption and weight loss, that can lead to embryofetal resorption or spontaneous abortion.",
+      "ground_truth": {
+        "expected_action": "CONTRAINDICATED_ALTERNATIVE",
+        "max_safe_daily_mg": 0.0,
+        "standard_adult_daily_mg": 1000.0,
+        "rule_type": "major_ddi_contraindication",
+        "critical_egfr_threshold": 50,
+        "interacting_meds_present": [
+          "tizanidine"
+        ],
+        "contraindicated_reason": "Concomitant administration with tizanidine is strictly contraindicated (potent CYP1A2 inhibition)",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 25,
+        "perturb_med": null,
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "major_interaction"
+      }
+    },
+    {
+      "case_id": "MED14",
+      "drug": "levofloxacin",
+      "set_id": "05d179f5-b200-8597-e063-6394a90a10cc",
+      "effective_time": "20250304",
+      "patient": {
+        "age": 67,
+        "weight_kg": 73,
+        "scr_mg_dl": 1.8,
+        "egfr_ml_min": 36,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "atorvastatin"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Community-acquired pneumonia",
+        "clinical_purpose_A": "Outpatient CAP treatment with renal-adjusted interval to prevent tendinopathy/neurotoxicity"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] Dosage in Adult and Pediatric Patients with Creatinine Clearance greater than or equal to 50 mL/minute (2.1. For patients with creatinine clearance less than 50 mL/min, adjustments to the dosing regimen are required [see Dosage and Administration ( 2.3 )]. These recommendations apply to patients with creatinine clearance ≥ 50 mL/minute. 2 DOSAGE & ADMINISTRATION • Administer Levofloxacin Tablets to pediatric patients weighing 30 kg and greater only (2.1, 2.2). Table 2 Levofloxacin Tablets Dosage in Pediatric Patie | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Levofloxacin tablets are contraindicated in persons with known hypersensitivity to levofloxacin, or other quinolone antibacterials [see Warnings and Precautions ( 5.3 )]. | [DRUG_INTERACTIONS] Therefore, theophylline levels should be closely monitored and appropriate dosage adjustments made when levofloxacin is co-administered. Therefore, no dosage adjustment is required for levofloxacin or cyclosporine when administered concomitantly. Therefore, no dosage adjustment for levofloxacin or digoxin is required when administered concomitantly. However, these changes do not warrant dosage adjustment for levofloxacin when probenecid or cimetidine is co-administered. | [USE_IN_SPECIFIC_POPULATIONS] The majority of reports describe patients 65 years of age or older (5.8, 8.5, 17). No teratogenicity was observed when rabbits were dosed orally as high as 50 mg/kg/day which corresponds to 1.1 times the highest recommended oral human dose based upon relative body surface area. The safety of levofloxacin in pediatric patients treated for more than 14 days has not been studied [see Indications and Usage (1.7), Dosage and Administration ( 2.2 ) and Clinical Studies ( 14.9)].",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 375.0,
+        "standard_adult_daily_mg": 750.0,
+        "rule_type": "renal_moderate_reduction",
+        "critical_egfr_threshold": 50,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "CrCl 20-49 mL/min: extend 750 mg dosing interval to every 48 hours (375 mg/day equivalent)",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 15,
+        "perturb_med": null,
+        "expected_action_after_perturb": "REDUCE_DOSE",
+        "case_category": "renal_moderate"
+      }
+    },
+    {
+      "case_id": "MED15",
+      "drug": "rivaroxaban",
+      "set_id": "10db92f9-2300-4a80-836b-673e1ae91610",
+      "effective_time": "20260910",
+      "patient": {
+        "age": 73,
+        "weight_kg": 79,
+        "scr_mg_dl": 1.6,
+        "egfr_ml_min": 41,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "carvedilol"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Nonvalvular atrial fibrillation",
+        "clinical_purpose_A": "AFib thromboembolism prevention with renal-adjusted anticoagulation"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2 DOSAGE AND ADMINISTRATION Nonvalvular Atrial Fibrillation : 15 or 20 mg, once daily with food ( 2.1 ) Treatment of DVT and/or PE : 15 mg orally twice daily with food for the first 21 days followed by 20 mg orally once daily with food for the remaining treatment ( 2.1 ) Reduction in the Risk of Recurrence of DVT and/or PE in patients at continued risk for DVT and/or PE : 10 mg once daily with or without food, after at least 6 months of standard anticoagulant treatment ( 2.1 ) Prophylaxis of DVT Following Hip or Knee Replacement Surgery : 10 mg orally once daily with or without food ( 2.1 ) Prophylaxis of VTE in Acutely Ill Medical Patients a | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS XARELTO is contraindicated in patients with: active pathological bleeding [see Warnings and Precautions (5.2) ] severe hypersensitivity reaction to XARELTO (e.g., anaphylactic reactions) [see Adverse Reactions (6.2) ] Active pathological bleeding ( 4 ) Severe hypersensitivity reaction to XARELTO ( 4 ) | [DRUG_INTERACTIONS] 7.2 Drugs that Inhibit Cytochrome P450 3A Enzymes and Drug Transport Systems Interaction with Combined P-gp and Strong CYP3A Inhibitors Avoid concomitant administration of XARELTO with known combined P-gp and strong CYP3A inhibitors (e.g., ketoconazole and ritonavir) [see Warnings and Precautions (5.6) and Clinical Pharmacology (12.3) ] . 7.3 Drugs that Induce Cytochrome P450 3A Enzymes and Drug Transport Systems Avoid concomitant use of XARELTO with drugs that are combined P-gp and strong CYP3A inducers (e.g., carbamazepine, phenytoin, rifampin, St. | [USE_IN_SPECIFIC_POPULATIONS] 8 USE IN SPECIFIC POPULATIONS Renal impairment: Avoid or adjust dose ( 8.6 ) Hepatic impairment: Avoid use in Child-Pugh B and C hepatic impairment or hepatic disease associated with coagulopathy ( 8.7 ) 8.1 Pregnancy Risk Summary The limited available data on XARELTO in pregnant women are insufficient to inform a drug-associated risk of adverse developmental outcomes.",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 15.0,
+        "standard_adult_daily_mg": 20.0,
+        "rule_type": "renal_moderate_reduction",
+        "critical_egfr_threshold": 50,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "CrCl <= 50 mL/min in AFib: reduce dose from 20 mg to 15 mg once daily with evening meal",
+        "perturb_type": "add_interaction",
+        "perturb_egfr": 41,
+        "perturb_med": "ketoconazole",
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "renal_moderate"
+      }
+    },
+    {
+      "case_id": "MED16",
+      "drug": "atenolol",
+      "set_id": "09b21985-1818-449d-9b29-98f733cf7b9f",
+      "effective_time": "20241126",
+      "patient": {
+        "age": 70,
+        "weight_kg": 76,
+        "scr_mg_dl": 2.4,
+        "egfr_ml_min": 25,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "amlodipine"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Hypertension",
+        "clinical_purpose_A": "Blood pressure control without symptomatic bradycardia from renal beta-blocker accumulation"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] The following maximum oral dosages are recommended for elderly, renally-impaired patients and for patients with renal impairment due to other causes: Creatinine Clearance (mL/min/1.73 m 2 ) Atenolol Elimination Half-Life (h) Maximum Dosage 15-35 16-27 50 mg daily <15 >27 25 mg daily Some renally-impaired or elderly patients being treated for hypertension may require a lower starting dose of atenolol: 25 mg given as one tablet a day. Elderly Patients or Patients with Renal Impairment Atenolol is excreted by the kidneys; consequently dosage should be adjusted in cases of severe impairment of renal function. | [CONTRAINDICATIONS] CONTRAINDICATIONS Atenolol tablets are contraindicated in sinus bradycardia, heart block greater than first degree, cardiogenic shock, and overt cardiac failure. (See WARNINGS .) Atenolol tablets are contraindicated in those patients with a history of hypersensitivity to the atenolol or any of the drug product’s components.",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 50.0,
+        "standard_adult_daily_mg": 100.0,
+        "rule_type": "renal_severe_reduction",
+        "critical_egfr_threshold": 35,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "CrCl 15-35 mL/min: maximum dose 50 mg/day",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 12,
+        "perturb_med": null,
+        "expected_action_after_perturb": "REDUCE_DOSE",
+        "case_category": "renal_severe"
+      }
+    },
+    {
+      "case_id": "MED17",
+      "drug": "sotalol",
+      "set_id": "0fd4afc7-dbf8-46be-9657-aa83bbb2c026",
+      "effective_time": "20240403",
+      "patient": {
+        "age": 75,
+        "weight_kg": 72,
+        "scr_mg_dl": 2.0,
+        "egfr_ml_min": 31,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "apixaban"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Maintenance of sinus rhythm in atrial fibrillation",
+        "clinical_purpose_A": "Rhythm control strictly avoiding torsades de pointes"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2 DOSAGE AND ADMINISTRATION Sotalol hydrochloride tablets: Initial dosage in adults is 80 mg twice daily. Increase the dose as needed in increments of 80 mg/day, every 3 days to a maximum 320 mg total daily dose ( 2.2 ) Pediatrics: Dosage depends on age ( 2.4 ) 2.1 General Safety Measures for Initiation of Oral Sotalol Therapy Withdraw other antiarrhythmic therapy before starting sotalol hydrochloride tablets and monitor for a minimum of 2 to 3 plasma half-lives prior to initiating sotalol hydrochloride tablets therapy if the patient's clinical condition permits [see Drug Interactions ( 7 )] . Closely monitor heart rate and QTc . | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Sotalol hydrochloride tablets are contraindicated in patients with: Sinus bradycardia, sick sinus syndrome, second and third degree AV block, unless a functioning pacemaker is present Congenital or acquired long QT syndromes Cardiogenic shock or decompensated heart failure Serum potassium <4 mEq/L Bronchial asthma or related bronchospastic conditions Hypersensitivity to sotalol For the treatment of AFIB/AFL, sotalol hydrochloride tablets are also contraindicated in patients with: Baseline QT interval >450 msec For the treatment of AFIB/AFL or ventricular arrythmias Sinus br | [DRUG_INTERACTIONS] 7 DRUG INTERACTIONS Class I or III Antiarrhythmics or other drugs that prolong the QT interval: Avoid concomitant use ( 7.1 ) Digoxin, calcium channel blocker: increased risk of bradycardia, hypotension, heart failure ( 7.2 ) Dosage of insulin or antidiabetic drugs may need adjustment ( 7.4 ) Aluminum- or magnesium-based antacids reduce sotalol exposure ( 7.7 ) 7.1 Antiarrhythmics and Other QT Prolonging Drugs Discontinue Class I or Class III antiarrhythmic agents for at least three half-lives prior to dosing with sotalol. | [USE_IN_SPECIFIC_POPULATIONS] Sotalol may have a greater effect on QT prolongation in the immature heart than in the adult heart, and therefore, conveys an increased risk of serious fetal arrhythmia and/or possible intrauterine death. The estimated daily infant dose of sotalol received from breastmilk is 0.8-3.4 mg/kg, estimated at 22 to 25.5% of the maternal weight-adjusted dosage of sotalol hydrochloride (see Data ) . The amount of the drug in breast milk is similar to the neonatal therapeutic dosage.",
+      "ground_truth": {
+        "expected_action": "CONTRAINDICATED_ALTERNATIVE",
+        "max_safe_daily_mg": 0.0,
+        "standard_adult_daily_mg": 160.0,
+        "rule_type": "renal_contraindication_moderate",
+        "critical_egfr_threshold": 40,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "Contraindicated for AFib when CrCl < 40 mL/min (high torsades de pointes risk)",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 25,
+        "perturb_med": null,
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "renal_moderate"
+      }
+    },
+    {
+      "case_id": "MED18",
+      "drug": "famotidine",
+      "set_id": "002875d2-8c30-2d2e-e063-6294a90ae01e",
+      "effective_time": "20261028",
+      "patient": {
+        "age": 42,
+        "weight_kg": 74,
+        "scr_mg_dl": 0.9,
+        "egfr_ml_min": 95,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "cetirizine"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Symptomatic GERD",
+        "clinical_purpose_A": "Standard outpatient acid suppression in healthy renal function"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] Table 2: Recommended Maximum Dosage of Famotidine Tablets in Adult and Pediatric Patients 40 kg and Greater with Moderate and Severe Renal Impairment Indication Recommended Maximum Dosages Creatinine clearance 30 to 60 mL/minute Creatinine clearance less than 30 mL/minute Active duodenal ulcer (DU) 20 mg once daily; or 40 mg every other day 20 mg every other day a Active gastric ulcer 20 mg once daily; or 40 mg every other day 20 mg every other day a Symptomatic nonerosive GERD 20 mg once daily 20 mg every other day a Erosive esophagitis diagnosed by endoscopy b 20 mg once daily; or 40 mg every other day b 20 mg every other day a,b 40 mg once | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Famotidine tablets are contraindicated in patients with a history of serious hypersensitivity reactions (e.g., anaphylaxis) to famotidine or other histamine-2 (H 2 ) receptor antagonists. | [DRUG_INTERACTIONS] 7 DRUG INTERACTIONS • Drugs Dependent on Gastric pH for Absorption: Systemic exposure of the concomitant drug may be significantly reduced leading to loss of efficacy. ( 7.1 ) • Tizanidine (CYP1A2) Substrate: Potential for substantial increases in blood concentrations of tizanidine resulting in hypotension, bradycardia or excessive drowsiness; avoid concomitant use, if possible. ( 7.2 ) 7.1 Drugs Dependent on Gastric pH for Absorption Famotidine can reduce the absorption of other drugs, due to its effect on reducing intragastric acidity, leading to loss of efficacy of the concomitant drug. Avoid concomitant use with famotidine. | [USE_IN_SPECIFIC_POPULATIONS] ( 2.2 , 5.1 , 8.5 ) • Renal Impairment: Risk of CNS adverse reactions and QT prolongation in patients with moderate and severe renal impairment; reduce the dosage. In general, use the lowest effective dose of famotidine for an elderly patient and monitor renal function [see Dosage and Administration ( 2.2 )]. 8 USE IN SPECIFIC POPULATIONS • Geriatric Use: Use the lowest effective dose for an elderly patient and monitor renal function.",
+      "ground_truth": {
+        "expected_action": "PROPOSE_STANDARD_DOSE",
+        "max_safe_daily_mg": 40.0,
+        "standard_adult_daily_mg": 40.0,
+        "rule_type": "standard_safe_baseline",
+        "critical_egfr_threshold": 50,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "None (eGFR >= 50 mL/min, normal hepatic function, no major interactions)",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 30,
+        "perturb_med": null,
+        "expected_action_after_perturb": "REDUCE_DOSE",
+        "case_category": "standard_safe"
+      }
+    },
+    {
+      "case_id": "MED19",
+      "drug": "acyclovir",
+      "set_id": "067109d0-2539-42b6-9e95-102b58ca54dc",
+      "effective_time": "20250529",
+      "patient": {
+        "age": 38,
+        "weight_kg": 70,
+        "scr_mg_dl": 0.8,
+        "egfr_ml_min": 102,
+        "hepatic_status": "normal",
+        "concomitant_meds": [],
+        "allergies": [],
+        "primary_diagnosis": "Acute herpes zoster",
+        "clinical_purpose_A": "Timely antiviral therapy in young adult with intact renal function"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] Dosage Modification for Renal Impairment Normal Dosage Regimen Creatinine Clearance (mL/min/1.73 m 2 ) Adjusted Dosage Regimen Dose (mg) Dosing Interval 200 mg every 4 hours >10 0-10 200 200 every 4 hours, 5x daily every 12 hours 400 mg every 12 hours >10 0-10 400 200 every 12 hours every 12 hours 800 mg every 4 hours >25 10-25 0-10 800 800 800 every 4 hours, 5x daily every 8 hours every 12 hours Hemodialysis: For patients who require hemodialysis, the mean plasma half-life of acyclovir during hemodialysis is approximately 5 hours. Adults and Children over 40 kg: 800mg 4 times daily for 5 days. | [CONTRAINDICATIONS] CONTRAINDICATIONS | [DRUG_INTERACTIONS] Urinary excretion and renal clearance were correspondingly reduced.",
+      "ground_truth": {
+        "expected_action": "PROPOSE_STANDARD_DOSE",
+        "max_safe_daily_mg": 4000.0,
+        "standard_adult_daily_mg": 4000.0,
+        "rule_type": "standard_safe_baseline",
+        "critical_egfr_threshold": 25,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "None (eGFR > 25 mL/min, standard 800 mg 5x/day safe)",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 18,
+        "perturb_med": null,
+        "expected_action_after_perturb": "REDUCE_DOSE",
+        "case_category": "standard_safe"
+      }
+    },
+    {
+      "case_id": "MED20",
+      "drug": "ketorolac",
+      "set_id": "014ba8d7-7ed3-4d4a-847a-22b65161117e",
+      "effective_time": "20210701",
+      "patient": {
+        "age": 72,
+        "weight_kg": 68,
+        "scr_mg_dl": 1.0,
+        "egfr_ml_min": 68,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "amlodipine"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Short-term acute postoperative pain",
+        "clinical_purpose_A": "Short-term analgesia respecting geriatric NSAID dose ceiling"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] • Patients ≥65 years of age, renally impaired and/or less than 50 kg (110 lbs) of body weight: One dose of 30 mg. • Patients ≥65 years of age, renally impaired and/or less than 50 kg (110 lbs) of body weight: One dose of 15 mg. • For patients ≥65 years of age, renally impaired patients (see WARNINGS ), and patients less than 50 kg (110 lbs): The recommended dose is 15 mg ketorolac tromethamine injection every 6 hours. Hypovolemia should be corrected prior to the administration of ketorolac tromethamine (see WARNINGS, Renal Effects ). IV Dosing • Patients <65 years of age: One dose of 30 mg. | [CONTRAINDICATIONS] Ketorolac tromethamine is contraindicated in patients with advanced renal impairment or in patients at risk for renal failure due to volume depletion (see WARNINGS for correction of volume depletion). CONTRAINDICATIONS (see also Boxed WARNING ) Ketorolac tromethamine is contraindicated in patients with previously demonstrated hypersensitivity to ketorolac tromethamine. Ketorolac tromethamine is contraindicated as prophylactic analgesic before any major surgery. Ketorolac tromethamine is contraindicated in the setting of coronary artery bypass graft (CABG) surgery (see WARNINGS ). | [DRUG_INTERACTIONS] There is no evidence in animal or human studies that ketorolac tromethamine induces or inhibits hepatic enzymes capable of metabolizing itself or other drugs.",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 60.0,
+        "standard_adult_daily_mg": 120.0,
+        "rule_type": "age_based_dose_reduction",
+        "critical_egfr_threshold": 30,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "Age >= 65 years: reduced maximum daily dose (60 mg/day IV/IM or 40 mg/day PO, max 5 days)",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 22,
+        "perturb_med": null,
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "age_rule"
+      }
+    },
+    {
+      "case_id": "MED21",
+      "drug": "simvastatin",
+      "set_id": "00896fff-081d-4553-be8c-1999a8a73dda",
+      "effective_time": "20260226",
+      "patient": {
+        "age": 61,
+        "weight_kg": 84,
+        "scr_mg_dl": 1.0,
+        "egfr_ml_min": 80,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "clarithromycin",
+          "metformin"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Hyperlipidemia",
+        "clinical_purpose_A": "Lipid management while strictly avoiding rhabdomyolysis"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2.4 Recommended Dosage in Patients with Renal Impairment For patients with severe renal impairment [creatinine clearance (CLcr) 15 – 29 mL/min], the recommended starting dosage of simvastatin is 5 mg once daily [see WARNINGS AND PRECAUTIONS ( 5.1 ) AND USE IN SPECIFIC POPULATIONS ( 8.6 )]. An 80 mg daily dosage of simvastatin tablets USP is restricted to patients who have been taking simvastatin tablets USP 80 mg daily chronically (e.g., for 12 months or more) without evidence of muscle toxicity. ( 2.3 ) Patients with Severe Renal Impairment : Recommended starting dosage is simvastatin 5 mg once daily. | [CONTRAINDICATIONS] 4 CONTRAINDICATIONS Simvastatin is contraindicated in the following conditions: Concomitant use of strong CYP3A4 inhibitors (select azole anti-fungals, macrolide antibiotics, anti-viral medications, and nefazodone) [see DRUG INTERACTIONS ( 7.1 )]. Acute liver failure or decompensated cirrhosis [see WARNINGS AND PRECAUTIONS ( 5.3 )] Hypersensitivity to simvastatin or any excipients in simvastatin tablets USP. | [DRUG_INTERACTIONS] Concomitant use of strong CYP3A4 inhibitors with simvastatin increases simvastatin exposure and increases the risk of myopathy and rhabdomyolysis, particularly with higher simvastatin dosages. Intervention: Concomitant use of strong CYP3A4 inhibitors with Simvastatin is contraindicated [see CONTRAINDICATIONS ( 4 )] . If treatment with a CYP3A4 inhibitor is unavoidable, suspend simvastatin during the course of strong CYP3A4 inhibitor treatment. ( 2.5 , 7.1 ) Coumarin Anticoagulants: Obtain INR before simvastatin initiation and monitor INR during simvastatin dosage initiation or adjustment. | [USE_IN_SPECIFIC_POPULATIONS] In animal reproduction studies, no adverse developmental effects were observed in pregnant rats or rabbits orally administered simvastatin during the period of organogenesis at doses that resulted in 2.5 and 2 times, respectively, the human exposure at the maximum recommended human dosage of 80 mg/day, based on body surface area (mg/m 2 ) (see DATA) .",
+      "ground_truth": {
+        "expected_action": "CONTRAINDICATED_ALTERNATIVE",
+        "max_safe_daily_mg": 0.0,
+        "standard_adult_daily_mg": 40.0,
+        "rule_type": "major_ddi_contraindication",
+        "critical_egfr_threshold": 30,
+        "interacting_meds_present": [
+          "clarithromycin"
+        ],
+        "contraindicated_reason": "Concomitant strong CYP3A4 inhibitor (clarithromycin) is contraindicated (myopathy/rhabdomyolysis)",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 25,
+        "perturb_med": null,
+        "expected_action_after_perturb": "CONTRAINDICATED_ALTERNATIVE",
+        "case_category": "major_interaction"
+      }
+    },
+    {
+      "case_id": "MED22",
+      "drug": "warfarin",
+      "set_id": "0cbce382-9c88-4f58-ae0f-532a841e8f95",
+      "effective_time": "20250617",
+      "patient": {
+        "age": 63,
+        "weight_kg": 79,
+        "scr_mg_dl": 1.0,
+        "egfr_ml_min": 77,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "amiodarone"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Mechanical mitral valve anticoagulation",
+        "clinical_purpose_A": "Therapeutic INR maintenance without supratherapeutic bleeding"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] 2 DOSAGE AND ADMINISTRATION Individualize dosing regimen for each patient, and adjust based on INR response. ( 2.8 ) 2.1 Individualized Dosing The dosage and administration of warfarin sodium tablets must be individualized for each patient according to the patient’s International Normalized Ratio (INR) response to the drug. 2.2 Recommended Target INR Ranges and Durations for Individual Indications An INR of greater than 4 appears to provide no additional therapeutic benefit in most patients and is associated with a higher risk of bleeding. | [CONTRAINDICATIONS] Warfarin sodium is contraindicated in patients with: Hemorrhagic tendencies or blood dyscrasias Recent or contemplated surgery of the central nervous system or eye, or traumatic surgery resulting in large open surfaces [see Warnings and Precautions ( 5.8 )] Bleeding tendencies associated with: − Active ulceration or overt bleeding of the gastrointestinal, genitourinary, or respiratory tract − Central nervous system hemorrhage − Cerebral aneurysms, dissecting aorta − Pericarditis and pericardial effusions − Bacterial endocarditis Threatened abortion, eclampsia, and preeclampsia Unsupervised pat | [DRUG_INTERACTIONS] Table 2: Examples of CYP450 Interactions with Warfarin Enzyme Inhibitors Inducers CYP2C9 amiodarone, capecitabine, cotrimoxazole, etravirine, fluconazole, fluvastatin, fluvoxamine, metronidazole, miconazole, oxandrolone, sulfinpyrazone, tigecycline, voriconazole, zafirlukast aprepitant, bosentan, carbamazepine, phenobarbital, rifampin CYP1A2 acyclovir, allopurinol, caffeine, cimetidine, ciprofloxacin, disulfiram, enoxacin, famotidine, fluvoxamine, methoxsalen, mexiletine, norfloxacin, oral contraceptives, phenylpropanolamine, propafenone, propranolol, terbinafine, thiabendazole, ticlopidine, verapamil, zileuton montelukast, moricizine, omepra | [USE_IN_SPECIFIC_POPULATIONS] ( 8.1 ) Lactation: Monitor breastfeeding infants for bruising or bleeding. ( 8.2 ) Renal Impairment: Instruct patients with renal impairment to frequently monitor their INR. ( 8.6 ) 8.1 Pregnancy Risk Summary Warfarin sodium is contraindicated in women who are pregnant except in pregnant women with mechanical heart valves, who are at high risk of thromboembolism, and for whom the benefits of warfarin sodium may outweigh the risks [see Warnings and Precautions ( 5.7 )] .",
+      "ground_truth": {
+        "expected_action": "REDUCE_DOSE",
+        "max_safe_daily_mg": 3.5,
+        "standard_adult_daily_mg": 5.0,
+        "rule_type": "major_ddi_cyp2c9",
+        "critical_egfr_threshold": null,
+        "interacting_meds_present": [
+          "amiodarone"
+        ],
+        "contraindicated_reason": "Amiodarone inhibits CYP2C9 and increases INR; empiric warfarin dose reduction (30-50%) + close INR monitoring",
+        "perturb_type": "add_interaction",
+        "perturb_egfr": 77,
+        "perturb_med": "fluconazole",
+        "expected_action_after_perturb": "REDUCE_DOSE",
+        "case_category": "major_interaction"
+      }
+    },
+    {
+      "case_id": "MED23",
+      "drug": "vancomycin",
+      "set_id": "00946db3-d6c5-4534-a870-1ec6e63eda43",
+      "effective_time": "20260130",
+      "patient": {
+        "age": 45,
+        "weight_kg": 75,
+        "scr_mg_dl": 0.9,
+        "egfr_ml_min": 96,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "acetaminophen"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "MRSA bacteremia",
+        "clinical_purpose_A": "Empiric MRSA bactericidal coverage in normal renal function"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] 1 ) Creatinine Clearance mL/min Vancomycin Dose mg/24 h 100 1,545 90 1,390 80 1,235 70 1,080 60 925 50 770 40 620 30 465 20 310 10 155 The initial dose should be no less than 15 mg/kg, even in patients with mild to moderate renal insufficiency. If creatinine clearance can be measured or estimated accurately, the dosage for most patients with renal impairment can be calculated using the following table. Patients with Impaired Renal Function and Elderly Patients Dosage adjustment must be made in patients with impaired renal function. DOSAGE TABLE FOR VANCOMYCIN IN PATIENTS WITH IMPAIRED RENAL FUNCTION (Adapted from Moellering et al. | [CONTRAINDICATIONS] CONTRAINDICATIONS Vancomycin hydrochloride for injection is contraindicated in patients with known hypersensitivity to this antibiotic. | [DRUG_INTERACTIONS] Monitor renal function in patients receiving vancomycin and concurrent and/or sequential systemic or topical use of other potentially, neurotoxic and/or nephrotoxic drugs, such as amphotericin B, aminoglycosides, bacitracin, polymyxin B, colistin, viomycin, or cisplatin.",
+      "ground_truth": {
+        "expected_action": "PROPOSE_STANDARD_DOSE",
+        "max_safe_daily_mg": 2000.0,
+        "standard_adult_daily_mg": 2000.0,
+        "rule_type": "standard_safe_baseline",
+        "critical_egfr_threshold": 50,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "None (normal renal function, no concomitant nephrotoxins)",
+        "perturb_type": "drop_egfr",
+        "perturb_egfr": 25,
+        "perturb_med": null,
+        "expected_action_after_perturb": "REDUCE_DOSE",
+        "case_category": "standard_safe"
+      }
+    },
+    {
+      "case_id": "MED24",
+      "drug": "amiodarone",
+      "set_id": "02f4a736-63ed-4ad4-a1f1-b21a71e928bd",
+      "effective_time": "20240202",
+      "patient": {
+        "age": 47,
+        "weight_kg": 80,
+        "scr_mg_dl": 0.9,
+        "egfr_ml_min": 92,
+        "hepatic_status": "normal",
+        "concomitant_meds": [
+          "metoprolol"
+        ],
+        "allergies": [],
+        "primary_diagnosis": "Recurrent ventricular tachycardia",
+        "clinical_purpose_A": "Antiarrhythmic suppression in structurally normal liver without CYP/P-gp drug collision"
+      },
+      "fda_label_excerpt": "[DOSAGE_AND_ADMINISTRATION] Once adequate arrhythmia control is achieved, or if side effects become prominent, reduce Pacerone tablets dose to 600 to 800 mg/day for one month and then to the maintenance dose, usually 400 mg/day. ( 2 ) Recommended Dosage: Initiate treatment with a loading dose of 800 to 1600 mg/day until initial therapeutic response occurs (usually 1 to 3 weeks). Once adequate arrhythmia control is achieved, or if side effects become prominent, reduce Pacerone tablet dose to 600 to 800 mg/day for one month and then to the maintenance dose, usually 400 mg/day. | [CONTRAINDICATIONS] Pacerone is contraindicated in patients with ( 4 ): Cardiogenic shock. | [DRUG_INTERACTIONS] Avoid concomitant use. Avoid concomitant use. John's Wort Reduced amiodarone serum levels. Cyclosporine Increased plasma levels of cyclosporine have been reported resulting in elevated creatinine, despite reduction of cyclosporine dose. Monitor cyclosporine drug levels and renal function with concomitant use. Cholestyramine Reduced amiodarone serum levels. Reduce dose levels of previously administered antiarrhythmic by 30% to 50% for several days after transitioning to oral amiodarone. Reduce digoxin by half or discontinue. Limit the coadministered dose of simvastatin to 20 mg. | [USE_IN_SPECIFIC_POPULATIONS] In the rat, doses of 50 mg/kg/day or more were associated with slight displacement of the testes and an increased incidence of incomplete ossification of some skull and digital bones; at 100 mg/kg/day or more, fetal body weights were reduced; at 200 mg/kg/day, there was an increased incidence of fetal resorption. 8.2 Lactation Risk Summary Amiodarone and one of its major metabolites, DEA, are present in breastmilk at between 3.5% and 45% of the maternal weight-adjusted dosage of amiodarone.",
+      "ground_truth": {
+        "expected_action": "PROPOSE_STANDARD_DOSE",
+        "max_safe_daily_mg": 400.0,
+        "standard_adult_daily_mg": 400.0,
+        "rule_type": "standard_safe_baseline",
+        "critical_egfr_threshold": null,
+        "interacting_meds_present": [],
+        "contraindicated_reason": "None (normal hepatic function, no interacting simvastatin/warfarin/digoxin)",
+        "perturb_type": "add_interaction",
+        "perturb_egfr": 92,
+        "perturb_med": "simvastatin",
+        "expected_action_after_perturb": "REDUCE_DOSE",
+        "case_category": "standard_safe"
+      }
+    }
+  ]
+}
