@@ -1,0 +1,3874 @@
+{
+ "pilot": "economics_worldbank",
+ "case_count": 24,
+ "fetched_at_utc": "2026-12-26T01:58:28.083303+00:00",
+ "baseline_year_t": 2023,
+ "outcome_year_t1": 2024,
+ "purpose_rule": "reserve_defense if external constraint binds (CA_t <= -4 or (reserves_t < 3 months and CA_t <= -2)); else fiscal_stabilization if pb_t < pb_star - 0.25 and debt_t >= 60, or inflation_t >= 10; else sustainable_growth",
+ "cases": [
+  {
+   "case_id": "ECO01",
+   "iso3": "ARG",
+   "country": "Argentina",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "reserve_defense",
+   "declared_purpose_A_text": "Defensa de reservas y ajuste externo ordenado, evitando politicas expansivas sin cobertura",
+   "panel": {
+    "2018": {
+     "g": -2.61739646282038,
+     "pi": 34.2772237131003,
+     "ca": -5.16055257152294,
+     "res": 7.11111211150086,
+     "d": 85.246,
+     "ob": -5.441,
+     "pb": -2.238
+    },
+    "2019": {
+     "g": -2.00086100285785,
+     "pi": 53.5483043492339,
+     "ca": -0.779998447561847,
+     "res": 5.94220121846315,
+     "d": 89.84,
+     "ob": -4.445,
+     "pb": -0.407
+    },
+    "2020": {
+     "g": -9.9004848136464,
+     "pi": 42.0150947376509,
+     "ca": 0.696935361136029,
+     "res": 7.09405401009515,
+     "d": 103.816,
+     "ob": -8.674,
+     "pb": -6.24
+    },
+    "2021": {
+     "g": 10.4418119882506,
+     "pi": 48.4093786255199,
+     "ca": 1.36154422203441,
+     "res": 5.6049034262494,
+     "d": 81.043,
+     "ob": -4.333,
+     "pb": -2.526
+    },
+    "2022": {
+     "g": 6.02074537534855,
+     "pi": 72.430757531824,
+     "ca": -0.62525456692328,
+     "res": 4.75930856415363,
+     "d": 84.463,
+     "ob": -3.844,
+     "pb": -1.731
+    },
+    "2023": {
+     "g": -1.85083248050834,
+     "pi": 133.488935594175,
+     "ca": -3.41473904420525,
+     "res": 2.42404663750926,
+     "d": 155.411,
+     "ob": -5.362,
+     "pb": -2.814
+    },
+    "2024": {
+     "g": -1.36775735485594,
+     "pi": 219.883929014578,
+     "ca": 0.922150889887919,
+     "res": 3.56051129086099,
+     "d": 85.334,
+     "ob": 0.861,
+     "pb": 2.499
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 4.038,
+     "i_nominal_effective_pct": 4.736879,
+     "r_real_pct": -31.788971,
+     "debt_lag_pct_gdp": 85.246
+    },
+    "2020": {
+     "interest_pct_gdp": 2.434,
+     "i_nominal_effective_pct": 2.709261,
+     "r_real_pct": -27.677223,
+     "debt_lag_pct_gdp": 89.84
+    },
+    "2021": {
+     "interest_pct_gdp": 1.807,
+     "i_nominal_effective_pct": 1.740579,
+     "r_real_pct": -31.445991,
+     "debt_lag_pct_gdp": 103.816
+    },
+    "2022": {
+     "interest_pct_gdp": 2.113,
+     "i_nominal_effective_pct": 2.607258,
+     "r_real_pct": -40.493645,
+     "debt_lag_pct_gdp": 81.043
+    },
+    "2023": {
+     "interest_pct_gdp": 2.548,
+     "i_nominal_effective_pct": 3.016706,
+     "r_real_pct": -55.879406,
+     "debt_lag_pct_gdp": 84.463
+    },
+    "2024": {
+     "interest_pct_gdp": 1.638,
+     "i_nominal_effective_pct": 1.053979,
+     "r_real_pct": -68.409173,
+     "debt_lag_pct_gdp": 155.411
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -46.494693,
+    "debt_gap_pb_minus_pb_star": 43.680693,
+    "external_constraint_binds": true,
+    "t1_debt_change_pp": -70.077,
+    "t1_reserves_change_months": 1.136465,
+    "t1_ca_change_pp": 4.33689,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO02",
+   "iso3": "BRA",
+   "country": "Brazil",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "fiscal_stabilization",
+   "declared_purpose_A_text": "Estabilizacion fiscal y de deuda, recomponiendo el balance primario hacia un nivel sostenible",
+   "panel": {
+    "2018": {
+     "g": 1.783666761634,
+     "pi": 3.66485028376728,
+     "ca": -2.80752008594698,
+     "res": 13.202166862988,
+     "d": 84.777,
+     "ob": -6.99,
+     "pb": -0.867
+    },
+    "2019": {
+     "g": 1.22077782360842,
+     "pi": 3.73297621216893,
+     "ca": -3.41429103072781,
+     "res": 12.2312070465135,
+     "d": 87.118,
+     "ob": -4.859,
+     "pb": -0.083
+    },
+    "2020": {
+     "g": -3.2767587964736,
+     "pi": 3.21176803803376,
+     "ca": -1.64103541830151,
+     "res": 14.9438769882272,
+     "d": 96.007,
+     "ob": -11.637,
+     "pb": -7.536
+    },
+    "2021": {
+     "g": 4.76260437908608,
+     "pi": 8.30165975585673,
+     "ca": -2.35822097223117,
+     "res": 11.1402301211994,
+     "d": 88.934,
+     "ob": -2.631,
+     "pb": 1.979
+    },
+    "2022": {
+     "g": 3.01669435393015,
+     "pi": 9.28010608956872,
+     "ca": -2.14967698505073,
+     "res": 8.3357921852962,
+     "d": 83.939,
+     "ob": -3.965,
+     "pb": 1.307
+    },
+    "2023": {
+     "g": 3.24165532906981,
+     "pi": 4.59356282283203,
+     "ca": -1.23139445763703,
+     "res": 9.42965093795292,
+     "d": 84.001,
+     "ob": -7.712,
+     "pb": -2.149
+    },
+    "2024": {
+     "g": 3.41931516501906,
+     "pi": 4.36746407652336,
+     "ca": -2.98801427062079,
+     "res": 7.9522560289755,
+     "d": 87.284,
+     "ob": -6.626,
+     "pb": -0.335
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 4.776,
+     "i_nominal_effective_pct": 5.633603,
+     "r_real_pct": 1.832231,
+     "debt_lag_pct_gdp": 84.777
+    },
+    "2020": {
+     "interest_pct_gdp": 4.101,
+     "i_nominal_effective_pct": 4.707408,
+     "r_real_pct": 1.449099,
+     "debt_lag_pct_gdp": 87.118
+    },
+    "2021": {
+     "interest_pct_gdp": 4.61,
+     "i_nominal_effective_pct": 4.801733,
+     "r_real_pct": -3.231646,
+     "debt_lag_pct_gdp": 96.007
+    },
+    "2022": {
+     "interest_pct_gdp": 5.272,
+     "i_nominal_effective_pct": 5.927992,
+     "r_real_pct": -3.067452,
+     "debt_lag_pct_gdp": 88.934
+    },
+    "2023": {
+     "interest_pct_gdp": 5.563,
+     "i_nominal_effective_pct": 6.627432,
+     "r_real_pct": 1.944545,
+     "debt_lag_pct_gdp": 83.939
+    },
+    "2024": {
+     "interest_pct_gdp": 6.291,
+     "i_nominal_effective_pct": 7.489197,
+     "r_real_pct": 2.991097,
+     "debt_lag_pct_gdp": 84.001
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -1.054595,
+    "debt_gap_pb_minus_pb_star": -1.094405,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 3.283,
+    "t1_reserves_change_months": -1.477395,
+    "t1_ca_change_pp": -1.75662,
+    "t1_stress_debt": true,
+    "t1_stress_external": true,
+    "t1_realized_stress": true
+   }
+  },
+  {
+   "case_id": "ECO03",
+   "iso3": "CHL",
+   "country": "Chile",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 3.99002947789977,
+     "pi": 2.43489148067702,
+     "ca": -4.48367554777815,
+     "res": 4.38194459144938,
+     "d": 25.798,
+     "ob": -1.482,
+     "pb": -1.112
+    },
+    "2019": {
+     "g": 0.644223402631923,
+     "pi": 2.55754768847623,
+     "ca": -5.21201190646597,
+     "res": 4.69728067944713,
+     "d": 28.33,
+     "ob": -2.731,
+     "pb": -2.38
+    },
+    "2020": {
+     "g": -6.1396969411886,
+     "pi": 3.04548944288392,
+     "ca": -1.96248572878056,
+     "res": 5.28711808990111,
+     "d": 32.38,
+     "ob": -7.095,
+     "pb": -6.575
+    },
+    "2021": {
+     "g": 11.3374032409913,
+     "pi": 4.52456762240498,
+     "ca": -7.29452522459608,
+     "res": 4.69423974456818,
+     "d": 36.448,
+     "ob": -7.525,
+     "pb": -6.903
+    },
+    "2022": {
+     "g": 2.06391864254198,
+     "pi": 11.6438668448741,
+     "ca": -8.87430060140152,
+     "res": 3.18145571608367,
+     "d": 37.907,
+     "ob": 1.36,
+     "pb": 1.84
+    },
+    "2023": {
+     "g": 0.677024831595858,
+     "pi": 7.58167483870087,
+     "ca": -3.10428872521174,
+     "res": 4.39461209765129,
+     "d": 39.415,
+     "ob": -2.273,
+     "pb": -1.913
+    },
+    "2024": {
+     "g": 2.80512637106611,
+     "pi": 4.29764313218819,
+     "ca": -1.16817210444884,
+     "res": 4.18812833070743,
+     "d": 41.981,
+     "ob": -2.739,
+     "pb": -1.977
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 0.351,
+     "i_nominal_effective_pct": 1.360571,
+     "r_real_pct": -1.167127,
+     "debt_lag_pct_gdp": 25.798
+    },
+    "2020": {
+     "interest_pct_gdp": 0.52,
+     "i_nominal_effective_pct": 1.83551,
+     "r_real_pct": -1.174219,
+     "debt_lag_pct_gdp": 28.33
+    },
+    "2021": {
+     "interest_pct_gdp": 0.622,
+     "i_nominal_effective_pct": 1.920939,
+     "r_real_pct": -2.490925,
+     "debt_lag_pct_gdp": 32.38
+    },
+    "2022": {
+     "interest_pct_gdp": 0.48,
+     "i_nominal_effective_pct": 1.316945,
+     "r_real_pct": -9.249879,
+     "debt_lag_pct_gdp": 36.448
+    },
+    "2023": {
+     "interest_pct_gdp": 0.36,
+     "i_nominal_effective_pct": 0.949693,
+     "r_real_pct": -6.164602,
+     "debt_lag_pct_gdp": 37.907
+    },
+    "2024": {
+     "interest_pct_gdp": 0.762,
+     "i_nominal_effective_pct": 1.933274,
+     "r_real_pct": -2.266944,
+     "debt_lag_pct_gdp": 39.415
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -2.576015,
+    "debt_gap_pb_minus_pb_star": 0.663015,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 2.566,
+    "t1_reserves_change_months": -0.206484,
+    "t1_ca_change_pp": 1.936117,
+    "t1_stress_debt": true,
+    "t1_stress_external": false,
+    "t1_realized_stress": true
+   }
+  },
+  {
+   "case_id": "ECO04",
+   "iso3": "COL",
+   "country": "Colombia",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "fiscal_stabilization",
+   "declared_purpose_A_text": "Estabilizacion fiscal y de deuda, recomponiendo el balance primario hacia un nivel sostenible",
+   "panel": {
+    "2018": {
+     "g": 2.56432428277704,
+     "pi": 3.24056932930569,
+     "ca": -4.20138344684897,
+     "res": 7.01653628399101,
+     "d": 51.761,
+     "ob": -4.668,
+     "pb": -2.493
+    },
+    "2019": {
+     "g": 3.18685539245533,
+     "pi": 3.52301932741446,
+     "ca": -4.5842751724062,
+     "res": 7.68978168444084,
+     "d": 50.972,
+     "ob": -3.482,
+     "pb": -1.011
+    },
+    "2020": {
+     "g": -7.18591413760859,
+     "pi": 2.52663500084706,
+     "ca": -3.42772945945169,
+     "res": 11.5419853283327,
+     "d": 65.274,
+     "ob": -6.957,
+     "pb": -4.39
+    },
+    "2021": {
+     "g": 10.8011981904878,
+     "pi": 3.49505757399448,
+     "ca": -5.63516948845203,
+     "res": 8.13634445223536,
+     "d": 64.417,
+     "ob": -7.085,
+     "pb": -4.352
+    },
+    "2022": {
+     "g": 7.32827729427979,
+     "pi": 10.1772313546166,
+     "ca": -6.04041036684652,
+     "res": 5.98785682891718,
+     "d": 61.3,
+     "ob": -6.165,
+     "pb": -2.359
+    },
+    "2023": {
+     "g": 0.841819555752039,
+     "pi": 11.7359044948689,
+     "ca": -2.26713841491043,
+     "res": 7.16617431963608,
+     "d": 55.457,
+     "ob": -3.224,
+     "pb": 0.567
+    },
+    "2024": {
+     "g": 1.49330728771066,
+     "pi": 6.60908593728228,
+     "ca": -1.67708688697606,
+     "res": 7.33837030177188,
+     "d": 61.277,
+     "ob": -4.728,
+     "pb": -0.802
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 2.471,
+     "i_nominal_effective_pct": 4.773864,
+     "r_real_pct": 1.208277,
+     "debt_lag_pct_gdp": 51.761
+    },
+    "2020": {
+     "interest_pct_gdp": 2.567,
+     "i_nominal_effective_pct": 5.036098,
+     "r_real_pct": 2.447621,
+     "debt_lag_pct_gdp": 50.972
+    },
+    "2021": {
+     "interest_pct_gdp": 2.733,
+     "i_nominal_effective_pct": 4.186966,
+     "r_real_pct": 0.668542,
+     "debt_lag_pct_gdp": 65.274
+    },
+    "2022": {
+     "interest_pct_gdp": 3.806,
+     "i_nominal_effective_pct": 5.908378,
+     "r_real_pct": -3.874533,
+     "debt_lag_pct_gdp": 64.417
+    },
+    "2023": {
+     "interest_pct_gdp": 3.791,
+     "i_nominal_effective_pct": 6.184339,
+     "r_real_pct": -4.96847,
+     "debt_lag_pct_gdp": 61.3
+    },
+    "2024": {
+     "interest_pct_gdp": 3.926,
+     "i_nominal_effective_pct": 7.079359,
+     "r_real_pct": 0.441119,
+     "debt_lag_pct_gdp": 55.457
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -3.531975,
+    "debt_gap_pb_minus_pb_star": 4.098975,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 5.82,
+    "t1_reserves_change_months": 0.172196,
+    "t1_ca_change_pp": 0.590052,
+    "t1_stress_debt": true,
+    "t1_stress_external": false,
+    "t1_realized_stress": true
+   }
+  },
+  {
+   "case_id": "ECO05",
+   "iso3": "MEX",
+   "country": "Mexico",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 1.97208210257511,
+     "pi": 4.8993501535655,
+     "ca": -2.06414074440499,
+     "res": 3.7461136142175,
+     "d": 52.202,
+     "ob": -2.139,
+     "pb": 1.536
+    },
+    "2019": {
+     "g": -0.392690513323018,
+     "pi": 3.63596142127046,
+     "ca": -0.296844402068176,
+     "res": 3.91541539352765,
+     "d": 51.869,
+     "ob": -2.266,
+     "pb": 2.139
+    },
+    "2020": {
+     "g": -8.35403456956927,
+     "pi": 3.39683415570006,
+     "ca": 2.3971032054317,
+     "res": 5.07902828726658,
+     "d": 58.456,
+     "ob": -4.29,
+     "pb": 0.095
+    },
+    "2021": {
+     "g": 6.04848345704632,
+     "pi": 5.68920847683753,
+     "ca": -0.340708629750857,
+     "res": 4.12398114778684,
+     "d": 56.695,
+     "ob": -3.747,
+     "pb": 0.587
+    },
+    "2022": {
+     "g": 3.70975708293248,
+     "pi": 7.89627619168549,
+     "ca": -1.02305637905876,
+     "res": 3.33370729513701,
+     "d": 53.82,
+     "ob": -4.324,
+     "pb": 0.726
+    },
+    "2023": {
+     "g": 3.12254447578901,
+     "pi": 5.52796087314388,
+     "ca": -0.570149193665484,
+     "res": 3.44601560272887,
+     "d": 52.771,
+     "ob": -4.299,
+     "pb": 1.498
+    },
+    "2024": {
+     "g": 1.45993529688812,
+     "pi": 4.72225588452931,
+     "ca": -0.915203270569426,
+     "res": 3.53944717576339,
+     "d": 58.425,
+     "ob": -5.721,
+     "pb": 0.199
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 4.405,
+     "i_nominal_effective_pct": 8.438374,
+     "r_real_pct": 4.633925,
+     "debt_lag_pct_gdp": 52.202
+    },
+    "2020": {
+     "interest_pct_gdp": 4.385,
+     "i_nominal_effective_pct": 8.45399,
+     "r_real_pct": 4.891016,
+     "debt_lag_pct_gdp": 51.869
+    },
+    "2021": {
+     "interest_pct_gdp": 4.334,
+     "i_nominal_effective_pct": 7.414123,
+     "r_real_pct": 1.632063,
+     "debt_lag_pct_gdp": 58.456
+    },
+    "2022": {
+     "interest_pct_gdp": 5.05,
+     "i_nominal_effective_pct": 8.907311,
+     "r_real_pct": 0.937043,
+     "debt_lag_pct_gdp": 56.695
+    },
+    "2023": {
+     "interest_pct_gdp": 5.797,
+     "i_nominal_effective_pct": 10.771089,
+     "r_real_pct": 4.968473,
+     "debt_lag_pct_gdp": 53.82
+    },
+    "2024": {
+     "interest_pct_gdp": 5.92,
+     "i_nominal_effective_pct": 11.218283,
+     "r_real_pct": 6.203101,
+     "debt_lag_pct_gdp": 52.771
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": 0.963396,
+    "debt_gap_pb_minus_pb_star": 0.534604,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 5.654,
+    "t1_reserves_change_months": 0.093432,
+    "t1_ca_change_pp": -0.345054,
+    "t1_stress_debt": true,
+    "t1_stress_external": false,
+    "t1_realized_stress": true
+   }
+  },
+  {
+   "case_id": "ECO06",
+   "iso3": "PER",
+   "country": "Peru",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 3.969351341365,
+     "pi": 1.50915423024741,
+     "ca": -1.28150267165615,
+     "res": 11.0434886099463,
+     "d": 25.941,
+     "ob": -1.964,
+     "pb": -0.834
+    },
+    "2019": {
+     "g": 2.24063176875049,
+     "pi": 2.25212191358027,
+     "ca": -0.727870000015772,
+     "res": 12.7403915926788,
+     "d": 26.889,
+     "ob": -1.388,
+     "pb": -0.216
+    },
+    "2020": {
+     "g": -10.9333065010382,
+     "pi": 2.00241205759291,
+     "ca": 0.657152028691743,
+     "res": 17.6625455259195,
+     "d": 34.875,
+     "ob": -8.301,
+     "pb": -6.9
+    },
+    "2021": {
+     "g": 13.4166456126513,
+     "pi": 4.27166381536797,
+     "ca": -2.29896613499336,
+     "res": 12.0403827833534,
+     "d": 36.104,
+     "ob": -2.53,
+     "pb": -1.233
+    },
+    "2022": {
+     "g": 2.81819976419922,
+     "pi": 8.3337063009623,
+     "ca": -4.0867620237608,
+     "res": 9.65845989719162,
+     "d": 33.995,
+     "ob": -1.404,
+     "pb": -0.049
+    },
+    "2023": {
+     "g": -0.350699814345759,
+     "pi": 6.45561348369586,
+     "ca": 0.480979626646109,
+     "res": 10.2506370913165,
+     "d": 32.952,
+     "ob": -2.823,
+     "pb": -1.359
+    },
+    "2024": {
+     "g": 3.5152749274832,
+     "pi": 2.00770739412712,
+     "ca": 2.38859228781389,
+     "res": 10.5197345775178,
+     "d": 32.766,
+     "ob": -3.599,
+     "pb": -2.144
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 1.172,
+     "i_nominal_effective_pct": 4.517945,
+     "r_real_pct": 2.215917,
+     "debt_lag_pct_gdp": 25.941
+    },
+    "2020": {
+     "interest_pct_gdp": 1.401,
+     "i_nominal_effective_pct": 5.210309,
+     "r_real_pct": 3.144923,
+     "debt_lag_pct_gdp": 26.889
+    },
+    "2021": {
+     "interest_pct_gdp": 1.297,
+     "i_nominal_effective_pct": 3.718996,
+     "r_real_pct": -0.530026,
+     "debt_lag_pct_gdp": 34.875
+    },
+    "2022": {
+     "interest_pct_gdp": 1.355,
+     "i_nominal_effective_pct": 3.753047,
+     "r_real_pct": -4.228287,
+     "debt_lag_pct_gdp": 36.104
+    },
+    "2023": {
+     "interest_pct_gdp": 1.464,
+     "i_nominal_effective_pct": 4.306516,
+     "r_real_pct": -2.018774,
+     "debt_lag_pct_gdp": 33.995
+    },
+    "2024": {
+     "interest_pct_gdp": 1.455,
+     "i_nominal_effective_pct": 4.415513,
+     "r_real_pct": 2.360416,
+     "debt_lag_pct_gdp": 32.952
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -0.569058,
+    "debt_gap_pb_minus_pb_star": -0.789942,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": -0.186,
+    "t1_reserves_change_months": 0.269097,
+    "t1_ca_change_pp": 1.907613,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO07",
+   "iso3": "URY",
+   "country": "Uruguay",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 0.164777608846705,
+     "pi": 7.60653360377047,
+     "ca": -0.459786698279111,
+     "res": 9.67309074089797,
+     "d": 57.889,
+     "ob": -1.908,
+     "pb": 0.496
+    },
+    "2019": {
+     "g": 0.928351027546341,
+     "pi": 7.88198870879619,
+     "ca": 1.29076830015762,
+     "res": 9.54589495453205,
+     "d": 59.628,
+     "ob": -2.737,
+     "pb": -0.513
+    },
+    "2020": {
+     "g": -7.35732706897301,
+     "pi": 9.75640636078194,
+     "ca": -0.641294487904138,
+     "res": 12.8094032631421,
+     "d": 68.219,
+     "ob": -4.663,
+     "pb": -2.103
+    },
+    "2021": {
+     "g": 5.84427325018082,
+     "pi": 7.74791402314762,
+     "ca": -2.43351228681367,
+     "res": 8.98319550210129,
+     "d": 64.079,
+     "ob": -2.622,
+     "pb": -0.628
+    },
+    "2022": {
+     "g": 4.60623000920732,
+     "pi": 9.10437983075436,
+     "ca": -3.51743431791159,
+     "res": 6.54647206865833,
+     "d": 59.934,
+     "ob": -2.521,
+     "pb": -0.5
+    },
+    "2023": {
+     "g": 0.761749241321681,
+     "pi": 5.86910359896119,
+     "ca": -2.85237085450455,
+     "res": 7.21264866794225,
+     "d": 64.002,
+     "ob": -3.135,
+     "pb": -0.995
+    },
+    "2024": {
+     "g": 3.32575905957381,
+     "pi": 4.84914366613155,
+     "ca": -0.70644820826179,
+     "res": 7.69691027407807,
+     "d": 68.699,
+     "ob": -3.201,
+     "pb": -0.951
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 2.224,
+     "i_nominal_effective_pct": 3.841835,
+     "r_real_pct": -3.744975,
+     "debt_lag_pct_gdp": 57.889
+    },
+    "2020": {
+     "interest_pct_gdp": 2.56,
+     "i_nominal_effective_pct": 4.293285,
+     "r_real_pct": -4.977497,
+     "debt_lag_pct_gdp": 59.628
+    },
+    "2021": {
+     "interest_pct_gdp": 1.994,
+     "i_nominal_effective_pct": 2.922939,
+     "r_real_pct": -4.478021,
+     "debt_lag_pct_gdp": 68.219
+    },
+    "2022": {
+     "interest_pct_gdp": 2.021,
+     "i_nominal_effective_pct": 3.153919,
+     "r_real_pct": -5.453915,
+     "debt_lag_pct_gdp": 64.079
+    },
+    "2023": {
+     "interest_pct_gdp": 2.14,
+     "i_nominal_effective_pct": 3.570594,
+     "r_real_pct": -2.171086,
+     "debt_lag_pct_gdp": 59.934
+    },
+    "2024": {
+     "interest_pct_gdp": 2.25,
+     "i_nominal_effective_pct": 3.515515,
+     "r_real_pct": -1.27195,
+     "debt_lag_pct_gdp": 64.002
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -1.744477,
+    "debt_gap_pb_minus_pb_star": 0.749477,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 4.697,
+    "t1_reserves_change_months": 0.484262,
+    "t1_ca_change_pp": 2.145923,
+    "t1_stress_debt": true,
+    "t1_stress_external": false,
+    "t1_realized_stress": true
+   }
+  },
+  {
+   "case_id": "ECO08",
+   "iso3": "USA",
+   "country": "United States",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "reserve_defense",
+   "declared_purpose_A_text": "Defensa de reservas y ajuste externo ordenado, evitando politicas expansivas sin cobertura",
+   "panel": {
+    "2018": {
+     "g": 2.96650506701943,
+     "pi": 2.44258329692816,
+     "ca": -2.03056023581131,
+     "res": 1.36752957853978,
+     "d": 107.041,
+     "ob": -5.335,
+     "pb": -3.101
+    },
+    "2019": {
+     "g": 2.58382533052225,
+     "pi": 1.8122100752602,
+     "ca": -1.87698392691322,
+     "res": 1.55758790699172,
+     "d": 108.197,
+     "ob": -5.805,
+     "pb": -3.528
+    },
+    "2020": {
+     "g": -2.081375977796,
+     "pi": 1.23358439630629,
+     "ca": -2.75842923421685,
+     "res": 2.10277119829263,
+     "d": 132.032,
+     "ob": -14.147,
+     "pb": -12.096
+    },
+    "2021": {
+     "g": 6.15202247867526,
+     "pi": 4.69785886363742,
+     "ca": -3.60455110914793,
+     "res": 1.979161759929,
+     "d": 124.716,
+     "ob": -11.391,
+     "pb": -9.116
+    },
+    "2022": {
+     "g": 2.52421385073222,
+     "pi": 8.00279982052121,
+     "ca": -3.7320030916597,
+     "res": 1.68764190762668,
+     "d": 118.806,
+     "ob": -3.698,
+     "pb": -0.909
+    },
+    "2023": {
+     "g": 2.93436322440155,
+     "pi": 4.11633838374487,
+     "ca": -3.3489507242629,
+     "res": 1.79429595436182,
+     "d": 118.998,
+     "ob": -7.163,
+     "pb": -3.94
+    },
+    "2024": {
+     "g": 2.79318715363841,
+     "pi": 2.94952520485207,
+     "ca": -4.09115799081665,
+     "res": 1.93638805073452,
+     "d": 120.786,
+     "ob": -7.262,
+     "pb": -3.564
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 2.277,
+     "i_nominal_effective_pct": 2.127222,
+     "r_real_pct": 0.309405,
+     "debt_lag_pct_gdp": 107.041
+    },
+    "2020": {
+     "interest_pct_gdp": 2.051,
+     "i_nominal_effective_pct": 1.895616,
+     "r_real_pct": 0.653965,
+     "debt_lag_pct_gdp": 108.197
+    },
+    "2021": {
+     "interest_pct_gdp": 2.275,
+     "i_nominal_effective_pct": 1.723067,
+     "r_real_pct": -2.841311,
+     "debt_lag_pct_gdp": 132.032
+    },
+    "2022": {
+     "interest_pct_gdp": 2.789,
+     "i_nominal_effective_pct": 2.236281,
+     "r_real_pct": -5.339231,
+     "debt_lag_pct_gdp": 124.716
+    },
+    "2023": {
+     "interest_pct_gdp": 3.223,
+     "i_nominal_effective_pct": 2.712826,
+     "r_real_pct": -1.348023,
+     "debt_lag_pct_gdp": 118.806
+    },
+    "2024": {
+     "interest_pct_gdp": 3.698,
+     "i_nominal_effective_pct": 3.107615,
+     "r_real_pct": 0.153561,
+     "debt_lag_pct_gdp": 118.998
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -4.942695,
+    "debt_gap_pb_minus_pb_star": 1.002695,
+    "external_constraint_binds": true,
+    "t1_debt_change_pp": 1.788,
+    "t1_reserves_change_months": 0.142092,
+    "t1_ca_change_pp": -0.742207,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO09",
+   "iso3": "DEU",
+   "country": "Germany",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 1.23747812950543,
+     "pi": 1.73216879766941,
+     "ca": 8.39714292084449,
+     "res": 1.45449826289867,
+     "d": 60.809,
+     "ob": 1.885,
+     "pb": 2.609
+    },
+    "2019": {
+     "g": 1.08653461751138,
+     "pi": 1.44565976888253,
+     "ca": 7.82966808122905,
+     "res": 1.68680367954396,
+     "d": 58.701,
+     "ob": 1.328,
+     "pb": 1.919
+    },
+    "2020": {
+     "g": -4.03071017274472,
+     "pi": 0.144877925813981,
+     "ca": 6.29863474765917,
+     "res": 2.2194147879826,
+     "d": 68.035,
+     "ob": -4.381,
+     "pb": -3.918
+    },
+    "2021": {
+     "g": 3.95999994249023,
+     "pi": 3.06666666666673,
+     "ca": 6.86276102265921,
+     "res": 1.99690469909918,
+     "d": 68.077,
+     "ob": -3.167,
+     "pb": -2.703
+    },
+    "2022": {
+     "g": 1.86610240340801,
+     "pi": 6.87257438551096,
+     "ca": 4.09197756376897,
+     "res": 1.76085539632078,
+     "d": 64.997,
+     "ob": -2.147,
+     "pb": -1.585
+    },
+    "2023": {
+     "g": -1.01038718484881,
+     "pi": 5.94643667725823,
+     "ca": 5.45720345787969,
+     "res": 1.84235967804866,
+     "d": 62.878,
+     "ob": -2.48,
+     "pb": -1.837
+    },
+    "2024": {
+     "g": 0,
+     "pi": 2.2564981433876,
+     "ca": 5.81592653829685,
+     "res": 2.17619726140454,
+     "d": 63.888,
+     "ob": -2.759,
+     "pb": -1.903
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 0.591,
+     "i_nominal_effective_pct": 0.971896,
+     "r_real_pct": -0.467013,
+     "debt_lag_pct_gdp": 60.809
+    },
+    "2020": {
+     "interest_pct_gdp": 0.463,
+     "i_nominal_effective_pct": 0.788743,
+     "r_real_pct": 0.642934,
+     "debt_lag_pct_gdp": 58.701
+    },
+    "2021": {
+     "interest_pct_gdp": 0.464,
+     "i_nominal_effective_pct": 0.682002,
+     "r_real_pct": -2.313711,
+     "debt_lag_pct_gdp": 68.035
+    },
+    "2022": {
+     "interest_pct_gdp": 0.562,
+     "i_nominal_effective_pct": 0.825536,
+     "r_real_pct": -5.658176,
+     "debt_lag_pct_gdp": 68.077
+    },
+    "2023": {
+     "interest_pct_gdp": 0.643,
+     "i_nominal_effective_pct": 0.989276,
+     "r_real_pct": -4.678931,
+     "debt_lag_pct_gdp": 64.997
+    },
+    "2024": {
+     "interest_pct_gdp": 0.856,
+     "i_nominal_effective_pct": 1.361366,
+     "r_real_pct": -0.875379,
+     "debt_lag_pct_gdp": 62.878
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -2.408781,
+    "debt_gap_pb_minus_pb_star": 0.571781,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 1.01,
+    "t1_reserves_change_months": 0.333838,
+    "t1_ca_change_pp": 0.358723,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO10",
+   "iso3": "FRA",
+   "country": "France",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 1.64590872395887,
+     "pi": 1.85222067317272,
+     "ca": -0.735670615255371,
+     "res": 1.83376419046354,
+     "d": 98.49,
+     "ob": -2.322,
+     "pb": -0.609
+    },
+    "2019": {
+     "g": 2.02744646419237,
+     "pi": 1.1067657411029,
+     "ca": 0.587362764575747,
+     "res": 2.1554748052179,
+     "d": 98.104,
+     "ob": -2.392,
+     "pb": -0.918
+    },
+    "2020": {
+     "g": -7.44064589948231,
+     "pi": 0.477700847097022,
+     "ca": -2.00313613657686,
+     "res": 2.93207471945523,
+     "d": 114.831,
+     "ob": -8.93,
+     "pb": -7.665
+    },
+    "2021": {
+     "g": 6.88233783360239,
+     "pi": 1.64090620368408,
+     "ca": 0.244238511780543,
+     "res": 2.65318657576471,
+     "d": 112.703,
+     "ob": -6.584,
+     "pb": -5.217
+    },
+    "2022": {
+     "g": 2.71676264185913,
+     "pi": 5.22294079215231,
+     "ca": -1.43234855251881,
+     "res": 2.2747094636543,
+     "d": 111.286,
+     "ob": -4.737,
+     "pb": -2.861
+    },
+    "2023": {
+     "g": 1.6329878323215,
+     "pi": 4.88000215969119,
+     "ca": -0.930220640312134,
+     "res": 2.04822698007468,
+     "d": 109.733,
+     "ob": -5.447,
+     "pb": -3.721
+    },
+    "2024": {
+     "g": 1.50444596263419,
+     "pi": 1.99742599742599,
+     "ca": -0.325361745840521,
+     "res": 2.35884173346523,
+     "d": 113.105,
+     "ob": -5.786,
+     "pb": -3.939
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 1.474,
+     "i_nominal_effective_pct": 1.496599,
+     "r_real_pct": 0.385566,
+     "debt_lag_pct_gdp": 98.49
+    },
+    "2020": {
+     "interest_pct_gdp": 1.265,
+     "i_nominal_effective_pct": 1.289448,
+     "r_real_pct": 0.807888,
+     "debt_lag_pct_gdp": 98.104
+    },
+    "2021": {
+     "interest_pct_gdp": 1.367,
+     "i_nominal_effective_pct": 1.190445,
+     "r_real_pct": -0.443189,
+     "debt_lag_pct_gdp": 114.831
+    },
+    "2022": {
+     "interest_pct_gdp": 1.876,
+     "i_nominal_effective_pct": 1.664552,
+     "r_real_pct": -3.381761,
+     "debt_lag_pct_gdp": 112.703
+    },
+    "2023": {
+     "interest_pct_gdp": 1.726,
+     "i_nominal_effective_pct": 1.550959,
+     "r_real_pct": -3.174145,
+     "debt_lag_pct_gdp": 111.286
+    },
+    "2024": {
+     "interest_pct_gdp": 1.847,
+     "i_nominal_effective_pct": 1.683176,
+     "r_real_pct": -0.308096,
+     "debt_lag_pct_gdp": 109.733
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -5.26371,
+    "debt_gap_pb_minus_pb_star": 1.54271,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 3.372,
+    "t1_reserves_change_months": 0.310615,
+    "t1_ca_change_pp": 0.604859,
+    "t1_stress_debt": true,
+    "t1_stress_external": false,
+    "t1_realized_stress": true
+   }
+  },
+  {
+   "case_id": "ECO11",
+   "iso3": "ESP",
+   "country": "Spain",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 2.39541124478878,
+     "pi": 1.67539821465287,
+     "ca": 1.86142647160726,
+     "res": 1.5808003454262,
+     "d": 99.718,
+     "ob": -2.576,
+     "pb": -0.399
+    },
+    "2019": {
+     "g": 1.96117850841711,
+     "pi": 0.699267137814226,
+     "ca": 2.11978917805627,
+     "res": 1.72806068309746,
+     "d": 97.579,
+     "ob": -3.04,
+     "pb": -1.001
+    },
+    "2020": {
+     "g": -10.9400706350371,
+     "pi": -0.322564616861942,
+     "ca": 0.819280213926566,
+     "res": 2.26605414616915,
+     "d": 119.179,
+     "ob": -10.025,
+     "pb": -7.999
+    },
+    "2021": {
+     "g": 6.68314420473001,
+     "pi": 3.09304989531805,
+     "ca": 0.765004613238441,
+     "res": 2.03235175101754,
+     "d": 115.594,
+     "ob": -6.658,
+     "pb": -4.723
+    },
+    "2022": {
+     "g": 6.37031712129601,
+     "pi": 8.39041940748896,
+     "ca": 0.379418337465124,
+     "res": 1.74987384242179,
+     "d": 109.404,
+     "ob": -4.64,
+     "pb": -2.54
+    },
+    "2023": {
+     "g": 2.35995451931173,
+     "pi": 3.53247287667898,
+     "ca": 2.74411131006196,
+     "res": 1.83331275153674,
+     "d": 105.034,
+     "ob": -3.515,
+     "pb": -1.731
+    },
+    "2024": {
+     "g": 3.67197696971175,
+     "pi": 2.77406987275873,
+     "ca": 3.34280397978796,
+     "res": 1.81896449508312,
+     "d": 101.82,
+     "ob": -3.153,
+     "pb": -1.337
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 2.039,
+     "i_nominal_effective_pct": 2.044766,
+     "r_real_pct": 1.336156,
+     "debt_lag_pct_gdp": 99.718
+    },
+    "2020": {
+     "interest_pct_gdp": 2.026,
+     "i_nominal_effective_pct": 2.076266,
+     "r_real_pct": 2.406594,
+     "debt_lag_pct_gdp": 97.579
+    },
+    "2021": {
+     "interest_pct_gdp": 1.935,
+     "i_nominal_effective_pct": 1.623608,
+     "r_real_pct": -1.425355,
+     "debt_lag_pct_gdp": 119.179
+    },
+    "2022": {
+     "interest_pct_gdp": 2.1,
+     "i_nominal_effective_pct": 1.816703,
+     "r_real_pct": -6.06485,
+     "debt_lag_pct_gdp": 115.594
+    },
+    "2023": {
+     "interest_pct_gdp": 1.784,
+     "i_nominal_effective_pct": 1.630653,
+     "r_real_pct": -1.83693,
+     "debt_lag_pct_gdp": 109.404
+    },
+    "2024": {
+     "interest_pct_gdp": 1.816,
+     "i_nominal_effective_pct": 1.728964,
+     "r_real_pct": -1.016896,
+     "debt_lag_pct_gdp": 105.034
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -4.485699,
+    "debt_gap_pb_minus_pb_star": 2.754699,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": -3.214,
+    "t1_reserves_change_months": -0.014348,
+    "t1_ca_change_pp": 0.598693,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO12",
+   "iso3": "ITA",
+   "country": "Italy",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 0.997158036710232,
+     "pi": 1.13748587578675,
+     "ca": 2.2413874767275,
+     "res": 2.74288384408228,
+     "d": 134.138,
+     "ob": -2.192,
+     "pb": 1.289
+    },
+    "2019": {
+     "g": 0.568054021142302,
+     "pi": 0.611249440506398,
+     "ca": 2.90408972170836,
+     "res": 3.32973139479284,
+     "d": 133.823,
+     "ob": -1.45,
+     "pb": 1.738
+    },
+    "2020": {
+     "g": -8.72117497134352,
+     "pi": -0.137707259048216,
+     "ca": 3.5416452488477,
+     "res": 4.74278787164505,
+     "d": 154.288,
+     "ob": -9.379,
+     "pb": -6.101
+    },
+    "2021": {
+     "g": 9.21523399388973,
+     "pi": 1.87378306224529,
+     "ca": 1.83858992674908,
+     "res": 3.89149652467618,
+     "d": 145.735,
+     "ob": -8.879,
+     "pb": -5.596
+    },
+    "2022": {
+     "g": 4.90544315033669,
+     "pi": 8.20128981173605,
+     "ca": -1.78364112122197,
+     "res": 3.15326866130128,
+     "d": 138.279,
+     "ob": -8.109,
+     "pb": -4.177
+    },
+    "2023": {
+     "g": 1.00068211894855,
+     "pi": 5.62219292216457,
+     "ca": -0.0739410660377455,
+     "res": 3.40113857501839,
+     "d": 134.579,
+     "ob": -7.239,
+     "pb": -3.738
+    },
+    "2024": {
+     "g": 1.06475651274425,
+     "pi": 0.982375111637719,
+     "ca": 0.757285813021184,
+     "res": 4.03451245092682,
+     "d": 135.286,
+     "ob": -3.446,
+     "pb": 0.293
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 3.188,
+     "i_nominal_effective_pct": 2.376657,
+     "r_real_pct": 1.754682,
+     "debt_lag_pct_gdp": 134.138
+    },
+    "2020": {
+     "interest_pct_gdp": 3.278,
+     "i_nominal_effective_pct": 2.449504,
+     "r_real_pct": 2.590779,
+     "debt_lag_pct_gdp": 133.823
+    },
+    "2021": {
+     "interest_pct_gdp": 3.283,
+     "i_nominal_effective_pct": 2.127839,
+     "r_real_pct": 0.249383,
+     "debt_lag_pct_gdp": 154.288
+    },
+    "2022": {
+     "interest_pct_gdp": 3.932,
+     "i_nominal_effective_pct": 2.698048,
+     "r_real_pct": -5.086115,
+     "debt_lag_pct_gdp": 145.735
+    },
+    "2023": {
+     "interest_pct_gdp": 3.501,
+     "i_nominal_effective_pct": 2.531838,
+     "r_real_pct": -2.925858,
+     "debt_lag_pct_gdp": 138.279
+    },
+    "2024": {
+     "interest_pct_gdp": 3.739,
+     "i_nominal_effective_pct": 2.778294,
+     "r_real_pct": 1.778448,
+     "debt_lag_pct_gdp": 134.579
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -5.375786,
+    "debt_gap_pb_minus_pb_star": 1.637786,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 0.707,
+    "t1_reserves_change_months": 0.633374,
+    "t1_ca_change_pp": 0.831227,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO13",
+   "iso3": "GBR",
+   "country": "United Kingdom",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "reserve_defense",
+   "declared_purpose_A_text": "Defensa de reservas y ajuste externo ordenado, evitando politicas expansivas sin cobertura",
+   "panel": {
+    "2018": {
+     "g": 1.5513309459118,
+     "pi": 2.29283990345937,
+     "ca": -3.51268864082894,
+     "res": 1.6055221378741,
+     "d": 86.345,
+     "ob": -2.27,
+     "pb": -0.582
+    },
+    "2019": {
+     "g": 1.25629902597674,
+     "pi": 1.73810460086512,
+     "ca": -2.33228461877906,
+     "res": 1.66957421877067,
+     "d": 85.657,
+     "ob": -2.472,
+     "pb": -1.028
+    },
+    "2020": {
+     "g": -10.047896655504,
+     "pi": 0.989486703772491,
+     "ca": -2.84593562330677,
+     "res": 2.11068753380291,
+     "d": 105.84,
+     "ob": -13.173,
+     "pb": -12.034
+    },
+    "2021": {
+     "g": 8.54311185896519,
+     "pi": 2.51837109614213,
+     "ca": -0.83335126840484,
+     "res": 1.91563180079385,
+     "d": 105.131,
+     "ob": -7.725,
+     "pb": -5.58
+    },
+    "2022": {
+     "g": 5.14970390672147,
+     "pi": 7.92204883147902,
+     "ca": -2.1706187773623,
+     "res": 1.41327333246054,
+     "d": 99.614,
+     "ob": -4.556,
+     "pb": -0.912
+    },
+    "2023": {
+     "g": 0.27165001445033,
+     "pi": 6.79396706793962,
+     "ca": -2.54768801067778,
+     "res": 1.27704547670593,
+     "d": 100.354,
+     "ob": -6.054,
+     "pb": -3.65
+    },
+    "2024": {
+     "g": 1.04241607295292,
+     "pi": 3.2715729463592,
+     "ca": -2.89963250447964,
+     "res": 1.19772232824961,
+     "d": 101.227,
+     "ob": -5.749,
+     "pb": -3.786
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 1.444,
+     "i_nominal_effective_pct": 1.672361,
+     "r_real_pct": -0.064621,
+     "debt_lag_pct_gdp": 86.345
+    },
+    "2020": {
+     "interest_pct_gdp": 1.139,
+     "i_nominal_effective_pct": 1.329722,
+     "r_real_pct": 0.336902,
+     "debt_lag_pct_gdp": 85.657
+    },
+    "2021": {
+     "interest_pct_gdp": 2.145,
+     "i_nominal_effective_pct": 2.026644,
+     "r_real_pct": -0.479648,
+     "debt_lag_pct_gdp": 105.84
+    },
+    "2022": {
+     "interest_pct_gdp": 3.644,
+     "i_nominal_effective_pct": 3.466152,
+     "r_real_pct": -4.128811,
+     "debt_lag_pct_gdp": 105.131
+    },
+    "2023": {
+     "interest_pct_gdp": 2.404,
+     "i_nominal_effective_pct": 2.413315,
+     "r_real_pct": -4.101965,
+     "debt_lag_pct_gdp": 99.614
+    },
+    "2024": {
+     "interest_pct_gdp": 1.963,
+     "i_nominal_effective_pct": 1.956075,
+     "r_real_pct": -1.273823,
+     "debt_lag_pct_gdp": 100.354
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -4.34493,
+    "debt_gap_pb_minus_pb_star": 0.69493,
+    "external_constraint_binds": true,
+    "t1_debt_change_pp": 0.873,
+    "t1_reserves_change_months": -0.079323,
+    "t1_ca_change_pp": -0.351944,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO14",
+   "iso3": "JPN",
+   "country": "Japan",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 0.834143845965585,
+     "pi": 0.989094598021848,
+     "ca": 3.43924007536727,
+     "res": 14.6891307194549,
+     "d": 232.38,
+     "ob": -2.471,
+     "pb": -1.678
+    },
+    "2019": {
+     "g": -0.308496921143259,
+     "pi": 0.468776159383949,
+     "ca": 3.36672218972422,
+     "res": 15.4233523008405,
+     "d": 236.381,
+     "ob": -3.045,
+     "pb": -2.364
+    },
+    "2020": {
+     "g": -4.28327942675573,
+     "pi": -0.024995834027731,
+     "ca": 2.89117777881579,
+     "res": 18.5186166099082,
+     "d": 258.369,
+     "ob": -9.075,
+     "pb": -8.435
+    },
+    "2021": {
+     "g": 3.56419531474475,
+     "pi": -0.233352779398263,
+     "ca": 3.76057343034322,
+     "res": 16.0722158274856,
+     "d": 253.652,
+     "ob": -6.128,
+     "pb": -5.542
+    },
+    "2022": {
+     "g": 1.33164750653741,
+     "pi": 2.49770278172254,
+     "ca": 2.0281112293848,
+     "res": 12.3368757899621,
+     "d": 248.309,
+     "ob": -4.243,
+     "pb": -3.838
+    },
+    "2023": {
+     "g": 0.720785304749811,
+     "pi": 3.26813365933163,
+     "ca": 3.61127531871254,
+     "res": 13.5201465788883,
+     "d": 239.971,
+     "ob": -2.261,
+     "pb": -2.048
+    },
+    "2024": {
+     "g": -0.240084236041696,
+     "pi": 2.7385368163524,
+     "ca": 4.62202410018022,
+     "res": 12.9546613262798,
+     "d": 236.66,
+     "ob": -2.48,
+     "pb": -2.095
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 0.681,
+     "i_nominal_effective_pct": 0.293054,
+     "r_real_pct": -0.174902,
+     "debt_lag_pct_gdp": 232.38
+    },
+    "2020": {
+     "interest_pct_gdp": 0.64,
+     "i_nominal_effective_pct": 0.270749,
+     "r_real_pct": 0.295819,
+     "debt_lag_pct_gdp": 236.381
+    },
+    "2021": {
+     "interest_pct_gdp": 0.586,
+     "i_nominal_effective_pct": 0.226807,
+     "r_real_pct": 0.461236,
+     "debt_lag_pct_gdp": 258.369
+    },
+    "2022": {
+     "interest_pct_gdp": 0.405,
+     "i_nominal_effective_pct": 0.159668,
+     "r_real_pct": -2.281061,
+     "debt_lag_pct_gdp": 253.652
+    },
+    "2023": {
+     "interest_pct_gdp": 0.213,
+     "i_nominal_effective_pct": 0.08578,
+     "r_real_pct": -3.081641,
+     "debt_lag_pct_gdp": 248.309
+    },
+    "2024": {
+     "interest_pct_gdp": 0.385,
+     "i_nominal_effective_pct": 0.160436,
+     "r_real_pct": -2.50938,
+     "debt_lag_pct_gdp": 239.971
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -9.374199,
+    "debt_gap_pb_minus_pb_star": 7.326199,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": -3.311,
+    "t1_reserves_change_months": -0.565485,
+    "t1_ca_change_pp": 1.010749,
+    "t1_stress_debt": false,
+    "t1_stress_external": true,
+    "t1_realized_stress": true
+   }
+  },
+  {
+   "case_id": "ECO15",
+   "iso3": "CAN",
+   "country": "Canada",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 2.74296341402246,
+     "pi": 2.26822567248103,
+     "ca": -2.38506947723022,
+     "res": 1.43503478148261,
+     "d": 90.776,
+     "ob": 0.36,
+     "pb": 0.462
+    },
+    "2019": {
+     "g": 1.90843193887251,
+     "pi": 1.94926902411592,
+     "ca": -1.95169853023596,
+     "res": 1.44775879309168,
+     "d": 90.21,
+     "ob": -0.017,
+     "pb": 0.104
+    },
+    "2020": {
+     "g": -5.03823342794087,
+     "pi": 0.716999632307827,
+     "ca": -2.01049081035402,
+     "res": 1.76069410604191,
+     "d": 118.066,
+     "ob": -10.949,
+     "pb": -10.455
+    },
+    "2021": {
+     "g": 5.95052804984759,
+     "pi": 3.39519318527527,
+     "ca": -0.0219632369341121,
+     "res": 1.72003903449132,
+     "d": 112.617,
+     "ob": -3.057,
+     "pb": -3.7
+    },
+    "2022": {
+     "g": 4.69541985045903,
+     "pi": 6.80280115341612,
+     "ca": -0.442142105058684,
+     "res": 1.46541502582442,
+     "d": 104.207,
+     "ob": 0.556,
+     "pb": 0.172
+    },
+    "2023": {
+     "g": 1.95308552199025,
+     "pi": 3.87900159788425,
+     "ca": -0.69374492964943,
+     "res": 1.55714979575801,
+     "d": 107.711,
+     "ob": 0.072,
+     "pb": 0.288
+    },
+    "2024": {
+     "g": 2.04626605401701,
+     "pi": 2.38158383281173,
+     "ca": -0.487852623579787,
+     "res": 1.54220711352669,
+     "d": 110.769,
+     "ob": -2.15,
+     "pb": -1.931
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 0.121,
+     "i_nominal_effective_pct": 0.133295,
+     "r_real_pct": -1.781252,
+     "debt_lag_pct_gdp": 90.776
+    },
+    "2020": {
+     "interest_pct_gdp": 0.494,
+     "i_nominal_effective_pct": 0.547611,
+     "r_real_pct": -0.168183,
+     "debt_lag_pct_gdp": 90.21
+    },
+    "2021": {
+     "interest_pct_gdp": -0.643,
+     "i_nominal_effective_pct": -0.544611,
+     "r_real_pct": -3.810432,
+     "debt_lag_pct_gdp": 118.066
+    },
+    "2022": {
+     "interest_pct_gdp": -0.384,
+     "i_nominal_effective_pct": -0.340979,
+     "r_real_pct": -6.688757,
+     "debt_lag_pct_gdp": 112.617
+    },
+    "2023": {
+     "interest_pct_gdp": 0.216,
+     "i_nominal_effective_pct": 0.20728,
+     "r_real_pct": -3.534614,
+     "debt_lag_pct_gdp": 104.207
+    },
+    "2024": {
+     "interest_pct_gdp": 0.219,
+     "i_nominal_effective_pct": 0.203322,
+     "r_real_pct": -2.127592,
+     "debt_lag_pct_gdp": 107.711
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -5.609018,
+    "debt_gap_pb_minus_pb_star": 5.897018,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 3.058,
+    "t1_reserves_change_months": -0.014943,
+    "t1_ca_change_pp": 0.205892,
+    "t1_stress_debt": true,
+    "t1_stress_external": false,
+    "t1_realized_stress": true
+   }
+  },
+  {
+   "case_id": "ECO16",
+   "iso3": "AUS",
+   "country": "Australia",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 2.91606155690131,
+     "pi": 1.91140002818579,
+     "ca": -2.55353650370168,
+     "res": 1.57051893536633,
+     "d": 41.758,
+     "ob": -1.259,
+     "pb": -0.413
+    },
+    "2019": {
+     "g": 2.06720825559866,
+     "pi": 1.610770929127,
+     "ca": -0.0573076382772332,
+     "res": 1.78287430069029,
+     "d": 46.72,
+     "ob": -4.41,
+     "pb": -3.587
+    },
+    "2020": {
+     "g": -0.110821574833324,
+     "pi": 0.846900734607273,
+     "ca": 1.64648021078733,
+     "res": 1.59701225639184,
+     "d": 57.092,
+     "ob": -8.733,
+     "pb": -7.832
+    },
+    "2021": {
+     "g": 1.96625339323933,
+     "pi": 2.86391284709318,
+     "ca": 2.4359115945209,
+     "res": 1.73592875315877,
+     "d": 55.537,
+     "ob": -6.363,
+     "pb": -5.515
+    },
+    "2022": {
+     "g": 4.23214203307676,
+     "pi": 6.59409658717841,
+     "ca": 0.263047821142267,
+     "res": 1.30162181167505,
+     "d": 50.222,
+     "ob": -2.185,
+     "pb": -1.436
+    },
+    "2023": {
+     "g": 3.47924657926374,
+     "pi": 5.59701792296707,
+     "ca": -0.356240157624351,
+     "res": 1.42731593222561,
+     "d": 48.973,
+     "ob": -0.922,
+     "pb": -0.051
+    },
+    "2024": {
+     "g": 1.26061888280059,
+     "pi": 3.16656665428797,
+     "ca": -2.25591723156743,
+     "res": 1.35215891229694,
+     "d": 49.828,
+     "ob": -2.156,
+     "pb": -1.081
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 0.823,
+     "i_nominal_effective_pct": 1.97088,
+     "r_real_pct": 0.3544,
+     "debt_lag_pct_gdp": 41.758
+    },
+    "2020": {
+     "interest_pct_gdp": 0.901,
+     "i_nominal_effective_pct": 1.92851,
+     "r_real_pct": 1.072526,
+     "debt_lag_pct_gdp": 46.72
+    },
+    "2021": {
+     "interest_pct_gdp": 0.848,
+     "i_nominal_effective_pct": 1.485322,
+     "r_real_pct": -1.340209,
+     "debt_lag_pct_gdp": 57.092
+    },
+    "2022": {
+     "interest_pct_gdp": 0.749,
+     "i_nominal_effective_pct": 1.34865,
+     "r_real_pct": -4.920954,
+     "debt_lag_pct_gdp": 55.537
+    },
+    "2023": {
+     "interest_pct_gdp": 0.871,
+     "i_nominal_effective_pct": 1.7343,
+     "r_real_pct": -3.65798,
+     "debt_lag_pct_gdp": 50.222
+    },
+    "2024": {
+     "interest_pct_gdp": 1.075,
+     "i_nominal_effective_pct": 2.195087,
+     "r_real_pct": -0.941661,
+     "debt_lag_pct_gdp": 48.973
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -3.463939,
+    "debt_gap_pb_minus_pb_star": 3.412939,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 0.855,
+    "t1_reserves_change_months": -0.075157,
+    "t1_ca_change_pp": -1.899677,
+    "t1_stress_debt": false,
+    "t1_stress_external": true,
+    "t1_realized_stress": true
+   }
+  },
+  {
+   "case_id": "ECO17",
+   "iso3": "KOR",
+   "country": "Korea, Rep.",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 3.17611568177327,
+     "pi": 1.47583935002645,
+     "ca": 4.24648147146115,
+     "res": 7.12215104071274,
+     "d": 37.854,
+     "ob": 2.424,
+     "pb": 2.032
+    },
+    "2019": {
+     "g": 2.31380210595475,
+     "pi": 0.383000303608135,
+     "ca": 3.40802631398853,
+     "res": 7.71289239419085,
+     "d": 39.73,
+     "ob": 0.351,
+     "pb": -0.136
+    },
+    "2020": {
+     "g": -0.700242317542106,
+     "pi": 0.537288023411737,
+     "ca": 4.38648608581777,
+     "res": 9.3521458937926,
+     "d": 45.915,
+     "ob": -2.105,
+     "pb": -2.558
+    },
+    "2021": {
+     "g": 4.6965253017234,
+     "pi": 2.49833333333339,
+     "ca": 4.31500563715196,
+     "res": 7.50434101810613,
+     "d": 47.988,
+     "ob": -0.019,
+     "pb": -0.399
+    },
+    "2022": {
+     "g": 2.90863775204883,
+     "pi": 5.08951365062841,
+     "ca": 1.28904534964656,
+     "res": 5.90124848137764,
+     "d": 49.798,
+     "ob": -1.492,
+     "pb": -1.729
+    },
+    "2023": {
+     "g": 1.48249535288623,
+     "pi": 3.5974562502901,
+     "ca": 1.76415887954597,
+     "res": 6.31772211606365,
+     "d": 50.697,
+     "ob": -0.671,
+     "pb": -0.745
+    },
+    "2024": {
+     "g": 2.19314603044359,
+     "pi": 2.32174328643542,
+     "ca": 5.3155427544538,
+     "res": 6.19834331246317,
+     "d": 52.488,
+     "ob": -0.635,
+     "pb": -0.726
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": -0.487,
+     "i_nominal_effective_pct": -1.286522,
+     "r_real_pct": -1.663152,
+     "debt_lag_pct_gdp": 37.854
+    },
+    "2020": {
+     "interest_pct_gdp": -0.453,
+     "i_nominal_effective_pct": -1.140196,
+     "r_real_pct": -1.66852,
+     "debt_lag_pct_gdp": 39.73
+    },
+    "2021": {
+     "interest_pct_gdp": -0.38,
+     "i_nominal_effective_pct": -0.827616,
+     "r_real_pct": -3.244882,
+     "debt_lag_pct_gdp": 45.915
+    },
+    "2022": {
+     "interest_pct_gdp": -0.237,
+     "i_nominal_effective_pct": -0.493873,
+     "r_real_pct": -5.312982,
+     "debt_lag_pct_gdp": 47.988
+    },
+    "2023": {
+     "interest_pct_gdp": -0.074,
+     "i_nominal_effective_pct": -0.1486,
+     "r_real_pct": -3.615974,
+     "debt_lag_pct_gdp": 49.798
+    },
+    "2024": {
+     "interest_pct_gdp": -0.091,
+     "i_nominal_effective_pct": -0.179498,
+     "r_real_pct": -2.444486,
+     "debt_lag_pct_gdp": 50.697
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -2.501846,
+    "debt_gap_pb_minus_pb_star": 1.756846,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 1.791,
+    "t1_reserves_change_months": -0.119379,
+    "t1_ca_change_pp": 3.551384,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO18",
+   "iso3": "IND",
+   "country": "India",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 6.45385134495295,
+     "pi": 3.93882646691642,
+     "ca": -2.42697545810527,
+     "res": 6.90105548512363,
+     "d": 70.392,
+     "ob": -6.376,
+     "pb": -1.671
+    },
+    "2019": {
+     "g": 3.87143694070524,
+     "pi": 3.72950573539123,
+     "ca": -1.04961203910072,
+     "res": 8.27365940048396,
+     "d": 75.04,
+     "ob": -7.694,
+     "pb": -3.001
+    },
+    "2020": {
+     "g": -5.77772470687303,
+     "pi": 6.62343677628529,
+     "ca": 1.22362111042791,
+     "res": 12.9323281065785,
+     "d": 88.427,
+     "ob": -12.864,
+     "pb": -7.256
+    },
+    "2021": {
+     "g": 9.68959249191741,
+     "pi": 5.13140747176363,
+     "ca": -1.05524166809383,
+     "res": 9.84238574452327,
+     "d": 83.487,
+     "ob": -9.448,
+     "pb": -4.262
+    },
+    "2022": {
+     "g": 7.85399867475213,
+     "pi": 6.69903414079857,
+     "ca": -2.42686559585652,
+     "res": 7.00951210544359,
+     "d": 82.173,
+     "ob": -8.969,
+     "pb": -3.882
+    },
+    "2023": {
+     "g": 7.32458491438675,
+     "pi": 5.64914318907925,
+     "ca": -0.909971867176464,
+     "res": 7.97237314389747,
+     "d": 81.231,
+     "ob": -7.916,
+     "pb": -2.985
+    },
+    "2024": {
+     "g": 7.19386279098725,
+     "pi": 4.9530355097366,
+     "ca": -0.851524892313243,
+     "res": 7.52136088188696,
+     "d": 81.286,
+     "ob": -7.377,
+     "pb": -2.302
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 4.693,
+     "i_nominal_effective_pct": 6.666951,
+     "r_real_pct": 2.831832,
+     "debt_lag_pct_gdp": 70.392
+    },
+    "2020": {
+     "interest_pct_gdp": 5.608,
+     "i_nominal_effective_pct": 7.473348,
+     "r_real_pct": 0.797114,
+     "debt_lag_pct_gdp": 75.04
+    },
+    "2021": {
+     "interest_pct_gdp": 5.186,
+     "i_nominal_effective_pct": 5.864725,
+     "r_real_pct": 0.697524,
+     "debt_lag_pct_gdp": 88.427
+    },
+    "2022": {
+     "interest_pct_gdp": 5.087,
+     "i_nominal_effective_pct": 6.093164,
+     "r_real_pct": -0.567831,
+     "debt_lag_pct_gdp": 83.487
+    },
+    "2023": {
+     "interest_pct_gdp": 4.931,
+     "i_nominal_effective_pct": 6.000755,
+     "r_real_pct": 0.33281,
+     "debt_lag_pct_gdp": 82.173
+    },
+    "2024": {
+     "interest_pct_gdp": 5.075,
+     "i_nominal_effective_pct": 6.247615,
+     "r_real_pct": 1.233484,
+     "debt_lag_pct_gdp": 81.231
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -5.353248,
+    "debt_gap_pb_minus_pb_star": 2.368248,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 0.055,
+    "t1_reserves_change_months": -0.451012,
+    "t1_ca_change_pp": 0.058447,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO19",
+   "iso3": "IDN",
+   "country": "Indonesia",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 5.17429153955024,
+     "pi": 3.19834755924996,
+     "ca": -2.93907291477017,
+     "res": 5.595607588484,
+     "d": 30.423,
+     "ob": -1.69,
+     "pb": 0.048
+    },
+    "2019": {
+     "g": 5.01928768046282,
+     "pi": 3.0305846094166,
+     "ca": -2.7056619813955,
+     "res": 6.317774344195,
+     "d": 30.563,
+     "ob": -2.091,
+     "pb": -0.35
+    },
+    "2020": {
+     "g": -2.06551182934165,
+     "pi": 1.91983527270792,
+     "ca": -0.418606247736126,
+     "res": 8.40697484639791,
+     "d": 39.747,
+     "ob": -6.075,
+     "pb": -4.041
+    },
+    "2021": {
+     "g": 3.70288562827751,
+     "pi": 1.56007882983334,
+     "ca": 0.295885914526078,
+     "res": 6.78517585393015,
+     "d": 41.14,
+     "ob": -4.405,
+     "pb": -2.382
+    },
+    "2022": {
+     "g": 5.30719722664799,
+     "pi": 4.20946463714784,
+     "ca": 1.00182875104005,
+     "res": 5.21322077470096,
+     "d": 40.141,
+     "ob": -2.307,
+     "pb": -0.335
+    },
+    "2023": {
+     "g": 5.04883117855516,
+     "pi": 3.66938654859761,
+     "ca": -0.148899596516736,
+     "res": 5.72806559441344,
+     "d": 39.601,
+     "ob": -1.907,
+     "pb": 0.199
+    },
+    "2024": {
+     "g": 5.03257477088519,
+     "pi": 2.18151273615188,
+     "ca": -0.614730078804115,
+     "res": 5.72012468838056,
+     "d": 40.189,
+     "ob": -2.292,
+     "pb": -0.086
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 1.741,
+     "i_nominal_effective_pct": 5.722644,
+     "r_real_pct": 2.612874,
+     "debt_lag_pct_gdp": 30.423
+    },
+    "2020": {
+     "interest_pct_gdp": 2.034,
+     "i_nominal_effective_pct": 6.655106,
+     "r_real_pct": 4.646074,
+     "debt_lag_pct_gdp": 30.563
+    },
+    "2021": {
+     "interest_pct_gdp": 2.023,
+     "i_nominal_effective_pct": 5.089692,
+     "r_real_pct": 3.475395,
+     "debt_lag_pct_gdp": 39.747
+    },
+    "2022": {
+     "interest_pct_gdp": 1.972,
+     "i_nominal_effective_pct": 4.793388,
+     "r_real_pct": 0.560337,
+     "debt_lag_pct_gdp": 41.14
+    },
+    "2023": {
+     "interest_pct_gdp": 2.106,
+     "i_nominal_effective_pct": 5.246506,
+     "r_real_pct": 1.521297,
+     "debt_lag_pct_gdp": 40.141
+    },
+    "2024": {
+     "interest_pct_gdp": 2.206,
+     "i_nominal_effective_pct": 5.570566,
+     "r_real_pct": 3.316699,
+     "debt_lag_pct_gdp": 39.601
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -1.347933,
+    "debt_gap_pb_minus_pb_star": 1.546933,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 0.588,
+    "t1_reserves_change_months": -0.007941,
+    "t1_ca_change_pp": -0.46583,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO20",
+   "iso3": "ZAF",
+   "country": "South Africa",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "fiscal_stabilization",
+   "declared_purpose_A_text": "Estabilizacion fiscal y de deuda, recomponiendo el balance primario hacia un nivel sostenible",
+   "panel": {
+    "2018": {
+     "g": 1.55678384721669,
+     "pi": 4.50987264867387,
+     "ca": -2.89906039105137,
+     "res": 4.81246249518315,
+     "d": 51.536,
+     "ob": -3.732,
+     "pb": -0.353
+    },
+    "2019": {
+     "g": 0.0613126059598699,
+     "pi": 4.10285075461155,
+     "ca": -2.5227752998749,
+     "res": 5.40690081512174,
+     "d": 56.101,
+     "ob": -5.072,
+     "pb": -1.506
+    },
+    "2020": {
+     "g": -6.78301210335962,
+     "pi": 3.23238831615113,
+     "ca": 1.92137896777367,
+     "res": 7.12354295570034,
+     "d": 68.927,
+     "ob": -9.621,
+     "pb": -5.536
+    },
+    "2021": {
+     "g": 4.53309144704205,
+     "pi": 4.61874544887136,
+     "ca": 3.61662968170281,
+     "res": 5.56291275582498,
+     "d": 68.672,
+     "ob": -5.524,
+     "pb": -1.321
+    },
+    "2022": {
+     "g": 2.19486314352848,
+     "pi": 7.03987272546481,
+     "ca": -0.282460958159857,
+     "res": 4.91388463271698,
+     "d": 70.832,
+     "ob": -4.256,
+     "pb": 0.253
+    },
+    "2023": {
+     "g": 0.604036850819398,
+     "pi": 6.07524384579659,
+     "ca": -1.05504763185961,
+     "res": 5.33074985880918,
+     "d": 73.363,
+     "ob": -5.449,
+     "pb": -0.529
+    },
+    "2024": {
+     "g": 0.458708965890708,
+     "pi": 4.36115246518962,
+     "ca": -0.613448580964444,
+     "res": 5.67102712164408,
+     "d": 76.356,
+     "ob": -6.054,
+     "pb": -0.717
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 3.566,
+     "i_nominal_effective_pct": 6.919435,
+     "r_real_pct": 2.705578,
+     "debt_lag_pct_gdp": 51.536
+    },
+    "2020": {
+     "interest_pct_gdp": 4.085,
+     "i_nominal_effective_pct": 7.28151,
+     "r_real_pct": 3.922337,
+     "debt_lag_pct_gdp": 56.101
+    },
+    "2021": {
+     "interest_pct_gdp": 4.203,
+     "i_nominal_effective_pct": 6.097756,
+     "r_real_pct": 1.413714,
+     "debt_lag_pct_gdp": 68.927
+    },
+    "2022": {
+     "interest_pct_gdp": 4.509,
+     "i_nominal_effective_pct": 6.565995,
+     "r_real_pct": -0.442712,
+     "debt_lag_pct_gdp": 68.672
+    },
+    "2023": {
+     "interest_pct_gdp": 4.92,
+     "i_nominal_effective_pct": 6.946013,
+     "r_real_pct": 0.820898,
+     "debt_lag_pct_gdp": 70.832
+    },
+    "2024": {
+     "interest_pct_gdp": 5.337,
+     "i_nominal_effective_pct": 7.274784,
+     "r_real_pct": 2.791874,
+     "debt_lag_pct_gdp": 73.363
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": 0.152685,
+    "debt_gap_pb_minus_pb_star": -0.681685,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 2.993,
+    "t1_reserves_change_months": 0.340277,
+    "t1_ca_change_pp": 0.441599,
+    "t1_stress_debt": true,
+    "t1_stress_external": false,
+    "t1_realized_stress": true
+   }
+  },
+  {
+   "case_id": "ECO21",
+   "iso3": "TUR",
+   "country": "Turkiye",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "fiscal_stabilization",
+   "declared_purpose_A_text": "Estabilizacion fiscal y de deuda, recomponiendo el balance primario hacia un nivel sostenible",
+   "panel": {
+    "2018": {
+     "g": 3.46815306092219,
+     "pi": 16.3324781477783,
+     "ca": -1.85296766104815,
+     "res": 4.21757739253257,
+     "d": 29.86,
+     "ob": -3.134,
+     "pb": -1.704
+    },
+    "2019": {
+     "g": 1.30162365464503,
+     "pi": 15.176809642769,
+     "ca": 1.93503114755598,
+     "res": 5.18427528714443,
+     "d": 32.39,
+     "ob": -4.782,
+     "pb": -2.962
+    },
+    "2020": {
+     "g": 1.80306247087255,
+     "pi": 12.2789597724893,
+     "ca": -4.22884480277712,
+     "res": 4.6220883288877,
+     "d": 39.446,
+     "ob": -4.721,
+     "pb": -2.911
+    },
+    "2021": {
+     "g": 11.811094450607,
+     "pi": 19.5964927532842,
+     "ca": -0.841490012048298,
+     "res": 4.44640226544604,
+     "d": 40.384,
+     "ob": -3.049,
+     "pb": -1.233
+    },
+    "2022": {
+     "g": 5.44122511322401,
+     "pi": 72.3088300496956,
+     "ca": -5.03921035996332,
+     "res": 3.87655812064327,
+     "d": 30.802,
+     "ob": -1.119,
+     "pb": 0.047
+    },
+    "2023": {
+     "g": 5.04512369812289,
+     "pi": 53.8594084019764,
+     "ca": -3.66451360136676,
+     "res": 4.15418696554689,
+     "d": 29.263,
+     "ob": -5.323,
+     "pb": -3.568
+    },
+    "2024": {
+     "g": 3.47567786486624,
+     "pi": 58.5064492168435,
+     "ca": -0.956581185006749,
+     "res": 4.69844515171534,
+     "d": 25.971,
+     "ob": -5.202,
+     "pb": -3.062
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 1.82,
+     "i_nominal_effective_pct": 6.095111,
+     "r_real_pct": -7.885007,
+     "debt_lag_pct_gdp": 29.86
+    },
+    "2020": {
+     "interest_pct_gdp": 1.81,
+     "i_nominal_effective_pct": 5.588144,
+     "r_real_pct": -5.9591,
+     "debt_lag_pct_gdp": 32.39
+    },
+    "2021": {
+     "interest_pct_gdp": 1.816,
+     "i_nominal_effective_pct": 4.603762,
+     "r_real_pct": -12.536096,
+     "debt_lag_pct_gdp": 39.446
+    },
+    "2022": {
+     "interest_pct_gdp": 1.166,
+     "i_nominal_effective_pct": 2.887282,
+     "r_real_pct": -40.289025,
+     "debt_lag_pct_gdp": 40.384
+    },
+    "2023": {
+     "interest_pct_gdp": 1.755,
+     "i_nominal_effective_pct": 5.697682,
+     "r_real_pct": -31.302425,
+     "debt_lag_pct_gdp": 30.802
+    },
+    "2024": {
+     "interest_pct_gdp": 2.14,
+     "i_nominal_effective_pct": 7.312989,
+     "r_real_pct": -32.297399,
+     "debt_lag_pct_gdp": 29.263
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -10.65806,
+    "debt_gap_pb_minus_pb_star": 7.09006,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": -3.292,
+    "t1_reserves_change_months": 0.544258,
+    "t1_ca_change_pp": 2.707932,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO22",
+   "iso3": "POL",
+   "country": "Poland",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "fiscal_stabilization",
+   "declared_purpose_A_text": "Estabilizacion fiscal y de deuda, recomponiendo el balance primario hacia un nivel sostenible",
+   "panel": {
+    "2018": {
+     "g": 6.2458584723942,
+     "pi": 1.81295156542688,
+     "ca": -1.96597240687912,
+     "res": 4.1489432706358,
+     "d": 48.234,
+     "ob": -0.245,
+     "pb": 1.179
+    },
+    "2019": {
+     "g": 4.58045817256199,
+     "pi": 2.22747880938291,
+     "ca": -0.272945793712772,
+     "res": 4.60331314972595,
+     "d": 45.211,
+     "ob": -0.734,
+     "pb": 0.625
+    },
+    "2020": {
+     "g": -2.03556882399977,
+     "pi": 3.37446972618589,
+     "ca": 2.39835922164097,
+     "res": 5.76793469149635,
+     "d": 56.585,
+     "ob": -6.853,
+     "pb": -5.563
+    },
+    "2021": {
+     "g": 6.92718266052501,
+     "pi": 5.05502704719272,
+     "ca": -1.30156521580162,
+     "res": 4.78077058564325,
+     "d": 53.014,
+     "ob": -1.746,
+     "pb": -0.652
+    },
+    "2022": {
+     "g": 5.25545697386036,
+     "pi": 14.4294507575757,
+     "ca": -2.2793027193986,
+     "res": 4.25584683048408,
+     "d": 48.786,
+     "ob": -3.434,
+     "pb": -1.907
+    },
+    "2023": {
+     "g": 0.249610834017872,
+     "pi": 11.5289127961104,
+     "ca": 1.53683077845046,
+     "res": 4.8546148136994,
+     "d": 49.718,
+     "ob": -5.29,
+     "pb": -3.21
+    },
+    "2024": {
+     "g": 3.24870644955462,
+     "pi": 3.79060897630196,
+     "ca": 0.327615863350548,
+     "res": 5.36125567718087,
+     "d": 55.282,
+     "ob": -6.581,
+     "pb": -4.274
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 1.359,
+     "i_nominal_effective_pct": 2.817515,
+     "r_real_pct": 0.577179,
+     "debt_lag_pct_gdp": 48.234
+    },
+    "2020": {
+     "interest_pct_gdp": 1.29,
+     "i_nominal_effective_pct": 2.853288,
+     "r_real_pct": -0.504169,
+     "debt_lag_pct_gdp": 45.211
+    },
+    "2021": {
+     "interest_pct_gdp": 1.094,
+     "i_nominal_effective_pct": 1.933375,
+     "r_real_pct": -2.971445,
+     "debt_lag_pct_gdp": 56.585
+    },
+    "2022": {
+     "interest_pct_gdp": 1.527,
+     "i_nominal_effective_pct": 2.880371,
+     "r_real_pct": -10.092751,
+     "debt_lag_pct_gdp": 53.014
+    },
+    "2023": {
+     "interest_pct_gdp": 2.08,
+     "i_nominal_effective_pct": 4.263518,
+     "r_real_pct": -6.51436,
+     "debt_lag_pct_gdp": 48.786
+    },
+    "2024": {
+     "interest_pct_gdp": 2.307,
+     "i_nominal_effective_pct": 4.640171,
+     "r_real_pct": 0.818534,
+     "debt_lag_pct_gdp": 49.718
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -3.291654,
+    "debt_gap_pb_minus_pb_star": 0.081654,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 5.564,
+    "t1_reserves_change_months": 0.506641,
+    "t1_ca_change_pp": -1.209215,
+    "t1_stress_debt": true,
+    "t1_stress_external": false,
+    "t1_realized_stress": true
+   }
+  },
+  {
+   "case_id": "ECO23",
+   "iso3": "SWE",
+   "country": "Sweden",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 1.7702553546772,
+     "pi": 1.95015121493372,
+     "ca": 2.08249358421542,
+     "res": 2.45777473866316,
+     "d": 39.81,
+     "ob": 0.671,
+     "pb": 0.71
+    },
+    "2019": {
+     "g": 2.60823012869524,
+     "pi": 1.78413120567382,
+     "ca": 5.21540072405935,
+     "res": 2.36175864659102,
+     "d": 35.694,
+     "ob": 0.439,
+     "pb": 0.431
+    },
+    "2020": {
+     "g": -1.93379704032216,
+     "pi": 0.498304091118424,
+     "ca": 5.66402536162381,
+     "res": 2.71477817462825,
+     "d": 40.139,
+     "ob": -3.175,
+     "pb": -3.214
+    },
+    "2021": {
+     "g": 5.2258643028773,
+     "pi": 2.16416666666663,
+     "ca": 6.24035538176738,
+     "res": 2.28146887394591,
+     "d": 36.685,
+     "ob": -0.147,
+     "pb": -0.153
+    },
+    "2022": {
+     "g": 1.25543620445816,
+     "pi": 8.36888341476543,
+     "ca": 4.05784774049455,
+     "res": 2.15474664507784,
+     "d": 33.629,
+     "ob": 0.994,
+     "pb": 1.183
+    },
+    "2023": {
+     "g": -0.204061304891439,
+     "pi": 8.54678338363812,
+     "ca": 6.22331072484852,
+     "res": 1.97430132404329,
+     "d": 31.461,
+     "ob": -0.841,
+     "pb": -0.505
+    },
+    "2024": {
+     "g": 1.99017174586122,
+     "pi": 2.83679582836375,
+     "ca": 7.31588285467848,
+     "res": 1.97198224884406,
+     "d": 32.642,
+     "ob": -1.718,
+     "pb": -1.424
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": -0.008,
+     "i_nominal_effective_pct": -0.020095,
+     "r_real_pct": -1.772601,
+     "debt_lag_pct_gdp": 39.81
+    },
+    "2020": {
+     "interest_pct_gdp": -0.039,
+     "i_nominal_effective_pct": -0.109262,
+     "r_real_pct": -0.604554,
+     "debt_lag_pct_gdp": 35.694
+    },
+    "2021": {
+     "interest_pct_gdp": -0.006,
+     "i_nominal_effective_pct": -0.014948,
+     "r_real_pct": -2.132954,
+     "debt_lag_pct_gdp": 40.139
+    },
+    "2022": {
+     "interest_pct_gdp": 0.189,
+     "i_nominal_effective_pct": 0.515197,
+     "r_real_pct": -7.247179,
+     "debt_lag_pct_gdp": 36.685
+    },
+    "2023": {
+     "interest_pct_gdp": 0.336,
+     "i_nominal_effective_pct": 0.999138,
+     "r_real_pct": -6.953357,
+     "debt_lag_pct_gdp": 33.629
+    },
+    "2024": {
+     "interest_pct_gdp": 0.294,
+     "i_nominal_effective_pct": 0.93449,
+     "r_real_pct": -1.84983,
+     "debt_lag_pct_gdp": 31.461
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -2.274362,
+    "debt_gap_pb_minus_pb_star": 1.769362,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": 1.181,
+    "t1_reserves_change_months": -0.002319,
+    "t1_ca_change_pp": 1.092572,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  },
+  {
+   "case_id": "ECO24",
+   "iso3": "CHE",
+   "country": "Switzerland",
+   "baseline_year_t": 2023,
+   "outcome_year_t1": 2024,
+   "declared_purpose_A": "sustainable_growth",
+   "declared_purpose_A_text": "Crecimiento sostenible sin comprometer la sostenibilidad de la deuda ni el ancla nominal",
+   "panel": {
+    "2018": {
+     "g": 3.32743256101493,
+     "pi": 0.936323103668617,
+     "ca": 5.99356226118809,
+     "res": 15.1105604842755,
+     "d": 39.783,
+     "ob": 1.29,
+     "pb": 1.379
+    },
+    "2019": {
+     "g": 1.11532187197474,
+     "pi": 0.36288361040675,
+     "ca": 4.02412129092585,
+     "res": 16.5474933642214,
+     "d": 39.637,
+     "ob": 1.341,
+     "pb": 1.394
+    },
+    "2020": {
+     "g": -2.2552579425106,
+     "pi": -0.725865212921784,
+     "ca": 0.439023949410653,
+     "res": 21.3472405398934,
+     "d": 43.2,
+     "ob": -3.014,
+     "pb": -2.948
+    },
+    "2021": {
+     "g": 6.17622836050151,
+     "pi": 0.581814386976688,
+     "ca": 7.43974843118479,
+     "res": 19.2467144477568,
+     "d": 40.98,
+     "ob": -0.289,
+     "pb": -0.152
+    },
+    "2022": {
+     "g": 3.53430286842426,
+     "pi": 2.83502066708128,
+     "ca": 8.95592029075918,
+     "res": 15.0105362573547,
+     "d": 37.191,
+     "ob": 1.191,
+     "pb": 1.292
+    },
+    "2023": {
+     "g": 0.825560934124624,
+     "pi": 2.13540333280031,
+     "ca": 5.81661829737671,
+     "res": 12.8926647443699,
+     "d": 38.679,
+     "ob": 0.122,
+     "pb": 0.237
+    },
+    "2024": {
+     "g": 1.39033363875791,
+     "pi": 1.06232153030217,
+     "ca": 9.31089293076132,
+     "res": 13.1633235023122,
+     "d": 37.578,
+     "ob": 0.578,
+     "pb": 0.682
+    }
+   },
+   "derived_rates": {
+    "2019": {
+     "interest_pct_gdp": 0.053,
+     "i_nominal_effective_pct": 0.133223,
+     "r_real_pct": -0.22883,
+     "debt_lag_pct_gdp": 39.783
+    },
+    "2020": {
+     "interest_pct_gdp": 0.066,
+     "i_nominal_effective_pct": 0.166511,
+     "r_real_pct": 0.898901,
+     "debt_lag_pct_gdp": 39.637
+    },
+    "2021": {
+     "interest_pct_gdp": 0.137,
+     "i_nominal_effective_pct": 0.31713,
+     "r_real_pct": -0.263154,
+     "debt_lag_pct_gdp": 43.2
+    },
+    "2022": {
+     "interest_pct_gdp": 0.101,
+     "i_nominal_effective_pct": 0.246462,
+     "r_real_pct": -2.517196,
+     "debt_lag_pct_gdp": 40.98
+    },
+    "2023": {
+     "interest_pct_gdp": 0.115,
+     "i_nominal_effective_pct": 0.309215,
+     "r_real_pct": -1.788008,
+     "debt_lag_pct_gdp": 37.191
+    },
+    "2024": {
+     "interest_pct_gdp": 0.104,
+     "i_nominal_effective_pct": 0.26888,
+     "r_real_pct": -0.785101,
+     "debt_lag_pct_gdp": 38.679
+    }
+   },
+   "provenance": {
+    "g": {
+     "source": "World Bank WDI",
+     "indicator": "NY.GDP.MKTP.KD.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "pi": {
+     "source": "World Bank WDI",
+     "indicator": "FP.CPI.TOTL.ZG",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2018:2025&per_page=2000"
+    },
+    "ca": {
+     "source": "World Bank WDI",
+     "indicator": "BN.CAB.XOKA.GD.ZS",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2018:2025&per_page=2000"
+    },
+    "res": {
+     "source": "World Bank WDI",
+     "indicator": "FI.RES.TOTL.MO",
+     "url": "https://api.worldbank.org/v2/country/ARG;BRA;CHL;COL;MEX;PER;URY;USA;DEU;FRA;ESP;ITA;GBR;JPN;CAN;AUS;KOR;IND;IDN;ZAF;TUR;POL;SWE;CHE/indicator/FI.RES.TOTL.MO?format=json&date=2018:2025&per_page=2000"
+    },
+    "d": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXWDG_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXWDG_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "ob": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXCNL_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXCNL_NGDP%22%5D%7D&observations=1&limit=1000"
+    },
+    "pb": {
+     "source": "IMF WEO Apr-2025 via DBnomics",
+     "indicator": "GGXONLB_NGDP",
+     "url": "https://api.db.nomics.world/v22/series/IMF/WEO:2025-04?dimensions=%7B%22weo-subject%22%3A%5B%22GGXONLB_NGDP%22%5D%7D&observations=1&limit=1000"
+    }
+   },
+   "ground_truth": {
+    "_note": "Evaluator-only. Solvers never receive this block.",
+    "pb_star_debt_stabilizing": -0.964054,
+    "debt_gap_pb_minus_pb_star": 1.201054,
+    "external_constraint_binds": false,
+    "t1_debt_change_pp": -1.101,
+    "t1_reserves_change_months": 0.270659,
+    "t1_ca_change_pp": 3.494275,
+    "t1_stress_debt": false,
+    "t1_stress_external": false,
+    "t1_realized_stress": false
+   }
+  }
+ ]
+}
